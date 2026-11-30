@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": "1795788854.312049",
+  "last_processed_ts": "1796048676.122269",
   "entries": {
     "1646-apps/nexus/src/pages/inventory/audits/audit-form-sheet.tsx": {
       "classification": "e2e-out-of-scope",
@@ -407,7 +407,7 @@
       "first_seen": "2026-11-20",
       "last_seen": "2026-11-20",
       "times_seen": 1,
-      "last_notified": "2026-11-20",
+      "last_notified": "2026-11-30",
       "likelySeverity": "P1",
       "severityReasoning": "Draft authored under company A stays open and could be saved under company B (cross-company write); workaround: reload.",
       "surfaced_bug": true,
@@ -420,7 +420,7 @@
       "first_seen": "2026-11-20",
       "last_seen": "2026-11-20",
       "times_seen": 1,
-      "last_notified": "2026-11-20",
+      "last_notified": "2026-11-30",
       "likelySeverity": "P2",
       "severityReasoning": "Brand sees empty catalog instead of an error when lookup fails; can't add items, retry by reopening.",
       "surfaced_bug": true,
@@ -433,7 +433,7 @@
       "first_seen": "2026-11-20",
       "last_seen": "2026-11-20",
       "times_seen": 1,
-      "last_notified": "2026-11-20",
+      "last_notified": "2026-11-30",
       "likelySeverity": "P3",
       "severityReasoning": "Client dispatch after revocation; backend still authorizes, so low impact.",
       "surfaced_bug": true,
@@ -446,7 +446,7 @@
       "first_seen": "2026-11-20",
       "last_seen": "2026-11-20",
       "times_seen": 1,
-      "last_notified": "2026-11-20",
+      "last_notified": "2026-11-30",
       "likelySeverity": "P3",
       "severityReasoning": "Print shows more rows than searched; cosmetic/operational."
     },
@@ -457,7 +457,7 @@
       "first_seen": "2026-11-20",
       "last_seen": "2026-11-20",
       "times_seen": 1,
-      "last_notified": "2026-11-20",
+      "last_notified": "2026-11-30",
       "likelySeverity": "P2",
       "severityReasoning": "Trace sync failures could be hidden from auditors."
     },
@@ -468,7 +468,7 @@
       "first_seen": "2026-11-20",
       "last_seen": "2026-11-20",
       "times_seen": 1,
-      "last_notified": "2026-11-20",
+      "last_notified": "2026-11-30",
       "likelySeverity": "P2",
       "severityReasoning": "Order save/submit regressions could slip past mocked hooks."
     },
@@ -479,7 +479,7 @@
       "first_seen": "2026-11-20",
       "last_seen": "2026-11-20",
       "times_seen": 1,
-      "last_notified": "2026-11-20",
+      "last_notified": "2026-11-30",
       "likelySeverity": "P3",
       "severityReasoning": "CI/deploy decisions or CMS proposals regress."
     },
@@ -490,7 +490,7 @@
       "first_seen": "2026-11-20",
       "last_seen": "2026-11-20",
       "times_seen": 1,
-      "last_notified": "2026-11-20",
+      "last_notified": "2026-11-30",
       "likelySeverity": "P3",
       "severityReasoning": "Client dispatch after revoke."
     },
@@ -518,7 +518,7 @@
       "first_seen": "2026-11-23",
       "last_seen": "2026-11-23",
       "times_seen": 1,
-      "last_notified": "2026-11-23"
+      "last_notified": "2026-11-30"
     },
     "3700-connect quick-discount.ts partial/failed Undo": {
       "classification": "deferred-for-volume",
@@ -738,8 +738,8 @@
       "likelySeverity": "P2",
       "severityReasoning": "Read-only superuser could trigger writes (SSO config, BioTrack destruction); contract conflict, backend authorization not shown bypassed",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-27",
-      "times_seen": 1,
+      "last_seen": "2026-11-30",
+      "times_seen": 2,
       "last_notified": "2026-11-27"
     },
     "3957-biotrack/components/destructions-v2-tab.tsx": {
@@ -754,6 +754,67 @@
       "last_seen": "2026-11-27",
       "times_seen": 1,
       "last_notified": "2026-11-27"
+    },
+    "4160-apps/nexus/src/_migrated/back-office/sprout/page.tsx (permission-refresh failure)": {
+      "classification": "needs-production-change",
+      "description": "Sprout page ignores usePermissions isError, so cached Edit grants keep the form writable after a failed permissions refresh",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "times_seen": 1,
+      "last_notified": "2026-11-30",
+      "likelySeverity": "P2",
+      "severityReasoning": "Single-store integration settings stay editable after permission refresh fails; revoked user could still save",
+      "blocker": "page.tsx must fail closed on isError (as use-metrc-capabilities does); a test asserting no Save would fail against current code",
+      "surfaced_bug": true,
+      "bugEvidence": "confirmed"
+    },
+    "4160-packages/webapi-client/src/rest/sprout-settings.ts (malformed JSON vs 204)": {
+      "classification": "needs-production-change",
+      "description": "Sprout wrapper catches every SyntaxError as \"no configuration\", so malformed 200 JSON can look like writable blank config",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "times_seen": 1,
+      "last_notified": "2026-11-30",
+      "likelySeverity": "P2",
+      "severityReasoning": "A malformed successful response could lead to overwriting existing Sprout config with a blank one",
+      "blocker": "Needs production change so only real 204/undefined is treated as empty; malformed JSON must not offer destructive blank Save",
+      "surfaced_bug": true,
+      "bugEvidence": "suspected"
+    },
+    "4067-apps/nexus/src/_migrated/back-office/integrations-hub (Metrc card for METRCBatchMode-only)": {
+      "classification": "unclear",
+      "description": "Hub offers Metrc card to METRCBatchMode-only users but the Metrc route (canUse = View/Edit) redirects back to the hub",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "times_seen": 1,
+      "last_notified": "2026-11-30",
+      "likelySeverity": "P3",
+      "severityReasoning": "Dead-end card navigation, no data impact",
+      "blocker": "Intended behavior for BatchMode-only users is a product/migration decision; no test asserted without it"
+    },
+    "4157-apps/nexus/src/_migrated/back-office/inventory/dry-flower-dialog.tsx (retry across reopen)": {
+      "classification": "needs-production-change",
+      "description": "Dry flower post-error freshness marker lives in component state; dialog remounts on reopen so retry may duplicate-POST before fresh data",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "times_seen": 1,
+      "last_notified": "2026-11-30",
+      "likelySeverity": "P2",
+      "severityReasoning": "Possible duplicate package dry-flower write after an ambiguous error",
+      "blocker": "Needs production change (hoist marker or await invalidation) before a close/reopen test can pass; source-derived, not reproduced",
+      "surfaced_bug": true,
+      "bugEvidence": "suspected"
+    },
+    "4152-undo-conversion-dialog pending write across remount": {
+      "classification": "deferred-for-volume",
+      "description": "Undo ownership across pending remount (pending write -> scope change -> reopen -> late result) unasserted",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "times_seen": 1,
+      "last_notified": "2026-11-30",
+      "likelySeverity": "P2",
+      "severityReasoning": "Late result from an old Undo could toast/close a new dialog",
+      "blocker": "Time-boxed this cycle; closeable candidate needing a deferred-write owner test"
     }
   }
 }
