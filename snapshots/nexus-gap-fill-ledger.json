@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": "1796048676.122269",
+  "last_processed_ts": "1796136095.933489",
   "entries": {
     "1646-apps/nexus/src/pages/inventory/audits/audit-form-sheet.tsx": {
       "classification": "e2e-out-of-scope",
@@ -815,6 +815,164 @@
       "likelySeverity": "P2",
       "severityReasoning": "Late result from an old Undo could toast/close a new dialog",
       "blocker": "Time-boxed this cycle; closeable candidate needing a deferred-write owner test"
+    },
+    "4119-SURO-writes-hub-weedmaps2-tookan": {
+      "classification": "needs-production-change",
+      "description": "SURO (super-user read-only) not enforced on Hub settings, Weedmaps2, Tookan writes (#3875/#4119/#4243)",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "times_seen": 1,
+      "last_notified": "2026-12-01",
+      "likelySeverity": "P2",
+      "severityReasoning": "client-side write allowed for read-only super user; backend bypass unverified",
+      "blocker": "Production components omit useSuperUserReadOnly checks; test asserting disabled writes would fail",
+      "surfaced_bug": true,
+      "bugEvidence": "suspected"
+    },
+    "4119-warm-store-switch-hub-weedmaps2": {
+      "classification": "needs-production-change",
+      "description": "Hub Settings / Weedmaps2 RHF form seeded once and reused across single->single store switch (#3875/#4119)",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "times_seen": 1,
+      "last_notified": "2026-12-01",
+      "likelySeverity": "P2",
+      "severityReasoning": "A-store values could be sent with B scope",
+      "blocker": "Needs remount/reseed in production",
+      "surfaced_bug": true,
+      "bugEvidence": "suspected"
+    },
+    "4045-convert-package-captured-bypass": {
+      "classification": "needs-production-change",
+      "description": "Convert package captures bypass before fresh read but checks current draft reason later (#4045)",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "times_seen": 1,
+      "last_notified": "2026-12-01",
+      "likelySeverity": "P2",
+      "severityReasoning": "stale bypass sent after permission revoke",
+      "blocker": "Production hook change required",
+      "surfaced_bug": true,
+      "bugEvidence": "suspected"
+    },
+    "4110-register-draft-after-label-delete": {
+      "classification": "needs-production-change",
+      "description": "Open register draft keeps deleted label id (DefaultLabelId) after label deletion (#4110)",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "times_seen": 1,
+      "last_notified": "2026-12-01",
+      "likelySeverity": "P2",
+      "severityReasoning": "save writes deleted label reference",
+      "blocker": "register-details/register-draft need change",
+      "surfaced_bug": true,
+      "bugEvidence": "suspected"
+    },
+    "4191-assembly-lifecycle-undo-finish": {
+      "classification": "deferred-for-volume",
+      "description": "Assembly Undo/processing Finish composition + late Edit authority (#4191); not attempted this run",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "times_seen": 1,
+      "last_notified": "2026-12-01",
+      "likelySeverity": "P2",
+      "severityReasoning": "lifecycle regression could block completion; some paths may be production changes"
+    },
+    "4185-old-store-assembly-links-during-load": {
+      "classification": "needs-production-change",
+      "description": "Assembly list keeps previous store rows as links during B load (#4185/#4191)",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "times_seen": 1,
+      "last_notified": "2026-12-01",
+      "likelySeverity": "P2",
+      "severityReasoning": "stale cross-store links actionable",
+      "blocker": "list does not gate placeholderData",
+      "surfaced_bug": true,
+      "bugEvidence": "suspected"
+    },
+    "4210-distillation-late-save-editor": {
+      "classification": "deferred-for-volume",
+      "description": "Distillation: late A save must not close B editor; delete-confirm guards covered by this run's PR",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "times_seen": 1,
+      "last_notified": "2026-12-01",
+      "likelySeverity": "P3",
+      "severityReasoning": "guard exists, regression proof only"
+    },
+    "4068-metrc-invocation-time-expiry": {
+      "classification": "deferred-for-volume",
+      "description": "Metrc sync trigger no-write at grant expiry before rerender (#4068/#4112); not attempted",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "times_seen": 1,
+      "last_notified": "2026-12-01",
+      "likelySeverity": "P2",
+      "severityReasoning": "write after grant expiry"
+    },
+    "4177-autopay-ownership": {
+      "classification": "deferred-for-volume",
+      "description": "AutoPay popup ownership across account/store switch (#4177); not attempted",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "times_seen": 1,
+      "last_notified": "2026-12-01",
+      "likelySeverity": "P3",
+      "severityReasoning": "stale popup"
+    },
+    "4188-dry-flower-dispatch-identity": {
+      "classification": "deferred-for-volume",
+      "description": "Dry Flower dispatch product identity across pending write/retry (#4188); not attempted",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "times_seen": 1,
+      "last_notified": "2026-12-01",
+      "likelySeverity": "P2",
+      "severityReasoning": "wrong product dried"
+    },
+    "4159-trade-sample-duplicate-composition": {
+      "classification": "deferred-for-volume",
+      "description": "Trade Sample repeat action through real handler -> one POST (#4159/#4188); not attempted",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "times_seen": 1,
+      "last_notified": "2026-12-01",
+      "likelySeverity": "P2",
+      "severityReasoning": "duplicate trade sample"
+    },
+    "4019-labels-pin-rollback": {
+      "classification": "needs-production-change",
+      "description": "nav-pinned.tsx only filters stale Audits pins; Labels pin stays visible when rollout off (#4019)",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "times_seen": 1,
+      "last_notified": "2026-12-01",
+      "likelySeverity": "P3",
+      "severityReasoning": "stale nav pin; route guards still deny",
+      "blocker": "nav-pinned needs Labels filter",
+      "surfaced_bug": true,
+      "bugEvidence": "suspected"
+    },
+    "4098-delivery-shell-route": {
+      "classification": "deferred-for-volume",
+      "description": "More-sheet -> Delivery real routes.tsx integration at phone width (#4098); not attempted",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "times_seen": 1,
+      "last_notified": "2026-12-01",
+      "likelySeverity": "P3",
+      "severityReasoning": "nav only"
+    },
+    "3707-room-delete-populated-owner": {
+      "classification": "deferred-for-volume",
+      "description": "Populated room delete through real detail owner: move->reread->delete order (#3707); not attempted",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "times_seen": 1,
+      "last_notified": "2026-12-01",
+      "likelySeverity": "P2",
+      "severityReasoning": "delete before move loses inventory"
     }
   }
 }
