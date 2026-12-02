@@ -7696,5 +7696,134 @@
       "src/__tests__/workers/worker.unit.test.ts"
     ],
     "fetchedAt": "2026-11-27T20:06:02.067Z"
+  },
+  "GetDutchie/brands-portal#1480": {
+    "title": "fix: label and tab partial and short-closed PO statuses BRAND-4303",
+    "qualityComments": [
+      {
+        "path": "src/pages/orders/detail/drawer-body.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/orders/detail/order-detail-drawer.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/orders/order-status-chip.test.tsx",
+        "category": "Needs your judgment"
+      }
+    ],
+    "changedPaths": [
+      "src/pages/orders/cancel-rules.test.ts",
+      "src/pages/orders/cancel-rules.ts",
+      "src/pages/orders/detail/drawer-body.test.tsx",
+      "src/pages/orders/detail/drawer-body.tsx",
+      "src/pages/orders/detail/order-detail-drawer.tsx",
+      "src/pages/orders/list/constants.test.ts",
+      "src/pages/orders/list/constants.ts",
+      "src/pages/orders/order-status-chip.test.tsx",
+      "src/pages/orders/order-status-chip.tsx",
+      "src/pages/orders/utils.test.ts",
+      "src/pages/orders/utils.ts"
+    ],
+    "fetchedAt": "2026-12-01T20:06:15.357Z"
+  },
+  "GetDutchie/brands-portal#1492": {
+    "title": "feat: sort PO list by date received and expected delivery BRAND-3644",
+    "qualityComments": [
+      {
+        "path": "src/pages/orders/list/use-columns.tsx",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "src/pages/orders/list/use-columns.tsx",
+      "src/pages/orders/list/use-orders-data.test.ts",
+      "src/pages/orders/list/use-orders-data.ts"
+    ],
+    "fetchedAt": "2026-12-01T20:06:16.235Z"
+  },
+  "GetDutchie/brands-portal#1523": {
+    "title": "fix: Allow brand admins to recover app grants BRAND-4440",
+    "qualityComments": [
+      {
+        "path": "src/pages/settings/users/user-form-fields.test.tsx",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "src/pages/settings/users/user-form-fields.test.tsx",
+      "src/pages/settings/users/user-form-fields.tsx"
+    ],
+    "fetchedAt": "2026-12-01T20:06:17.259Z"
+  },
+  "GetDutchie/brands-portal#1511": {
+    "title": "eng: remove brand PO discounts rollout flag BRAND-4394",
+    "qualityComments": [
+      {
+        "path": "src/pages/orders/create/create-products-card.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/orders/detail/items-table/rows.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/pages/orders/create/price-cell.test.tsx",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/pages/orders/quick-discount/active-discount-toolbar.test.tsx",
+        "category": "Best practice"
+      }
+    ],
+    "changedPaths": [
+      "src/pages/orders/create/create-products-card-quick-discount.test.tsx",
+      "src/pages/orders/create/create-products-card.test.tsx",
+      "src/pages/orders/create/create-products-card.tsx",
+      "src/pages/orders/create/index.test.tsx",
+      "src/pages/orders/create/index.tsx",
+      "src/pages/orders/create/nudge-utils.test.ts",
+      "src/pages/orders/create/nudge-utils.ts",
+      "src/pages/orders/create/price-cell.test.tsx",
+      "src/pages/orders/create/price-cell.tsx",
+      "src/pages/orders/create/use-columns.test.tsx",
+      "src/pages/orders/create/use-columns.tsx",
+      "src/pages/orders/create/utils.test.ts",
+      "src/pages/orders/create/utils.ts",
+      "src/pages/orders/detail/drawer-body.test.tsx",
+      "src/pages/orders/detail/drawer-body.tsx",
+      "src/pages/orders/detail/items-table/index-discount-editor.test.tsx",
+      "src/pages/orders/detail/items-table/index.test.tsx",
+      "src/pages/orders/detail/items-table/index.tsx",
+      "src/pages/orders/detail/items-table/rows.test.ts",
+      "src/pages/orders/detail/items-table/rows.ts",
+      "src/pages/orders/detail/items-table/styled.ts",
+      "src/pages/orders/detail/items-table/use-columns.test.tsx",
+      "src/pages/orders/detail/items-table/use-columns.tsx",
+      "src/pages/orders/detail/items-table/use-item-actions.test.ts",
+      "src/pages/orders/detail/items-table/use-item-actions.ts",
+      "src/pages/orders/detail/order-detail-drawer.test.tsx",
+      "src/pages/orders/detail/order-detail-drawer.tsx",
+      "src/pages/orders/detail/order-summary-card.test.tsx",
+      "src/pages/orders/detail/order-summary-card.tsx",
+      "src/pages/orders/detail/submit-order-modal.test.tsx",
+      "src/pages/orders/detail/submit-order-modal.tsx",
+      "src/pages/orders/list/use-columns.test.ts",
+      "src/pages/orders/list/use-columns.tsx",
+      "src/pages/orders/quick-discount/active-discount-toolbar.test.tsx",
+      "src/pages/orders/quick-discount/active-discount-toolbar.tsx",
+      "src/pages/orders/quick-discount/apply-discount-button.test.tsx",
+      "src/pages/orders/quick-discount/apply-discount-button.tsx",
+      "src/pages/orders/quick-discount/line-discount-toolbar.test.tsx",
+      "src/pages/orders/quick-discount/line-discount-toolbar.tsx",
+      "src/pages/orders/quick-discount/stage-rule-discount.test.ts",
+      "src/pages/orders/quick-discount/stage-rule-discount.ts",
+      "src/pages/orders/utils.test.ts",
+      "src/pages/orders/utils.ts",
+      "src/services/launch-darkly/use-is-po-discounts-enabled.test.ts",
+      "src/services/launch-darkly/use-is-po-discounts-enabled.ts"
+    ],
+    "fetchedAt": "2026-12-01T20:06:18.102Z"
   }
 }
