@@ -7825,5 +7825,496 @@
       "src/services/launch-darkly/use-is-po-discounts-enabled.ts"
     ],
     "fetchedAt": "2026-12-01T20:06:18.102Z"
+  },
+  "GetDutchie/brands-portal#1527": {
+    "title": "eng: add native LSP vertical-only manager",
+    "qualityComments": [
+      {
+        "path": "src/pages/settings/brands/edit/use-vertical-only-lsp-settings.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/settings/brands/edit/use-vertical-only-lsp-settings.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/settings/brands/edit/use-vertical-only-lsp-settings.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/settings/brands/edit/vertical-lsp-candidate-field.test.tsx",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/pages/settings/brands/edit/vertical-lsp-candidate-field.test.tsx",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/pages/settings/brands/edit/vertical-lsp-candidate-field.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/settings/brands/edit/vertical-only-lsp-settings.test.tsx",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/pages/settings/brands/edit/vertical-only-lsp-settings.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/settings/brands/edit/vertical-only-lsp-settings.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/settings/brands/edit/index.tsx",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/components/searchable-select/index.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/settings/brands/edit/vertical-only-lsp-settings.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/settings/brands/edit/use-vertical-only-lsp-settings.test.tsx",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/pages/settings/brands/edit/use-vertical-only-relationship-mutation.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/settings/brands/edit/vertical-only-relationships-model.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/settings/brands/edit/use-enterprise-candidate-picker.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/settings/brands/edit/vertical-only-relationships.tsx",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/pages/settings/brands/edit/index.test.tsx",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/pages/settings/brands/edit/use-vertical-only-relationship-mutation.ts",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "src/api/operations/mutations/disable-brand-vertical-settings.gql",
+      "src/api/operations/mutations/enable-brand-vertical-settings.gql",
+      "src/api/operations/queries/brands/get-brand-vertical-settings.gql",
+      "src/components/searchable-select/index.test.tsx",
+      "src/components/searchable-select/index.tsx",
+      "src/pages/settings/brands/edit/enterprise-candidate-picker-model.ts",
+      "src/pages/settings/brands/edit/enterprise-candidate-picker.tsx",
+      "src/pages/settings/brands/edit/index.test.tsx",
+      "src/pages/settings/brands/edit/use-enterprise-candidate-picker.test.tsx",
+      "src/pages/settings/brands/edit/use-enterprise-candidate-picker.ts",
+      "src/pages/settings/brands/edit/use-vertical-only-relationship-mutation.test.tsx",
+      "src/pages/settings/brands/edit/use-vertical-only-relationship-mutation.ts",
+      "src/pages/settings/brands/edit/use-vertical-only-relationships.test.tsx",
+      "src/pages/settings/brands/edit/use-vertical-only-relationships.ts",
+      "src/pages/settings/brands/edit/vertical-only-relationships-model.test.ts",
+      "src/pages/settings/brands/edit/vertical-only-relationships-model.ts",
+      "src/pages/settings/brands/edit/vertical-only-relationships.test.tsx",
+      "src/pages/settings/brands/edit/vertical-only-relationships.tsx",
+      "src/services/launch-darkly/use-is-vertical-only-lsp-storage-enabled.test.ts",
+      "src/services/launch-darkly/use-is-vertical-only-lsp-storage-enabled.ts"
+    ],
+    "fetchedAt": "2026-12-02T20:07:00.527Z"
+  },
+  "GetDutchie/brands-portal#1538": {
+    "title": "fix: link import modal template to Connect support article BRAND-4475",
+    "qualityComments": [
+      {
+        "path": "src/pages/catalog/import-modal/index.test.tsx",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "src/pages/catalog/import-modal/index.test.tsx",
+      "src/pages/catalog/import-modal/index.tsx"
+    ],
+    "fetchedAt": "2026-12-02T20:07:01.332Z"
+  },
+  "GetDutchie/brands-portal#1476": {
+    "title": "feat: improve vertical-only retailer group selection BRAND-4196",
+    "qualityComments": [
+      {
+        "path": "src/pages/settings/brands/edit/enterprise-batch.apollo.test.tsx",
+        "category": "Best practice"
+      }
+    ],
+    "changedPaths": [
+      "src/api/operations/queries/brands/search-brand-enterprise-candidates.gql",
+      "src/pages/settings/brands/edit/enterprise-batch.apollo.test.tsx",
+      "src/pages/settings/brands/edit/enterprise-candidate-picker-model.test.ts",
+      "src/pages/settings/brands/edit/enterprise-candidate-picker-model.ts",
+      "src/pages/settings/brands/edit/enterprise-candidate-picker.test.tsx",
+      "src/pages/settings/brands/edit/enterprise-candidate-picker.tsx",
+      "src/pages/settings/brands/edit/enterprise-candidate-search.test.ts",
+      "src/pages/settings/brands/edit/enterprise-candidate-search.ts",
+      "src/pages/settings/brands/edit/index.test.tsx",
+      "src/pages/settings/brands/edit/index.tsx",
+      "src/pages/settings/brands/edit/query-lifecycle.test.tsx",
+      "src/pages/settings/brands/edit/styled.ts",
+      "src/pages/settings/brands/edit/use-enterprise-candidate-picker.test.tsx",
+      "src/pages/settings/brands/edit/use-enterprise-candidate-picker.ts",
+      "src/pages/settings/brands/edit/use-vertical-only-relationship-mutation.test.tsx",
+      "src/pages/settings/brands/edit/use-vertical-only-relationship-mutation.ts",
+      "src/pages/settings/brands/edit/use-vertical-only-relationships.test.tsx",
+      "src/pages/settings/brands/edit/use-vertical-only-relationships.ts",
+      "src/pages/settings/brands/edit/vertical-only-relationships-model.test.ts",
+      "src/pages/settings/brands/edit/vertical-only-relationships-model.ts",
+      "src/pages/settings/brands/edit/vertical-only-relationships.test.tsx",
+      "src/pages/settings/brands/edit/vertical-only-relationships.tsx",
+      "src/pages/settings/brands/edit/vertical-only-visibility.test.tsx"
+    ],
+    "fetchedAt": "2026-12-02T20:07:02.448Z"
+  },
+  "GetDutchie/alchemy-account-360#412": {
+    "title": "feat(observability): span every internal data endpoint and its queries",
+    "qualityComments": [
+      {
+        "path": "api/src/lib/spans.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "api/src/data/tracing.test.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "api/src/data/tracing.test.ts",
+        "category": "Best practice"
+      }
+    ],
+    "changedPaths": [
+      "AGENTS.md",
+      "api/src/data/accounts.ts",
+      "api/src/data/delivery-candidates.ts",
+      "api/src/data/implementation-account-context.test.ts",
+      "api/src/data/implementation-account-context.ts",
+      "api/src/data/implementation-csat-brand-memberships.ts",
+      "api/src/data/implementation-intake.ts",
+      "api/src/data/implementation-mission-control-hydration.ts",
+      "api/src/data/implementation.ts",
+      "api/src/data/index.ts",
+      "api/src/data/tracing.test.ts",
+      "api/src/data/tracing.ts",
+      "api/src/lib/agent-account-read.ts",
+      "api/src/lib/spans.test.ts",
+      "api/src/lib/spans.ts",
+      "api/src/testing/span-recorder.ts",
+      "docs/observability.md",
+      "web/src/features/account360/Account360View.test.tsx"
+    ],
+    "fetchedAt": "2026-12-02T20:07:03.486Z"
+  },
+  "GetDutchie/alchemy-account-360#346": {
+    "title": "feat(data): delivery candidate-search query resource (A360-1)",
+    "qualityComments": [
+      {
+        "path": "api/src/data/delivery-candidates.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "api/src/data/delivery-candidates.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "api/src/data/delivery-candidates.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "api/src/data/delivery-candidates.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "api/src/data/delivery-candidates.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "api/src/data/delivery-candidates.ts",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "api/src/data/delivery-candidates.test.ts",
+      "api/src/data/delivery-candidates.ts",
+      "api/src/data/index.ts",
+      "api/src/index.wiring.test.ts",
+      "docs/for-consumers.md",
+      "drizzle/own/0045_locations_name_trgm.sql",
+      "drizzle/own/meta/0045_snapshot.json",
+      "drizzle/own/meta/_journal.json"
+    ],
+    "fetchedAt": "2026-12-02T20:07:04.569Z"
+  },
+  "GetDutchie/alchemy-account-360#364": {
+    "title": "feat(intake): add commit-safe (txid, seq) changed-opportunities feed, feed-state bootstrap, and 14d retention",
+    "qualityComments": [
+      {
+        "path": "api/src/data/implementation-intake.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "api/src/data/implementation-intake.physical-owner.live.test.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "api/src/data/implementation-intake.test.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "tools/testing/run-implementation-intake-product-filter-pg17.mts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "api/src/data/implementation-intake.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "api/src/data/implementation-intake.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "api/src/data/implementation-intake.physical-owner.live.test.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "api/src/data/implementation-intake.physical-owner.live.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "api/src/sfdc/delivery-source-persistence.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "api/src/data/implementation-intake.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "api/src/data/implementation-intake.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "api/src/data/implementation-intake.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "api/src/data/implementation-intake.physical-owner.live.test.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "tools/testing/run-implementation-intake-product-filter-pg17.mts",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "api/src/data/implementation-intake.physical-owner.live.test.ts",
+      "api/src/data/implementation-intake.test.ts",
+      "api/src/data/implementation-intake.ts",
+      "api/src/data/implementation-resources.test.ts",
+      "api/src/data/index.ts",
+      "api/src/index.wiring.test.ts",
+      "api/src/owned-tables.ts",
+      "api/src/sfdc/delivery-source-persistence.ts",
+      "docs/for-consumers.md",
+      "drizzle/own/0048_same_amphibian.sql",
+      "drizzle/own/meta/0047_snapshot.json",
+      "drizzle/own/meta/0048_snapshot.json",
+      "drizzle/own/meta/_journal.json",
+      "packages/core-schema/src/gtm-tables.ts",
+      "packages/gtm-db/src/own-schema.test.ts",
+      "packages/gtm-db/src/own-schema.ts",
+      "tools/testing/run-implementation-intake-product-filter-pg17.mts"
+    ],
+    "fetchedAt": "2026-12-02T20:07:05.640Z"
+  },
+  "GetDutchie/alchemy-account-360#348": {
+    "title": "feat: publish Mission Control cutover source evidence",
+    "qualityComments": [
+      {
+        "path": "api/src/temporal/mission-control-hydration-worker.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "api/src/data/implementation-mission-control-hydration.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "api/src/data/implementation-mission-control-hydration.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "api/src/lib/mission-control-hydration-snapshot.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "api/src/lib/mission-control-hydration-snapshot.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "api/src/data/implementation-mission-control-hydration.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "api/src/data/implementation-mission-control-hydration.ts",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "api/src/data/implementation-mission-control-hydration.test.ts",
+      "api/src/data/implementation-mission-control-hydration.ts",
+      "api/src/lib/mission-control-hydration-contract.ts",
+      "api/src/lib/mission-control-hydration-snapshot.test.ts",
+      "api/src/lib/mission-control-hydration-snapshot.ts",
+      "api/src/temporal/mission-control-hydration-worker.test.ts",
+      "api/src/temporal/mission-control-hydration-worker.ts",
+      "docs/for-consumers.md",
+      "tools/testing/run-mission-control-hydration-projection.mts"
+    ],
+    "fetchedAt": "2026-12-02T20:07:06.692Z"
+  },
+  "GetDutchie/alchemy-account-360#408": {
+    "title": "refactor(commercial-family): remove every env var and approval mechanism",
+    "qualityComments": [
+      {
+        "path": "api/src/data/implementation-csat-brand-memberships.test.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "api/src/data/implementation-csat-brand-memberships.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "packages/gtm-db/src/commercial-family-materializer.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "packages/gtm-db/src/commercial-family-materializer.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "packages/gtm-db/src/commercial-family-materializer.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "packages/gtm-db/src/commercial-family-materializer.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "packages/gtm-db/src/commercial-family-materializer.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "packages/gtm-db/src/commercial-family-materializer.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "packages/gtm-db/src/commercial-family-materializer.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "packages/gtm-db/src/commercial-family-materializer.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "api/src/temporal/activities.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "packages/gtm-db/src/commercial-family-materializer.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "packages/gtm-db/src/commercial-family-materializer.ts",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "api/src/data/commercial-family-memberships.test.ts",
+      "api/src/data/commercial-family-memberships.ts",
+      "api/src/data/implementation-csat-brand-memberships.live.test.ts",
+      "api/src/data/implementation-csat-brand-memberships.test.ts",
+      "api/src/data/implementation-csat-brand-memberships.ts",
+      "api/src/data/implementation-resources.test.ts",
+      "api/src/temporal/activities.commercial-family.test.ts",
+      "api/src/temporal/activities.ts",
+      "docs/for-consumers.md",
+      "docs/observability.md",
+      "docs/temporal-worker.md",
+      "packages/gtm-db/src/commercial-families.ts",
+      "packages/gtm-db/src/commercial-family-materializer.live.test.ts",
+      "packages/gtm-db/src/commercial-family-materializer.test.ts",
+      "packages/gtm-db/src/commercial-family-materializer.ts",
+      "packages/gtm-db/src/commercial-family-partition.ts",
+      "packages/gtm-db/src/index.ts"
+    ],
+    "fetchedAt": "2026-12-02T20:07:07.677Z"
+  },
+  "GetDutchie/alchemy-account-360#220": {
+    "title": "eng(account-360): fill test gap — accounts query null-scope tripwire (#197)",
+    "qualityComments": [],
+    "changedPaths": [
+      "api/src/data/accounts-null-scope.test.ts"
+    ],
+    "fetchedAt": "2026-12-02T20:07:08.445Z"
+  },
+  "GetDutchie/alchemy-account-360#376": {
+    "title": "feat(internal): share hidden-parent id+name with child-scoped Implementation callers",
+    "qualityComments": [
+      {
+        "path": "api/src/data/accounts-implementation-byids-parent-ref.test.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "api/src/data/accounts.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "api/src/data/accounts.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "api/src/data/accounts-implementation-byids-parent-ref.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "api/src/data/accounts-implementation-byids-parent-ref.test.ts",
+        "category": "While you're here (optional)"
+      }
+    ],
+    "changedPaths": [
+      "AGENTS.md",
+      "api/src/data/accounts-implementation-byids-parent-ref.test.ts",
+      "api/src/data/accounts.ts",
+      "docs/for-consumers.md"
+    ],
+    "fetchedAt": "2026-12-02T20:07:09.394Z"
+  },
+  "GetDutchie/alchemy-account-360#411": {
+    "title": "feat(data): expose raw currentLocationStatus on implementation location records",
+    "qualityComments": [
+      {
+        "path": "api/src/data/implementation-location-context.test.ts",
+        "category": "Best practice"
+      }
+    ],
+    "changedPaths": [
+      "api/src/data/implementation-account-context.test.ts",
+      "api/src/data/implementation-location-context.test.ts",
+      "api/src/data/implementation.live.test.ts",
+      "api/src/data/implementation.ts",
+      "docs/for-consumers.md"
+    ],
+    "fetchedAt": "2026-12-02T20:07:10.384Z"
   }
 }
