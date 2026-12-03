@@ -8316,5 +8316,268 @@
       "docs/for-consumers.md"
     ],
     "fetchedAt": "2026-12-02T20:07:10.384Z"
+  },
+  "GetDutchie/brands-portal#1546": {
+    "title": "fix(promotions): separate category and subcategory filters",
+    "qualityComments": [
+      {
+        "path": "src/pages/promotions/simple-wizard/configuration/use-qualifying-filter-data.ts",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "src/pages/promotions/simple-wizard/configuration/category-tree-modal.tsx",
+      "src/pages/promotions/simple-wizard/configuration/category-tree-rows.test.ts",
+      "src/pages/promotions/simple-wizard/configuration/category-tree-rows.ts",
+      "src/pages/promotions/simple-wizard/configuration/qualifying-products-card.test.tsx",
+      "src/pages/promotions/simple-wizard/configuration/qualifying-products-card.tsx",
+      "src/pages/promotions/simple-wizard/configuration/styled.ts",
+      "src/pages/promotions/simple-wizard/configuration/use-category-tree-data.test.ts",
+      "src/pages/promotions/simple-wizard/configuration/use-category-tree-data.ts",
+      "src/pages/promotions/simple-wizard/configuration/use-qualifying-filter-data.test.ts",
+      "src/pages/promotions/simple-wizard/configuration/use-qualifying-filter-data.ts"
+    ],
+    "fetchedAt": "2026-12-03T20:07:29.160Z"
+  },
+  "GetDutchie/brands-portal#1542": {
+    "title": "eng(settings): fill Connect test gap — LSP vertical-only list skip and pagination",
+    "qualityComments": [
+      {
+        "path": "src/pages/settings/brands/edit/use-vertical-only-relationships.test.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/settings/brands/edit/use-vertical-only-relationships.test.tsx",
+        "category": "Best practice"
+      }
+    ],
+    "changedPaths": [
+      "src/pages/settings/brands/edit/use-vertical-only-relationships.test.tsx"
+    ],
+    "fetchedAt": "2026-12-03T20:07:30.193Z"
+  },
+  "GetDutchie/brands-portal#1537": {
+    "title": "eng(settings): fill Connect test gap — brand admin app grant submission",
+    "qualityComments": [
+      {
+        "path": "src/pages/settings/users/user-app-access-submission.test.tsx",
+        "category": "Best practice"
+      }
+    ],
+    "changedPaths": [
+      "src/pages/settings/users/user-app-access-submission.test.tsx"
+    ],
+    "fetchedAt": "2026-12-03T20:07:31.176Z"
+  },
+  "GetDutchie/brands-portal#1536": {
+    "title": "eng(orders): fill Connect test gap — PDF action by PO status",
+    "qualityComments": [
+      {
+        "path": "src/pages/orders/detail/order-detail-drawer.test.tsx",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "src/pages/orders/detail/order-detail-drawer.test.tsx"
+    ],
+    "fetchedAt": "2026-12-03T20:07:32.447Z"
+  },
+  "GetDutchie/brands-portal#1519": {
+    "title": "eng(promotions): fill Connect test gap — wizard reset region default and dirty lifecycle",
+    "qualityComments": [
+      {
+        "path": "src/pages/promotions/simple-wizard/state/index.test.tsx",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "src/pages/promotions/simple-wizard/state/index.test.tsx"
+    ],
+    "fetchedAt": "2026-12-03T20:07:33.581Z"
+  },
+  "GetDutchie/alchemy-account-360#358": {
+    "title": "ALCH-716: shorter Churn Risks tooltip",
+    "qualityComments": [],
+    "changedPaths": [
+      "web/src/features/account360/explainability/registry.ts"
+    ],
+    "fetchedAt": "2026-12-03T20:07:34.744Z"
+  },
+  "GetDutchie/alchemy-account-360#386": {
+    "title": "chore: remove task/finding labels and review narrative from code comments",
+    "qualityComments": [],
+    "changedPaths": [
+      "AGENTS.md",
+      "api/d3-arr-no-raw-read.test.ts",
+      "api/src/data-read/gong.test.ts",
+      "api/src/data-read/gong.ts",
+      "api/src/data/account-expansion-signals.test.ts",
+      "api/src/data/account-expansion-signals.ts",
+      "api/src/data/accounts.ts",
+      "api/src/data/db-readers.live.test.ts",
+      "api/src/data/db-readers.test.ts",
+      "api/src/data/db-readers.ts",
+      "api/src/data/gong-competitors.mldsa.test.ts",
+      "api/src/data/implementation-mission-control-hydration.ts",
+      "api/src/data/implementation-mission-control-ownership.test.ts",
+      "api/src/data/implementation-mission-control-ownership.ts",
+      "api/src/data/resources.test.ts",
+      "api/src/index.wiring.test.ts",
+      "api/src/lib/account-arr-rollup.live.test.ts",
+      "api/src/lib/account-arr-rollup.ts",
+      "api/src/lib/amc-map.test.ts",
+      "api/src/lib/blanket-permission.ts",
+      "api/src/lib/delivery-related-reader.test.ts",
+      "api/src/lib/delivery-related-reader.ts",
+      "api/src/lib/delivery-source-reader.test.ts",
+      "api/src/lib/delivery-source-reader.ts",
+      "api/src/lib/derive.ts",
+      "api/src/lib/ensure-derived.live.test.ts",
+      "api/src/lib/family-members.live.test.ts",
+      "api/src/lib/family-members.test.ts",
+      "api/src/lib/family-root.live.test.ts",
+      "api/src/lib/family-root.test.ts",
+      "api/src/lib/family-root.ts",
+      "api/src/lib/implementation-project-upsert.ts",
+      "api/src/lib/mission-control-hydration-contract.ts",
+      "api/src/lib/mission-control-hydration-projection.ts",
+      "api/src/lib/mission-control-hydration-snapshot.test.ts",
+      "api/src/lib/mission-control-hydration-snapshot.ts",
+      "api/src/lib/mission-control-ownership-contract.ts",
+      "api/src/lib/mission-control-ownership-projection.ts",
+      "api/src/lib/mission-control-ownership-snapshot.test.ts",
+      "api/src/lib/mission-control-ownership-snapshot.ts",
+      "api/src/lib/nightly.gmv-vitals-arr.live.test.ts",
+      "api/src/lib/owner-tuples.ts",
+      "api/src/lib/pipeline-opportunities-client.ts",
+      "api/src/lib/playbook-contributions-store.ts",
+      "api/src/lib/renewal-date-derivation.live.test.ts",
+      "api/src/lib/renewal-date-derivation.ts",
+      "api/src/lib/salesforce-org-limit-check.test.ts",
+      "api/src/lib/salesforce-org-limit-check.ts",
+      "api/src/lib/sfdc.test.ts",
+      "api/src/lib/sfdc.ts",
+      "api/src/lib/similar-accounts.live.test.ts",
+      "api/src/owned-tables.test.ts",
+      "api/src/owned-tables.ts",
+      "api/src/routes/accounts-arr-sort.test.ts",
+      "api/src/routes/accounts.live.test.ts",
+      "api/src/routes/accounts.test.ts",
+      "api/src/routes/accounts.ts",
+      "api/src/routes/activities.ts",
+      "api/src/routes/ai-prompts.arr.live.test.ts",
+      "api/src/routes/arr.helpers.live.test.ts",
+      "api/src/routes/arr.helpers.test.ts",
+      "api/src/routes/arr.helpers.ts",
+      "api/src/routes/billing.fga-scope.test.ts",
+      "api/src/routes/billing.live.test.ts",
+      "api/src/routes/brief.helpers.ts",
+      "api/src/routes/brief.test.ts",
+      "api/src/routes/brief.ts",
+      "api/src/routes/forward-health.test.ts",
+      "api/src/routes/insights.arr.live.test.ts",
+      "api/src/routes/insights.fga-scope.test.ts",
+      "api/src/routes/insights.test.ts",
+      "api/src/routes/insights.ts",
+      "api/src/routes/intelligence.helpers.ts",
+      "api/src/routes/intelligence.test.ts",
+      "api/src/routes/intelligence.ts",
+      "api/src/routes/pipeline-proxy.test.ts",
+      "api/src/routes/pipeline-proxy.ts",
+      "api/src/routes/starred.live.test.ts",
+      "api/src/routes/starred.ts",
+      "api/src/sfdc/data-ops.test.ts",
+      "api/src/sfdc/data-ops.ts",
+      "api/src/sfdc/delivery-source-persistence.test.ts",
+      "api/src/sfdc/delivery-source-persistence.ts",
+      "api/src/sfdc/legacy-roles.live.test.ts",
+      "api/src/sfdc/legacy-roles.ts",
+      "api/src/sfdc/legacy-twins.test.ts",
+      "api/src/sfdc/legacy-twins.ts",
+      "api/src/sfdc/merge.test.ts",
+      "api/src/sfdc/resolve-parent-account-ids.live.test.ts",
+      "api/src/sfdc/synthesize-location-accounts.live.test.ts",
+      "api/src/sfdc/synthesize-location-accounts.test.ts",
+      "api/src/sfdc/synthesize-location-accounts.ts",
+      "api/src/sfdc/upsert-accounts.test.ts",
+      "api/src/sfdc/upsert-accounts.ts",
+      "api/src/sfdc/upsert-shared.test.ts",
+      "api/src/sync/gong-retention-policy.ts",
+      "api/src/sync/loader/upsert-update-only-composite-key.live.test.mjs",
+      "api/src/sync/loader/upsert.mjs",
+      "api/src/sync/snowflake/sources/account-metrics.mjs",
+      "api/src/sync/snowflake/sources/gp-arr.mjs"
+    ],
+    "fetchedAt": "2026-12-03T20:07:35.760Z"
+  },
+  "GetDutchie/alchemy-pipeline#163": {
+    "title": "fix(pipeline): cap aliased bodies and CSV facet fan-out",
+    "qualityComments": [
+      {
+        "path": "src/__tests__/api/deals-reads.integration.test.ts",
+        "category": "Test convention"
+      },
+      {
+        "path": "src/__tests__/api/deals.helpers.unit.test.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/integrations/account-360/accounts.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/lib/deals/helpers.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/api/deals-reads.integration.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/api/internal-alias.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/api/internal-account-360.contract.integration.test.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/api/internal-alias.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "probe4.mts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/__tests__/api/internal-account-360.contract.integration.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/__tests__/api/deals-reads.integration.test.ts",
+        "category": "Test naming"
+      },
+      {
+        "path": "src/__tests__/api/internal-account-360.contract.integration.test.ts",
+        "category": "Needs your judgment"
+      }
+    ],
+    "changedPaths": [
+      "AGENTS.md",
+      "docs/for-consumers.md",
+      "docs/internal-delegated-reads.md",
+      "src/__tests__/api/deals-reads.integration.test.ts",
+      "src/__tests__/api/deals.helpers.unit.test.ts",
+      "src/__tests__/api/internal-account-360.contract.integration.test.ts",
+      "src/__tests__/helpers/fake-account-360.ts",
+      "src/__tests__/integrations/accounts.unit.test.ts",
+      "src/__tests__/lib/deals-helpers.unit.test.ts",
+      "src/api/handlers/deals-reads.ts",
+      "src/api/handlers/deals.helpers.ts",
+      "src/api/internal-alias.ts",
+      "src/integrations/account-360/accounts.ts",
+      "src/lib/deals/helpers.ts"
+    ],
+    "fetchedAt": "2026-12-03T20:07:36.678Z"
   }
 }
