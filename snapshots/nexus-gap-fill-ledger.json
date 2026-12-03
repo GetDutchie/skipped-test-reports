@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": "1796136095.933489",
+  "last_processed_ts": "1796221762.582819",
   "entries": {
     "1646-apps/nexus/src/pages/inventory/audits/audit-form-sheet.tsx": {
       "classification": "e2e-out-of-scope",
@@ -973,6 +973,82 @@
       "last_notified": "2026-12-01",
       "likelySeverity": "P2",
       "severityReasoning": "delete before move loses inventory"
+    },
+    "4138-apps/nexus/src/_migrated/back-office/ccrs/components/settings-tab.tsx": {
+      "classification": "needs-production-change",
+      "description": "CCRS settings/queue-edit/doh-approved tabs dispatch writes without the shared live SURO guard (playbook l.961-970 requires it)",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "times_seen": 1,
+      "last_notified": "2026-12-02",
+      "likelySeverity": "P1",
+      "severityReasoning": "read-only superuser could attempt CCRS writes; backend authorization unverified",
+      "blocker": "Production guard missing in settings-tab/queue-edit-modal/doh-approved-tab (grep finds no guard); fix needed first, then negative tests",
+      "surfaced_bug": true,
+      "bugEvidence": "suspected"
+    },
+    "4213-apps/nexus/src/_migrated/back-office/manufacturing-bill-of-materials/list/bill-of-materials-columns.tsx": {
+      "classification": "needs-production-change",
+      "description": "BOM list header sorting is inert: string headers with enableSorting but shared DataTable only wires sort handler in DataTableColumnHeader",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "times_seen": 1,
+      "last_notified": "2026-12-02",
+      "likelySeverity": "P3",
+      "severityReasoning": "sort UI does nothing; cosmetic/usability, no writes",
+      "blocker": "Columns need DataTableColumnHeader renderers (production change). Test clicking Date Created header leaves sort at name asc against unmodified code",
+      "surfaced_bug": true,
+      "bugEvidence": "confirmed"
+    },
+    "4211-batch-creator-dialog.tsx": {
+      "classification": "deferred-for-volume",
+      "description": "Infusion write preflight ownership across store switch (batch-creator-dialog, infusion-bom) (closeable, not reached this run)",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "times_seen": 1,
+      "last_notified": "2026-12-02",
+      "likelySeverity": "P3",
+      "severityReasoning": "not assessed in depth"
+    },
+    "4212-manufacturing-recipes/page.tsx": {
+      "classification": "deferred-for-volume",
+      "description": "Recipes page edit/step-delete/export handoffs (closeable, not reached this run)",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "times_seen": 1,
+      "last_notified": "2026-12-02",
+      "likelySeverity": "P3",
+      "severityReasoning": "not assessed in depth"
+    },
+    "4274-ocs-settings-form.tsx": {
+      "classification": "deferred-for-volume",
+      "description": "OCS cross-action lock and dispatch-time revocation (closeable, not reached this run)",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "times_seen": 1,
+      "last_notified": "2026-12-02",
+      "likelySeverity": "P3",
+      "severityReasoning": "not assessed in depth"
+    },
+    "4138-ccrs-queue-doh-refresh": {
+      "classification": "deferred-for-volume",
+      "description": "CCRS Queue/DoH write refreshes own-store lists (closeable, not reached this run)",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "times_seen": 1,
+      "last_notified": "2026-12-02",
+      "likelySeverity": "P3",
+      "severityReasoning": "not assessed in depth"
+    },
+    "4259-zones-list-delete": {
+      "classification": "deferred-for-volume",
+      "description": "Zone delete clicked-row to refreshed list (closeable, not reached this run)",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "times_seen": 1,
+      "last_notified": "2026-12-02",
+      "likelySeverity": "P3",
+      "severityReasoning": "not assessed in depth"
     }
   }
 }

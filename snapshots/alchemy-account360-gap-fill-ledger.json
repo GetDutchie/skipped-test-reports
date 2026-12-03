@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": "1796123093.861249",
+  "last_processed_ts": "1796209507.176559",
   "entries": {
     "1095-apps/gtm/pipeline/api/src/routes/pipeline/deals-reads.ts": {
       "classification": "unclear",
@@ -527,6 +527,15 @@
       "last_seen": "2026-11-27",
       "times_seen": 1,
       "last_notified": "2026-11-27T14:30:00Z"
+    },
+    "412-api/src/data/traceSql-span-names": {
+      "classification": "unclear",
+      "reason": "traceSql wrappers across accounts/delivery-candidates/implementation* add span names with no behavior change; asserting them needs per-file mocked-db span harness, low value; deferred (only implementation-account-context asserts spans)",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "times_seen": 1,
+      "last_notified": "2026-12-02T14:30:00Z",
+      "surfaced_bug": false
     }
   }
 }
