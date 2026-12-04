@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": "1796296347.961959",
+  "last_processed_ts": "1796382590.499939",
   "entries": {
     "862-src/auth/use-assume-role-exit.ts": {
       "classification": "e2e-out-of-scope",
@@ -171,7 +171,7 @@
       "first_seen": "2026-10-08",
       "last_seen": "2026-11-04",
       "times_seen": 2,
-      "last_notified": "2026-11-26",
+      "last_notified": "2026-12-04",
       "likelySeverity": "P3",
       "severityReasoning": "Only which Campaign Insights tab opens by default; unit tests cover the selection logic and users can switch tabs (cosmetic, workaround exists).",
       "resolved": "2026-11-04 \u2014 obsolete: data-source-context.tsx deleted by brands-portal#1314 (Moloco/Kevel data-source provider removed)"
@@ -194,7 +194,7 @@
       "first_seen": "2026-10-15",
       "last_seen": "2026-11-10",
       "times_seen": 2,
-      "last_notified": "2026-11-26",
+      "last_notified": "2026-12-04",
       "likelySeverity": "P3",
       "severityReasoning": "Missing E2E check on purchase-order status rendering for a single brand; unit tests (orders/utils.test.ts, use-orders-data.test.ts) already cover these states."
     },
@@ -215,7 +215,7 @@
       "first_seen": "2026-10-26",
       "last_seen": "2026-10-28",
       "times_seen": 2,
-      "last_notified": "2026-11-26",
+      "last_notified": "2026-12-04",
       "likelySeverity": "P3",
       "severityReasoning": "Mis-rendered match-confidence label only if the backend sends a prototype-key string as confidence_level; single-brand Link Desk display issue, no revenue/compliance path."
     },
@@ -226,7 +226,7 @@
       "first_seen": "2026-11-03",
       "last_seen": "2026-11-04",
       "times_seen": 1,
-      "last_notified": "2026-11-26",
+      "last_notified": "2026-12-04",
       "likelySeverity": "P2",
       "severityReasoning": "If released before the backend enum, the catalog grid query fails for every brand that sorts by Subcategory (multi-account scope); clearing the sort is a workaround, no revenue/compliance path.",
       "resolved": "2026-11-04 \u2014 blocker cleared (Dutchie main now has LibraryProductSortByEnum.subcategory); brands-portal#1333 reopened with main merged in, ship-show + CI green"
@@ -249,7 +249,7 @@
       "first_seen": "2026-11-10",
       "last_seen": "2026-11-10",
       "times_seen": 1,
-      "last_notified": "2026-11-26",
+      "last_notified": "2026-12-04",
       "likelySeverity": "P3",
       "severityReasoning": "a flaky/ambiguous e2e wait, not a product defect; masks an update-mutation regression in one admin flow"
     },
@@ -271,7 +271,7 @@
       "first_seen": "2026-11-18",
       "last_seen": "2026-11-18",
       "times_seen": 1,
-      "last_notified": "2026-11-26",
+      "last_notified": "2026-12-04",
       "likelySeverity": "P3",
       "severityReasoning": "test-hygiene only; super-admin-only export"
     }
@@ -287,7 +287,8 @@
       "gap_keys": [
         "1532-src/pages/settings/users/new/index.tsx"
       ],
-      "pr_state": "open"
+      "pr_state": "merged",
+      "pr_merged_at": "2026-12-04 15:5xZ"
     },
     {
       "repo": "GetDutchie/brands-portal",
@@ -299,7 +300,8 @@
       "gap_keys": [
         "1521-src/pages/orders/detail/use-order-submit.test.ts"
       ],
-      "pr_state": "open"
+      "pr_state": "merged",
+      "pr_merged_at": "2026-12-04 15:5xZ"
     },
     {
       "repo": "GetDutchie/brands-portal",
@@ -311,7 +313,8 @@
       "gap_keys": [
         "1552-src/pages/settings/brands/edit/use-vertical-only-relationships.test.tsx"
       ],
-      "pr_state": "open"
+      "pr_state": "merged",
+      "pr_merged_at": "2026-12-04 15:5xZ"
     },
     {
       "repo": "GetDutchie/brands-portal",
@@ -323,7 +326,8 @@
       "gap_keys": [
         "1531-src/nexus/nexus-alpha-shell.tsx"
       ],
-      "pr_state": "open"
+      "pr_state": "merged",
+      "pr_merged_at": "2026-12-04 15:5xZ"
     }
   ]
 }
