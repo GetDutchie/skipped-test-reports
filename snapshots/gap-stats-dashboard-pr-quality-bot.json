@@ -8579,5 +8579,393 @@
       "src/lib/deals/helpers.ts"
     ],
     "fetchedAt": "2026-12-03T20:07:36.678Z"
+  },
+  "GetDutchie/brands-portal#1532": {
+    "title": "feat: replace portal page rollout for cut-over apps BRAND-4469",
+    "qualityComments": [
+      {
+        "path": "src/pages/settings/users/new/index.tsx",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "src/pages/settings/users/new/index.tsx",
+      "src/pages/settings/users/user-form-fields.rest.test.tsx",
+      "src/pages/settings/users/user-permission-preservation.test.ts",
+      "src/pages/settings/users/user-role-permissions.test.ts",
+      "src/pages/settings/users/user-role-permissions.ts",
+      "src/services/launch-darkly/use-darkly-launched-pages.test.ts",
+      "src/services/launch-darkly/use-darkly-launched-pages.ts"
+    ],
+    "fetchedAt": "2026-12-04T20:07:47.539Z"
+  },
+  "GetDutchie/brands-portal#1521": {
+    "title": "feat: Add payment terms to purchase orders BRAND-4400",
+    "qualityComments": [
+      {
+        "path": "src/contracts/purchase-orders.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/orders/detail/order-detail-drawer.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/orders/detail/use-order-submit.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/pages/orders/payment-terms/payment-terms.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/orders/detail/order-details-card.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/orders/detail/public-order-details-card.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/orders/payment-terms/payment-terms-field.test.tsx",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/pages/orders/payment-terms/payment-terms-field.test.tsx",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/pages/orders/detail/order-detail-drawer.test.tsx",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/pages/orders/create/index.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/orders/detail/order-details-card.test.tsx",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "src/api/operations/mutations/orders/save-draft-purchase-order.gql",
+      "src/api/operations/queries/orders/get-purchase-order.gql",
+      "src/contracts/purchase-orders.test.ts",
+      "src/contracts/purchase-orders.ts",
+      "src/pages/orders/create/create-order-details-card.tsx",
+      "src/pages/orders/create/index.test.ts",
+      "src/pages/orders/create/index.test.tsx",
+      "src/pages/orders/create/index.tsx",
+      "src/pages/orders/detail/drawer-body.tsx",
+      "src/pages/orders/detail/order-detail-drawer.test.tsx",
+      "src/pages/orders/detail/order-detail-drawer.tsx",
+      "src/pages/orders/detail/order-details-card.test.tsx",
+      "src/pages/orders/detail/order-details-card.tsx",
+      "src/pages/orders/detail/public-order-detail.test.tsx",
+      "src/pages/orders/detail/public-order-details-card.tsx",
+      "src/pages/orders/detail/submit-logic.test.ts",
+      "src/pages/orders/detail/submit-logic.ts",
+      "src/pages/orders/detail/use-order-submit.test.ts",
+      "src/pages/orders/detail/use-order-submit.ts",
+      "src/pages/orders/payment-terms/payment-terms-field.test.tsx",
+      "src/pages/orders/payment-terms/payment-terms-field.tsx",
+      "src/pages/orders/payment-terms/payment-terms.test.ts",
+      "src/pages/orders/payment-terms/payment-terms.ts",
+      "src/pages/orders/quick-discount/types.ts",
+      "src/services/launch-darkly/use-is-po-payment-terms-enabled.test.ts",
+      "src/services/launch-darkly/use-is-po-payment-terms-enabled.ts"
+    ],
+    "fetchedAt": "2026-12-04T20:07:48.691Z"
+  },
+  "GetDutchie/brands-portal#1552": {
+    "title": "eng(settings): fill Connect test gap — LSP vertical-only removal IDs and retry",
+    "qualityComments": [
+      {
+        "path": "src/pages/settings/brands/edit/use-vertical-only-relationships.test.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/settings/brands/edit/use-vertical-only-relationships.test.tsx",
+        "category": "Best practice"
+      }
+    ],
+    "changedPaths": [
+      "src/pages/settings/brands/edit/use-vertical-only-relationships.test.tsx"
+    ],
+    "fetchedAt": "2026-12-04T20:07:49.632Z"
+  },
+  "GetDutchie/brands-portal#1531": {
+    "title": "feat: enforce brand access per app in portal guards BRAND-4469",
+    "qualityComments": [
+      {
+        "path": "src/components/permission-route-guard.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/deterministic-landing-page.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/advertising/campaign-insights/index.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/promotions/campaign-detail/add-retailers/add-retailers-action.test.tsx",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/nexus/nexus-nav.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/routes/links.test.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/routes/links.test.ts",
+        "category": "Best practice"
+      }
+    ],
+    "changedPaths": [
+      "src/components/permission-route-guard.test.tsx",
+      "src/components/permission-route-guard.tsx",
+      "src/nexus/nexus-alpha-shell.tsx",
+      "src/nexus/nexus-nav.test.ts",
+      "src/nexus/nexus-nav.ts",
+      "src/pages/advertising/campaign-insights/index.test.tsx",
+      "src/pages/advertising/campaign-insights/index.tsx",
+      "src/pages/deterministic-landing-page.test.tsx",
+      "src/pages/deterministic-landing-page.tsx",
+      "src/pages/promotions/campaign-detail/add-retailers/add-retailers-action.test.tsx",
+      "src/pages/promotions/campaign-detail/add-retailers/add-retailers-action.tsx",
+      "src/routes/app-access-route-prefixes.test.ts",
+      "src/routes/links.test.ts",
+      "src/routes/links.ts",
+      "src/shell/index.test.tsx",
+      "src/shell/index.tsx"
+    ],
+    "fetchedAt": "2026-12-04T20:07:50.517Z"
+  },
+  "GetDutchie/brands-portal#1475": {
+    "title": "feat: rename Orders nav label to Purchase Orders BRAND-3328",
+    "qualityComments": [
+      {
+        "path": "src/pages/orders/list/index.tsx",
+        "category": "Pyramid"
+      }
+    ],
+    "changedPaths": [
+      "e2e/page-objects/orders-page.ts",
+      "src/nexus/nexus-alpha-shell.test.tsx",
+      "src/nexus/nexus-nav.test.ts",
+      "src/nexus/nexus-nav.ts",
+      "src/pages/orders/list/index.tsx",
+      "src/routes/links.test.ts",
+      "src/routes/links.ts"
+    ],
+    "fetchedAt": "2026-12-04T20:07:51.306Z"
+  },
+  "GetDutchie/brands-portal#1336": {
+    "title": "eng(nexus alpha): use effective permission enforcement, matching the classic shell",
+    "qualityComments": [],
+    "changedPaths": [
+      "src/nexus/nexus-alpha-shell.test.tsx",
+      "src/nexus/nexus-alpha-shell.tsx",
+      "src/nexus/nexus-page-guard.test.tsx"
+    ],
+    "fetchedAt": "2026-12-04T20:07:52.111Z"
+  },
+  "GetDutchie/brands-portal#1499": {
+    "title": "fix(users): apply brand ceilings in user editors BRAND-4404",
+    "qualityComments": [
+      {
+        "path": "src/pages/settings/users/edit/index.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/settings/users/edit/index.test.tsx",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/pages/settings/users/user-app-access-submission.test.tsx",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/pages/settings/users/user-form-fields.rest.test.tsx",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/pages/settings/users/use-user-app-access.ts",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "src/hooks/use-brand-app-permission-catalog.test.tsx",
+      "src/pages/settings/users/edit/index.test.tsx",
+      "src/pages/settings/users/edit/index.tsx",
+      "src/pages/settings/users/index.test.tsx",
+      "src/pages/settings/users/new/catalog-default.test.tsx",
+      "src/pages/settings/users/new/index.test.tsx",
+      "src/pages/settings/users/new/index.tsx",
+      "src/pages/settings/users/new/save-button-validity.test.tsx",
+      "src/pages/settings/users/styled.ts",
+      "src/pages/settings/users/use-user-app-access.test.tsx",
+      "src/pages/settings/users/use-user-app-access.ts",
+      "src/pages/settings/users/user-app-access-submission.test.tsx",
+      "src/pages/settings/users/user-form-fields.rest.test.tsx",
+      "src/pages/settings/users/user-form-fields.test.tsx",
+      "src/pages/settings/users/user-form-fields.tsx"
+    ],
+    "fetchedAt": "2026-12-04T20:07:52.835Z"
+  },
+  "GetDutchie/alchemy-account-360#418": {
+    "title": "perf(authz): stop paying 3.2 s per request for account scope",
+    "qualityComments": [
+      {
+        "path": "api/src/lib/fga-account-scope.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "api/src/lib/fga-account-scope.test.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "api/src/lib/fga-account-scope.test.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "api/src/lib/account-read-scope.ts",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "AGENTS.md",
+      "api/src/lib/account-read-scope.test.ts",
+      "api/src/lib/account-read-scope.ts",
+      "api/src/routes/accounts.test.ts",
+      "api/src/routes/accounts.ts",
+      "api/src/routes/adoption.ts",
+      "api/src/routes/billing.ts",
+      "api/src/routes/gmv-vitals.ts",
+      "api/src/routes/insights.ts",
+      "api/src/routes/risks.ts",
+      "docs/observability.md"
+    ],
+    "fetchedAt": "2026-12-04T20:07:53.999Z"
+  },
+  "GetDutchie/alchemy-account-360#420": {
+    "title": "ci: run integration gates only before merge",
+    "qualityComments": [],
+    "changedPaths": [
+      ".github/workflows/ci.yml"
+    ],
+    "fetchedAt": "2026-12-04T20:07:54.728Z"
+  },
+  "GetDutchie/alchemy-account-360#50": {
+    "title": "Paved platform cutover: /api/v1 surface, data resources, internal opportunities contract, vendored-warehouse removal",
+    "qualityComments": [],
+    "changedPaths": [
+      ".npmrc",
+      "CLAUDE.md",
+      "README.md",
+      "alchemy/datadog/dashboard.json",
+      "alchemy/datadog/monitors.json",
+      "api/own-db-only-gate.test.ts",
+      "api/own-db-only.test.ts",
+      "api/src/alias-parity.test.ts",
+      "api/src/bootstrap.test.ts",
+      "api/src/data-read/context.ts",
+      "api/src/data-read/domains.ts",
+      "api/src/data-read/gong.test.ts",
+      "api/src/data-read/gong.ts",
+      "api/src/data-read/index.ts",
+      "api/src/data-read/product-feedback.test.ts",
+      "api/src/data-read/product-feedback.ts",
+      "api/src/data-read/voice.test.ts",
+      "api/src/data-read/voice.ts",
+      "api/src/data/account-products.ts",
+      "api/src/data/accounts.ts",
+      "api/src/data/db-readers.live.test.ts",
+      "api/src/data/db-readers.test.ts",
+      "api/src/data/db-readers.ts",
+      "api/src/data/gong-competitors.ts",
+      "api/src/data/index.ts",
+      "api/src/data/limits.ts",
+      "api/src/data/opportunities.ts",
+      "api/src/data/page-rows.ts",
+      "api/src/data/resources.test.ts",
+      "api/src/db.ts",
+      "api/src/index.ts",
+      "api/src/index.wiring.test.ts",
+      "api/src/internal-surface.test.ts",
+      "api/src/lib/account-dedup-conflicts.ts",
+      "api/src/lib/derive.ts",
+      "api/src/lib/group-shares.ts",
+      "api/src/lib/health-override.ts",
+      "api/src/lib/implementation-project-upsert.ts",
+      "api/src/lib/internal-callers.test.ts",
+      "api/src/lib/internal-callers.ts",
+      "api/src/lib/manager-chain.ts",
+      "api/src/lib/nightly.ts",
+      "api/src/lib/owner-tuples.ts",
+      "api/src/owned-tables.ts",
+      "api/src/routes-internal/opportunities.parity.live.test.ts",
+      "api/src/routes-internal/opportunities.test.ts",
+      "api/src/routes-internal/opportunities.ts",
+      "api/src/routes/accounts.live.test.ts",
+      "api/src/routes/accounts.search.live.test.ts",
+      "api/src/routes/accounts.test.ts",
+      "api/src/routes/accounts.ts",
+      "api/src/routes/activities.test.ts",
+      "api/src/routes/activities.ts",
+      "api/src/routes/adoption.live.test.ts",
+      "api/src/routes/adoption.test.ts",
+      "api/src/routes/adoption.ts",
+      "api/src/routes/billing.fga-scope.test.ts",
+      "api/src/routes/billing.live.test.ts",
+      "api/src/routes/billing.test.ts",
+      "api/src/routes/billing.ts",
+      "api/src/routes/brief.test.ts",
+      "api/src/routes/brief.ts",
+      "api/src/routes/competitors.test.ts",
+      "api/src/routes/competitors.ts",
+      "api/src/routes/concerns.helpers.ts",
+      "api/src/routes/concerns.test.ts",
+      "api/src/routes/concerns.ts",
+      "api/src/routes/feedback.test.ts",
+      "api/src/routes/forward-health.test.ts",
+      "api/src/routes/forward-health.ts",
+      "api/src/routes/gmv-vitals.fga-scope.test.ts",
+      "api/src/routes/gmv-vitals.test.ts",
+      "api/src/routes/gmv-vitals.ts",
+      "api/src/routes/insights.fga-scope.test.ts",
+      "api/src/routes/insights.search.live.test.ts",
+      "api/src/routes/insights.test.ts",
+      "api/src/routes/insights.ts",
+      "api/src/routes/intelligence.helpers.ts",
+      "api/src/routes/intelligence.test.ts",
+      "api/src/routes/intelligence.ts",
+      "api/src/routes/internal-gong.live.test.ts",
+      "api/src/routes/internal-gong.test.ts",
+      "api/src/routes/internal-gong.ts",
+      "api/src/routes/pipeline-proxy.test.ts",
+      "api/src/routes/pipeline-proxy.ts",
+      "api/src/routes/postlive.test.ts",
+      "api/src/routes/postlive.ts",
+      "api/src/routes/preferences.live.test.ts",
+      "api/src/routes/preferences.test.ts",
+      "api/src/routes/preferences.ts",
+      "api/src/routes/risks.fga-scope.test.ts",
+      "api/src/routes/risks.live.test.ts",
+      "api/src/routes/risks.test.ts",
+      "api/src/routes/risks.ts",
+      "api/src/routes/starred.live.test.ts",
+      "api/src/routes/starred.test.ts",
+      "api/src/routes/starred.ts",
+      "api/src/routes/talk-track.fga-scope.test.ts",
+      "api/src/routes/talk-track.ts",
+      "api/src/server.ts"
+    ],
+    "fetchedAt": "2026-12-04T20:07:55.646Z"
   }
 }
