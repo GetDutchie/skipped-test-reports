@@ -275,5 +275,55 @@
       "likelySeverity": "P3",
       "severityReasoning": "test-hygiene only; super-admin-only export"
     }
-  }
+  },
+  "generated_prs": [
+    {
+      "repo": "GetDutchie/brands-portal",
+      "number": 1561,
+      "node_id": "PR_kwDOOW0iBc8AAAABULykJA",
+      "base": "main",
+      "created_head_sha": "11775460262fa1810e1dc3bc09d899a61140910f",
+      "run_id": "connect-gf-20261204T153718Z",
+      "gap_keys": [
+        "1532-src/pages/settings/users/new/index.tsx"
+      ],
+      "pr_state": "open"
+    },
+    {
+      "repo": "GetDutchie/brands-portal",
+      "number": 1562,
+      "node_id": "PR_kwDOOW0iBc8AAAABULyoSw",
+      "base": "main",
+      "created_head_sha": "089c0647f9cf1dfe87196a4cac041a96b5162ac2",
+      "run_id": "connect-gf-20261204T153718Z",
+      "gap_keys": [
+        "1521-src/pages/orders/detail/use-order-submit.test.ts"
+      ],
+      "pr_state": "open"
+    },
+    {
+      "repo": "GetDutchie/brands-portal",
+      "number": 1563,
+      "node_id": "PR_kwDOOW0iBc8AAAABULyq3g",
+      "base": "main",
+      "created_head_sha": "cce18b484fb25b17a03e01a895a85b3e20b964f4",
+      "run_id": "connect-gf-20261204T153718Z",
+      "gap_keys": [
+        "1552-src/pages/settings/brands/edit/use-vertical-only-relationships.test.tsx"
+      ],
+      "pr_state": "open"
+    },
+    {
+      "repo": "GetDutchie/brands-portal",
+      "number": 1564,
+      "node_id": "PR_kwDOOW0iBc8AAAABULytiw",
+      "base": "main",
+      "created_head_sha": "dd99c60d4bd083086873200a4963be51e8232321",
+      "run_id": "connect-gf-20261204T153718Z",
+      "gap_keys": [
+        "1531-src/nexus/nexus-alpha-shell.tsx"
+      ],
+      "pr_state": "open"
+    }
+  ]
 }
