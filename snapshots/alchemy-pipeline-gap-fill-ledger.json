@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": "run-46870591110-2026-12-02",
+  "last_processed_ts": "run-47095445880-2026-12-03",
   "entries": {
     "77-alchemy/sandbox.yaml": {
       "classification": "needs-production-change",
@@ -216,6 +216,13 @@
       "last_seen": "2026-11-27",
       "times_seen": 1,
       "last_notified": "2026-11-27"
+    },
+    "163-src/api/handlers/deals-reads.ts": {
+      "classification": "closed",
+      "pr": 164,
+      "last_seen": "2026-12-03",
+      "times_seen": 1,
+      "last_notified": "2026-12-03"
     }
   }
 }
