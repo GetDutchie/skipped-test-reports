@@ -549,7 +549,11 @@
       "gap_keys": [
         "418"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "2ec18d4eef28d0cdd36b7644188523713385b920",
+        "at": "2026-12-04T14:16:49Z"
+      }
     },
     {
       "repo": "GetDutchie/alchemy-account-360",
@@ -561,7 +565,11 @@
       "gap_keys": [
         "418"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "fcf527df9cd026ceb3a7711a3424b2d112040a80",
+        "at": "2026-12-04T14:16:49Z"
+      }
     }
   ]
 }
