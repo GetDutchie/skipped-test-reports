@@ -537,5 +537,31 @@
       "last_notified": "2026-12-02T14:30:00Z",
       "surfaced_bug": false
     }
-  }
+  },
+  "generated_prs": [
+    {
+      "repo": "GetDutchie/alchemy-account-360",
+      "number": 443,
+      "node_id": "PR_kwDOUqgyVs8AAAABUKUhSQ",
+      "base": "main",
+      "created_head_sha": "2ec18d4eef28d0cdd36b7644188523713385b920",
+      "run_id": "alchemy-a360-run-20261204T140202Z",
+      "gap_keys": [
+        "418"
+      ],
+      "pr_state": "open"
+    },
+    {
+      "repo": "GetDutchie/alchemy-account-360",
+      "number": 444,
+      "node_id": "PR_kwDOUqgyVs8AAAABUKUkWg",
+      "base": "main",
+      "created_head_sha": "fcf527df9cd026ceb3a7711a3424b2d112040a80",
+      "run_id": "alchemy-a360-run-20261204T140202Z",
+      "gap_keys": [
+        "418"
+      ],
+      "pr_state": "open"
+    }
+  ]
 }
