@@ -628,11 +628,14 @@
       "gap_keys": [
         "293-api/src/lib/playbook-leaderboard-sql.ts"
       ],
-      "pr_state": "pending_automerge",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "57e9ba3fa7c84bce84e41e582206d6a78cb6a456",
         "at": "2026-12-07T15:00:00Z"
-      }
+      },
+      "pr_merge_sha": "6ffae37a8a8c5a1351f572861fc7714e8080e20e",
+      "pr_merged_at": "2026-12-07 14:33Z",
+      "enqueue_attempts": 1
     },
     {
       "repo": "GetDutchie/alchemy-account-360",
@@ -645,7 +648,11 @@
         "433-api/src/routes/activities.ts",
         "433-api/src/routes/telemetry.ts"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "24c9abaee1f50c6cd153fbb9cf88eee4bb0d0ad4",
+        "at": "2026-12-07T14:50:00Z"
+      }
     },
     {
       "repo": "GetDutchie/alchemy-account-360",
