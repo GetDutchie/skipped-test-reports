@@ -545,6 +545,38 @@
       "times_seen": 1,
       "last_notified": "2026-12-04T14:30:00Z",
       "surfaced_bug": false
+    },
+    "460-alchemy/datadog/monitors.json": {
+      "classification": "unclear",
+      "justification": "monitor config only; no unit-testable behavior",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "times_seen": 1,
+      "last_notified": "2026-12-07T14:30:00Z"
+    },
+    "423-alchemy/stable.yaml": {
+      "classification": "unclear",
+      "justification": "manifest only; repo rule says manifests are not tested here",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "times_seen": 1,
+      "last_notified": "2026-12-07T14:30:00Z"
+    },
+    "436-drizzle/own/0053_read_path_indexes.sql": {
+      "classification": "unclear",
+      "justification": "migration/indexes only; plan tests landed in #437/#441/#442",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "times_seen": 1,
+      "last_notified": "2026-12-07T14:30:00Z"
+    },
+    "433-api/src/routes/preferences.ts+playbook-contributions.ts+data/sf-users.ts+data/playbook.ts+lib/playbook-acting-user.ts": {
+      "classification": "unclear",
+      "justification": "deferred: span wrappers not yet covered (activities/starred/competitors/telemetry done in #471); pick up next run",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "times_seen": 1,
+      "last_notified": "2026-12-07T14:30:00Z"
     }
   },
   "generated_prs": [
@@ -595,6 +627,31 @@
       "run_id": "alchemy-a360-run-20261207T140132Z",
       "gap_keys": [
         "293-api/src/lib/playbook-leaderboard-sql.ts"
+      ],
+      "pr_state": "open"
+    },
+    {
+      "repo": "GetDutchie/alchemy-account-360",
+      "number": 471,
+      "node_id": "PR_kwDOUqgyVs8AAAABU1Z6EQ",
+      "base": "main",
+      "created_head_sha": "b13c3f8f8702b2f21004644fec3532dc156a8032",
+      "run_id": "alchemy-a360-run-20261207T140132Z",
+      "gap_keys": [
+        "433-api/src/routes/activities.ts",
+        "433-api/src/routes/telemetry.ts"
+      ],
+      "pr_state": "open"
+    },
+    {
+      "repo": "GetDutchie/alchemy-account-360",
+      "number": 472,
+      "node_id": "PR_kwDOUqgyVs8AAAABU1d2oA",
+      "base": "main",
+      "created_head_sha": "cf6bc4c30fccb554f53370008385d7ecfd93281c",
+      "run_id": "alchemy-a360-run-20261207T140132Z",
+      "gap_keys": [
+        "438-api/src/data-read/gong.ts"
       ],
       "pr_state": "open"
     }
