@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": "1796382220.268389",
+  "last_processed_ts": "1796641545.814669",
   "entries": {
     "1095-apps/gtm/pipeline/api/src/routes/pipeline/deals-reads.ts": {
       "classification": "unclear",
@@ -648,11 +648,14 @@
         "433-api/src/routes/activities.ts",
         "433-api/src/routes/telemetry.ts"
       ],
-      "pr_state": "pending_automerge",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "24c9abaee1f50c6cd153fbb9cf88eee4bb0d0ad4",
         "at": "2026-12-07T14:50:00Z"
-      }
+      },
+      "pr_merge_sha": "05469d145131fca8eb159e52dc7fb232537a8637",
+      "pr_merged_at": "2026-12-07 14:46Z",
+      "enqueue_attempts": 1
     },
     {
       "repo": "GetDutchie/alchemy-account-360",
@@ -664,11 +667,14 @@
       "gap_keys": [
         "438-api/src/data-read/gong.ts"
       ],
-      "pr_state": "pending_automerge",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "cf6bc4c30fccb554f53370008385d7ecfd93281c",
         "at": "2026-12-07T14:52:00Z"
-      }
+      },
+      "pr_merge_sha": "2a0034765e5d95db9287b03ff6a3f3291c7f1b02",
+      "pr_merged_at": "2026-12-07 14:47Z",
+      "enqueue_attempts": 1
     }
   ]
 }
