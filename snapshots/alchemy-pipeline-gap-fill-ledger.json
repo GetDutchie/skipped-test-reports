@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": "run-47323783691-2026-12-04",
+  "last_processed_ts": "run-47808591946-2026-12-07",
   "entries": {
     "77-alchemy/sandbox.yaml": {
       "classification": "needs-production-change",
@@ -126,7 +126,8 @@
       "ticket_fingerprint": "alchemy-pipeline-136-14ce5d4fb0",
       "jira_key": "ALCH-899",
       "jira_url": "https://dutchie.atlassian.net/browse/ALCH-899",
-      "ticket_filed_at": "2026-12-04"
+      "ticket_filed_at": "2026-12-04",
+      "ticket_resolved_at": "2026-12-07"
     },
     "137-src/workers/temporal/activities.ts": {
       "classification": "closed",
@@ -231,6 +232,19 @@
       "last_seen": "2026-12-03",
       "times_seen": 1,
       "last_notified": "2026-12-03"
+    },
+    "171-src/ui/pages/PipelineView.tsx": {
+      "classification": "unclear",
+      "reason": "hasOwn guards on fixed column-ID maps unreachable from UI; pinning brittle",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "times_seen": 1,
+      "last_notified": "2026-12-07"
+    },
+    "171-src/__tests__/ui/PipelineView.unit.test.tsx": {
+      "classification": "already-covered",
+      "reason": "sourceLabels.unit.test renders PipelineView",
+      "last_seen": "2026-12-07"
     }
   }
 }
