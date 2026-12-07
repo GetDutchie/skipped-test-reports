@@ -339,7 +339,11 @@
       "gap_keys": [
         "1573-src/pages/promotions/simple-wizard/sandbox-preview.ts"
       ],
-      "pr_state": "open"
+      "pr_state": "open",
+      "merge_intent": {
+        "head": "2a20c5e4779e8e28f036fc4af36faa67d84cc756",
+        "at": "2026-12-07 16:00Z"
+      }
     },
     {
       "repo": "GetDutchie/brands-portal",
@@ -351,7 +355,11 @@
       "gap_keys": [
         "1573-src/pages/promotions/simple-wizard/configuration/use-qualifying-catalog.ts"
       ],
-      "pr_state": "open"
+      "pr_state": "open",
+      "merge_intent": {
+        "head": "ead4eb0bd970b464b689970fcaa9dc0d5b52d3c3",
+        "at": "2026-12-07 16:00Z"
+      }
     },
     {
       "repo": "GetDutchie/brands-portal",
@@ -363,7 +371,11 @@
       "gap_keys": [
         "1573-src/pages/promotions/simple-wizard/index.tsx"
       ],
-      "pr_state": "open"
+      "pr_state": "open",
+      "merge_intent": {
+        "head": "729af7fe72bd9c01cecf0b594d1c29004b1e287f",
+        "at": "2026-12-07 16:00Z"
+      }
     },
     {
       "repo": "GetDutchie/brands-portal",
@@ -375,7 +387,11 @@
       "gap_keys": [
         "1560-src/pages/promotions/simple-wizard/configuration/index.tsx"
       ],
-      "pr_state": "open"
+      "pr_state": "open",
+      "merge_intent": {
+        "head": "01f5c8adf3e62b496bc679a35e751ca42ed82949",
+        "at": "2026-12-07 16:00Z"
+      }
     },
     {
       "repo": "GetDutchie/brands-portal",
@@ -387,7 +403,11 @@
       "gap_keys": [
         "1568-src/pages/promotions/simple-wizard/configuration/flat-filter-modal.tsx"
       ],
-      "pr_state": "open"
+      "pr_state": "open",
+      "merge_intent": {
+        "head": "e641b4647b0cbe0025166010ce1e15a92a11a82f",
+        "at": "2026-12-07 16:00Z"
+      }
     },
     {
       "repo": "GetDutchie/brands-portal",
@@ -412,7 +432,11 @@
         "1529-src/pages/promotions/simple-wizard/configuration/qualifying-products-card.tsx",
         "1568-src/pages/promotions/simple-wizard/configuration/qualifying-products-card.tsx"
       ],
-      "pr_state": "open"
+      "pr_state": "open",
+      "merge_intent": {
+        "head": "4010f6c6b7729f41f03ae8a77e1293b3248965f2",
+        "at": "2026-12-07 16:00Z"
+      }
     }
   ]
 }
