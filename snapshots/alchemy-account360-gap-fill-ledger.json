@@ -628,7 +628,11 @@
       "gap_keys": [
         "293-api/src/lib/playbook-leaderboard-sql.ts"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "57e9ba3fa7c84bce84e41e582206d6a78cb6a456",
+        "at": "2026-12-07T15:00:00Z"
+      }
     },
     {
       "repo": "GetDutchie/alchemy-account-360",
