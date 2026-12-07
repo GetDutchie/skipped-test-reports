@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": "run-47095445880-2026-12-03",
+  "last_processed_ts": "run-47323783691-2026-12-04",
   "entries": {
     "77-alchemy/sandbox.yaml": {
       "classification": "needs-production-change",
@@ -11,7 +11,7 @@
       "first_seen": "2026-11-04",
       "last_seen": "2026-11-18",
       "times_seen": 1,
-      "last_notified": "2026-11-26",
+      "last_notified": "2026-12-04",
       "likelySeverity": "N/A (forced-analogy: P3)",
       "severityReasoning": "Misleading manifest comment only; runtime behavior is correct and tested. The closest analogy is internal-tooling doc drift (P3)."
     },
@@ -24,7 +24,7 @@
       "first_seen": "2026-11-11",
       "last_seen": "2026-11-18",
       "times_seen": 1,
-      "last_notified": "2026-11-26",
+      "last_notified": "2026-12-04",
       "likelySeverity": "N/A (forced-analogy: P3)",
       "severityReasoning": "internal tool; closest analogy"
     },
@@ -51,7 +51,7 @@
       "first_seen": "2026-11-11",
       "last_seen": "2026-11-18",
       "times_seen": 1,
-      "last_notified": "2026-11-26",
+      "last_notified": "2026-12-04",
       "likelySeverity": "N/A (forced-analogy: P2)",
       "severityReasoning": "internal tool; closest analogy"
     },
@@ -82,7 +82,7 @@
       "first_seen": "2026-11-19",
       "last_seen": "2026-11-19",
       "times_seen": 1,
-      "last_notified": "2026-11-26",
+      "last_notified": "2026-12-04",
       "note": "superseded by PR #140"
     },
     "132-src/integrations/salesforce/client.ts": {
@@ -115,10 +115,18 @@
       "surfaced_bug": true,
       "bugEvidence": "confirmed",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-11-20",
+      "last_seen": "2026-12-04",
       "times_seen": 1,
-      "last_notified": "2026-11-27",
-      "likelySeverity": "P3"
+      "last_notified": "2026-12-04",
+      "likelySeverity": "P3",
+      "repro_sha": "ecabc96647a8e3a4069db7a2e2d00855513ad688",
+      "repro_test": "src/__tests__/api/deals-reads.integration.test.ts \u203a trims surrounding whitespace before matching on the list route",
+      "repro_output": "expected [] to deeply equal ['opp-by-account']",
+      "ticket_state": "filed",
+      "ticket_fingerprint": "alchemy-pipeline-136-14ce5d4fb0",
+      "jira_key": "ALCH-899",
+      "jira_url": "https://dutchie.atlassian.net/browse/ALCH-899",
+      "ticket_filed_at": "2026-12-04"
     },
     "137-src/workers/temporal/activities.ts": {
       "classification": "closed",
@@ -133,7 +141,7 @@
       "first_seen": "2026-11-23",
       "last_seen": "2026-11-23",
       "times_seen": 1,
-      "last_notified": "2026-11-23"
+      "last_notified": "2026-12-04"
     },
     "141-alchemy/datadog/monitors.json": {
       "classification": "unclear",
@@ -141,7 +149,7 @@
       "first_seen": "2026-11-23",
       "last_seen": "2026-11-23",
       "times_seen": 1,
-      "last_notified": "2026-11-26",
+      "last_notified": "2026-12-04",
       "likelySeverity": "N/A (forced-analogy: P3)"
     },
     "147-src/api/agent.ts": {
@@ -151,7 +159,7 @@
       "first_seen": "2026-11-24",
       "last_seen": "2026-11-24",
       "times_seen": 1,
-      "last_notified": "2026-11-24",
+      "last_notified": "2026-12-04",
       "likelySeverity": "N/A (forced-analogy: P3)"
     },
     "142-vitest.config.ts": {
@@ -193,7 +201,7 @@
       "first_seen": null,
       "last_seen": "2026-11-26",
       "times_seen": 1,
-      "last_notified": "2026-11-26",
+      "last_notified": "2026-12-04",
       "likelySeverity": null,
       "severityReasoning": null,
       "note": "behaviour-equivalent to client nulling; unobservable"
