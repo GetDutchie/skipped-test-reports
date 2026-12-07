@@ -664,7 +664,11 @@
       "gap_keys": [
         "438-api/src/data-read/gong.ts"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "cf6bc4c30fccb554f53370008385d7ecfd93281c",
+        "at": "2026-12-07T14:52:00Z"
+      }
     }
   ]
 }
