@@ -14,7 +14,11 @@
       "gap_keys": [
         "835-principal-directory.ts"
       ],
-      "pr_state": "open"
+      "pr_state": "open",
+      "merge_intent": {
+        "head": "9c1f5d1eef78615c30a3e9541c9685e3cf0d4e97",
+        "at": "2026-12-07 18:50Z"
+      }
     },
     {
       "kind": "test",
