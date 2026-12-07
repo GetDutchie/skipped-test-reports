@@ -8967,5 +8967,179 @@
       "api/src/server.ts"
     ],
     "fetchedAt": "2026-12-04T20:07:55.646Z"
+  },
+  "GetDutchie/brands-portal#1573": {
+    "title": "fix(promotions): Restore super-admin family previews BRAND-4518",
+    "qualityComments": [
+      {
+        "path": "src/pages/promotions/simple-wizard/configuration/use-qualifying-catalog.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/promotions/simple-wizard/index.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/promotions/simple-wizard/index.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/promotions/simple-wizard/sandbox-preview.ts",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "src/pages/promotions/simple-wizard/configuration/flat-filter-modal.test.tsx",
+      "src/pages/promotions/simple-wizard/configuration/qualifying-products-card.test.tsx",
+      "src/pages/promotions/simple-wizard/configuration/qualifying-products-card.tsx",
+      "src/pages/promotions/simple-wizard/configuration/use-qualifying-catalog.test.ts",
+      "src/pages/promotions/simple-wizard/configuration/use-qualifying-catalog.ts",
+      "src/pages/promotions/simple-wizard/configuration/use-qualifying-filter-data.test.ts",
+      "src/pages/promotions/simple-wizard/index.test.tsx",
+      "src/pages/promotions/simple-wizard/index.tsx",
+      "src/pages/promotions/simple-wizard/sandbox-preview.ts",
+      "src/pages/promotions/simple-wizard/summary/index.test.tsx",
+      "src/pages/promotions/simple-wizard/summary/index.tsx"
+    ],
+    "fetchedAt": "2026-12-07T20:08:19.845Z"
+  },
+  "GetDutchie/brands-portal#1560": {
+    "title": "feat(promotions): Add BFD qualifying product restrictions BRAND-4518",
+    "qualityComments": [
+      {
+        "path": "src/pages/promotions/simple-wizard/index.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/promotions/simple-wizard/state/filters.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/promotions/simple-wizard/configuration/use-qualifying-catalog.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/promotions/simple-wizard/configuration/flat-filter-modal.tsx",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/pages/promotions/simple-wizard/configuration/qualifying-products-card.test.tsx",
+        "category": "Best practice"
+      }
+    ],
+    "changedPaths": [
+      "src/pages/promotions/simple-wizard/api/build-create-discount-campaign-input.test.ts",
+      "src/pages/promotions/simple-wizard/api/build-create-discount-campaign-input.ts",
+      "src/pages/promotions/simple-wizard/configuration/flat-filter-modal.test.tsx",
+      "src/pages/promotions/simple-wizard/configuration/flat-filter-modal.tsx",
+      "src/pages/promotions/simple-wizard/configuration/index.tsx",
+      "src/pages/promotions/simple-wizard/configuration/qualifying-products-card.test.tsx",
+      "src/pages/promotions/simple-wizard/configuration/qualifying-products-card.tsx",
+      "src/pages/promotions/simple-wizard/configuration/styled.ts",
+      "src/pages/promotions/simple-wizard/configuration/use-qualifying-catalog.test.ts",
+      "src/pages/promotions/simple-wizard/configuration/use-qualifying-catalog.ts",
+      "src/pages/promotions/simple-wizard/configuration/use-qualifying-filter-data.test.ts",
+      "src/pages/promotions/simple-wizard/configuration/use-qualifying-filter-data.ts",
+      "src/pages/promotions/simple-wizard/index.test.tsx",
+      "src/pages/promotions/simple-wizard/index.tsx",
+      "src/pages/promotions/simple-wizard/state/filters.test.ts",
+      "src/pages/promotions/simple-wizard/state/filters.ts",
+      "src/pages/promotions/simple-wizard/step-validators/configuration.test.ts",
+      "src/pages/promotions/simple-wizard/step-validators/configuration.ts",
+      "src/pages/promotions/simple-wizard/summary/configuration-card.test.tsx",
+      "src/pages/promotions/simple-wizard/summary/configuration-card.tsx"
+    ],
+    "fetchedAt": "2026-12-07T20:08:20.793Z"
+  },
+  "GetDutchie/brands-portal#1568": {
+    "title": "fix(promotions): Refine qualifying products picker UX BRAND-4518",
+    "qualityComments": [
+      {
+        "path": "src/pages/promotions/simple-wizard/configuration/flat-filter-modal.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/promotions/simple-wizard/configuration/qualifying-products-card.tsx",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "src/pages/promotions/simple-wizard/configuration/details-fields.test.tsx",
+      "src/pages/promotions/simple-wizard/configuration/details-fields.tsx",
+      "src/pages/promotions/simple-wizard/configuration/flat-filter-modal.test.tsx",
+      "src/pages/promotions/simple-wizard/configuration/flat-filter-modal.tsx",
+      "src/pages/promotions/simple-wizard/configuration/qualifying-products-card.test.tsx",
+      "src/pages/promotions/simple-wizard/configuration/qualifying-products-card.tsx",
+      "src/pages/promotions/simple-wizard/configuration/styled.ts"
+    ],
+    "fetchedAt": "2026-12-07T20:08:21.619Z"
+  },
+  "GetDutchie/brands-portal#1561": {
+    "title": "eng(settings): fill Connect test gap — create-user per-app cutover submission",
+    "qualityComments": [
+      {
+        "path": "src/pages/settings/users/new/index.test.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/settings/users/new/index.test.tsx",
+        "category": "Pyramid"
+      }
+    ],
+    "changedPaths": [
+      "src/pages/settings/users/new/index.test.tsx"
+    ],
+    "fetchedAt": "2026-12-07T20:08:22.488Z"
+  },
+  "GetDutchie/brands-portal#1529": {
+    "title": "fix(promotions): remove the BFD funding-brand selector",
+    "qualityComments": [
+      {
+        "path": "src/pages/promotions/simple-wizard/index.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/promotions/simple-wizard/index.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/promotions/simple-wizard/state/index.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/promotions/simple-wizard/configuration/qualifying-products-card.tsx",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "src/pages/promotions/simple-wizard/configuration/qualifying-products-card.test.tsx",
+      "src/pages/promotions/simple-wizard/configuration/qualifying-products-card.tsx",
+      "src/pages/promotions/simple-wizard/configuration/styled.ts",
+      "src/pages/promotions/simple-wizard/configuration/use-creating-brand.test.ts",
+      "src/pages/promotions/simple-wizard/configuration/use-creating-brand.ts",
+      "src/pages/promotions/simple-wizard/configuration/use-qualifying-catalog.test.ts",
+      "src/pages/promotions/simple-wizard/configuration/use-qualifying-catalog.ts",
+      "src/pages/promotions/simple-wizard/details/funding-brand-card.test.tsx",
+      "src/pages/promotions/simple-wizard/details/funding-brand-card.tsx",
+      "src/pages/promotions/simple-wizard/details/index.test.tsx",
+      "src/pages/promotions/simple-wizard/details/index.tsx",
+      "src/pages/promotions/simple-wizard/details/styled.ts",
+      "src/pages/promotions/simple-wizard/index.test.tsx",
+      "src/pages/promotions/simple-wizard/index.tsx",
+      "src/pages/promotions/simple-wizard/retailers/use-lsp-filter-options.test.tsx",
+      "src/pages/promotions/simple-wizard/retailers/use-lsp-filter-options.ts",
+      "src/pages/promotions/simple-wizard/retailers/use-not-carried-retailer-preview.test.tsx",
+      "src/pages/promotions/simple-wizard/retailers/use-not-carried-retailer-preview.ts",
+      "src/pages/promotions/simple-wizard/retailers/use-select-entire-region.test.tsx",
+      "src/pages/promotions/simple-wizard/retailers/use-select-entire-region.ts",
+      "src/pages/promotions/simple-wizard/state/details.ts",
+      "src/pages/promotions/simple-wizard/state/index.test.tsx",
+      "src/pages/promotions/simple-wizard/state/index.tsx",
+      "src/pages/promotions/simple-wizard/summary/details-card.test.tsx",
+      "src/pages/promotions/simple-wizard/summary/details-card.tsx",
+      "src/utils/helpers.test.ts",
+      "src/utils/helpers.ts"
+    ],
+    "fetchedAt": "2026-12-07T20:08:23.569Z"
   }
 }
