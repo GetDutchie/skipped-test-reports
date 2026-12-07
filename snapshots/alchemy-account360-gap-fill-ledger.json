@@ -585,6 +585,18 @@
       "pr_merge_sha": "4d14c94fe9c60932003041e9c1d72c377fd13d56",
       "pr_merged_at": "2026-12-04 14:23Z",
       "enqueue_attempts": 1
+    },
+    {
+      "repo": "GetDutchie/alchemy-account-360",
+      "number": 470,
+      "node_id": "PR_kwDOUqgyVs8AAAABU1SvQg",
+      "base": "main",
+      "created_head_sha": "57e9ba3fa7c84bce84e41e582206d6a78cb6a456",
+      "run_id": "alchemy-a360-run-20261207T140132Z",
+      "gap_keys": [
+        "293-api/src/lib/playbook-leaderboard-sql.ts"
+      ],
+      "pr_state": "open"
     }
   ]
 }
