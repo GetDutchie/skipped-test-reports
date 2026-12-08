@@ -1069,7 +1069,8 @@
       "ticket_fingerprint": "dutchie-nexus-4342-c64cb2f228",
       "jira_key": "NEXUS-1412",
       "jira_url": "https://dutchie.atlassian.net/browse/NEXUS-1412",
-      "ticket_filed_at": "2026-12-03"
+      "ticket_filed_at": "2026-12-03",
+      "ticket_resolved_at": "2026-12-07"
     },
     "4186-apps/nexus/src/_migrated/back-office/receives/receive-editor-items.tsx (prompt reopens after permission restore)": {
       "first_seen": "2026-12-03",
