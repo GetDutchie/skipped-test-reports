@@ -1,7 +1,22 @@
 {
   "schema_version": 1,
-  "last_processed_ts": "1796666228.413139",
-  "entries": {},
+  "last_processed_ts": "1796739728.184579",
+  "entries": {
+    "876-package.json": {
+      "classification": "unclear",
+      "reason": "dependency bumps, no unit-testable seam",
+      "last_seen": "2026-12-08",
+      "times_seen": 1,
+      "last_notified": "2026-12-08"
+    },
+    "851-src/workers/temporal/activities.ts": {
+      "classification": "unclear",
+      "reason": "default Account 360 discovery path has no injection seam; needs real network",
+      "last_seen": "2026-12-08",
+      "times_seen": 1,
+      "last_notified": "2026-12-08"
+    }
+  },
   "generated_prs": [
     {
       "kind": "test",
