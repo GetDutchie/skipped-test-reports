@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": "1796307941.029469",
+  "last_processed_ts": "1796750730.591279",
   "entries": {
     "1646-apps/nexus/src/pages/inventory/audits/audit-form-sheet.tsx": {
       "classification": "e2e-out-of-scope",
@@ -1132,6 +1132,17 @@
       "last_notified": null,
       "classification": "deferred-for-volume",
       "description": "Stale coverage risk (Medium): Product Feed pending reference lookup across warm A->B company switch (closeable, not reached)"
+    },
+    "4573-wurk-tabs-reconnect-after-fallback": {
+      "classification": "unclear",
+      "description": "After Employees->disconnect fallback, reconnect jumps back to Employees (stale tab state); intended behavior undecided. PR #4650 open with the disconnect test.",
+      "blocker": "product decision; staying on Settings needs a production change in wurk-tabs.tsx",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "times_seen": 1,
+      "last_notified": "2026-12-08",
+      "likelySeverity": "P3",
+      "severityReasoning": "settings UI tab selection; no revenue/compliance path"
     }
   },
   "generated_prs": [
@@ -1146,7 +1157,8 @@
       "gap_keys": [
         "4573-wurk-tabs.tsx"
       ],
-      "pr_state": "open"
+      "pr_state": "open",
+      "pr_blocker": "reviewer reconnect-behavior suggestion needs product decision / production change"
     },
     {
       "kind": "test",
@@ -1159,11 +1171,13 @@
       "gap_keys": [
         "4558-receive-editor-page.tsx"
       ],
-      "pr_state": "pending_automerge",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "1cb1ac1571f9f3420ea79f04a5dae10d51e71c8d",
         "at": "2026-12-08 19:50Z"
-      }
+      },
+      "pr_merged_at": "2026-12-08 20:05Z",
+      "pr_merge_sha": "16c63ee09e2391eaea41511656c17786df15f020"
     }
   ]
 }
