@@ -1159,7 +1159,11 @@
       "gap_keys": [
         "4558-receive-editor-page.tsx"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "1cb1ac1571f9f3420ea79f04a5dae10d51e71c8d",
+        "at": "2026-12-08 19:50Z"
+      }
     }
   ]
 }
