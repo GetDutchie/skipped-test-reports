@@ -687,7 +687,12 @@
       "gap_keys": [
         "433-spans-preferences-sfusers"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "ae93558234f0693222c7c35ad0e17eef39b2150c",
+        "at": "2026-12-08T14:38:25Z"
+      },
+      "enqueue_attempts": 0
     },
     {
       "kind": "test",
@@ -700,7 +705,12 @@
       "gap_keys": [
         "433-spans-playbook-contributions"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "90ff087533bc1946808de007ca4bbd88f86e9c4b",
+        "at": "2026-12-08T14:38:25Z"
+      },
+      "enqueue_attempts": 0
     }
   ]
 }
