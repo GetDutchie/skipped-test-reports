@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": "1796641545.814669",
+  "last_processed_ts": "1796727848.239139",
   "entries": {
     "1095-apps/gtm/pipeline/api/src/routes/pipeline/deals-reads.ts": {
       "classification": "unclear",
@@ -572,11 +572,24 @@
     },
     "433-api/src/routes/preferences.ts+playbook-contributions.ts+data/sf-users.ts+data/playbook.ts+lib/playbook-acting-user.ts": {
       "classification": "unclear",
-      "justification": "deferred: span wrappers not yet covered (activities/starred/competitors/telemetry done in #471); pick up next run",
+      "justification": "deferred: preferences, playbook-contributions, sf-users spans done (#478, #479); remaining: data/playbook.ts traceSql wrappers and lib/playbook-acting-user.ts principal-by-subject span",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "times_seen": 1,
       "last_notified": "2026-12-07T14:30:00Z"
+    },
+    "457-api/src/routes/intelligence.ts::inputHash-no-prompt-version": {
+      "classification": "needs-production-change",
+      "reason": "intelligence computeInputHash has no prompt version (concerns has CONCERNS_PROMPT_VERSION + test), so summaries cached from the old unfenced prompt can still be served; a test cannot express the missing version without a production change",
+      "severity": "Low",
+      "source_pr": 457,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "times_seen": 1,
+      "last_notified": "2026-12-08T14:30:00Z",
+      "surfaced_bug": true,
+      "bugEvidence": "suspected",
+      "likely_severity": "N/A (forced-analogy: P3)"
     }
   },
   "generated_prs": [
@@ -675,6 +688,46 @@
       "pr_merge_sha": "2a0034765e5d95db9287b03ff6a3f3291c7f1b02",
       "pr_merged_at": "2026-12-07 14:47Z",
       "enqueue_attempts": 1
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/alchemy-account-360",
+      "number": 478,
+      "node_id": "PR_kwDOUqgyVs8AAAABVJi73Q",
+      "base": "main",
+      "created_head_sha": "54c7bcdee7b592a731f4aefd7e11d81714a2b283",
+      "run_id": "alchemy-a360-run-20261208T140130Z-1444",
+      "gap_keys": [
+        "433-spans-preferences-sfusers"
+      ],
+      "pr_state": "merged",
+      "merge_intent": {
+        "head": "ae93558234f0693222c7c35ad0e17eef39b2150c",
+        "at": "2026-12-08T14:38:25Z"
+      },
+      "enqueue_attempts": 1,
+      "pr_merged_at": "2026-12-08T14:45:21Z",
+      "pr_merge_sha": "f2652ae65aa85ea3978f620d254e2086eddcb2de"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/alchemy-account-360",
+      "number": 479,
+      "node_id": "PR_kwDOUqgyVs8AAAABVJmp2A",
+      "base": "main",
+      "created_head_sha": "cf3a46d2277e334bc3c169f614821a34060694d1",
+      "run_id": "alchemy-a360-run-20261208T140130Z-1444",
+      "gap_keys": [
+        "433-spans-playbook-contributions"
+      ],
+      "pr_state": "merged",
+      "merge_intent": {
+        "head": "90ff087533bc1946808de007ca4bbd88f86e9c4b",
+        "at": "2026-12-08T14:38:25Z"
+      },
+      "enqueue_attempts": 1,
+      "pr_merged_at": "2026-12-08T14:46:06Z",
+      "pr_merge_sha": "dbbabb994d6212ee2cabb2aefcdc0bf3d7bb402f"
     }
   ]
 }

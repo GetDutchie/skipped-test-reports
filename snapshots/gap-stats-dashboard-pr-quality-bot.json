@@ -9141,5 +9141,285 @@
       "src/utils/helpers.ts"
     ],
     "fetchedAt": "2026-12-07T20:08:23.569Z"
+  },
+  "GetDutchie/brands-portal#1582": {
+    "title": "eng: remove PO payment terms flag BRAND-4494",
+    "qualityComments": [
+      {
+        "path": "src/pages/orders/create/index.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/orders/detail/public-order-details-card.tsx",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "src/pages/orders/create/index.test.tsx",
+      "src/pages/orders/create/index.tsx",
+      "src/pages/orders/detail/order-detail-drawer.test.tsx",
+      "src/pages/orders/detail/order-detail-drawer.tsx",
+      "src/pages/orders/detail/public-order-detail.test.tsx",
+      "src/pages/orders/detail/public-order-details-card.tsx",
+      "src/pages/orders/detail/use-order-submit.test.ts",
+      "src/pages/orders/detail/use-order-submit.ts",
+      "src/services/launch-darkly/use-is-po-payment-terms-enabled.test.ts",
+      "src/services/launch-darkly/use-is-po-payment-terms-enabled.ts"
+    ],
+    "fetchedAt": "2026-12-08T20:05:58.286Z"
+  },
+  "GetDutchie/brands-portal#1570": {
+    "title": "fix(transfer): redeem a transfer token only once BRAND-4537",
+    "qualityComments": [
+      {
+        "path": "src/pages/transfer.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/transfer.test.tsx",
+        "category": "While you're here (optional)"
+      }
+    ],
+    "changedPaths": [
+      "src/pages/transfer.test.tsx",
+      "src/pages/transfer.tsx"
+    ],
+    "fetchedAt": "2026-12-08T20:05:59.145Z"
+  },
+  "GetDutchie/brands-portal#1578": {
+    "title": "eng(promotions): fill Connect test gap — configuration step wiring",
+    "qualityComments": [
+      {
+        "path": "src/pages/promotions/simple-wizard/configuration/index.test.tsx",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "src/pages/promotions/simple-wizard/configuration/index.test.tsx"
+    ],
+    "fetchedAt": "2026-12-08T20:05:59.977Z"
+  },
+  "GetDutchie/brands-portal#1577": {
+    "title": "eng(promotions): fill Connect test gap — wizard parent switch reset",
+    "qualityComments": [
+      {
+        "path": "src/pages/promotions/simple-wizard/index.test.tsx",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "src/pages/promotions/simple-wizard/index.test.tsx"
+    ],
+    "fetchedAt": "2026-12-08T20:06:00.926Z"
+  },
+  "GetDutchie/brands-portal#1581": {
+    "title": "eng(promotions): fill Connect test gap — qualifying brand scope label",
+    "qualityComments": [
+      {
+        "path": "src/pages/promotions/simple-wizard/configuration/qualifying-products-card.test.tsx",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/pages/promotions/simple-wizard/configuration/qualifying-products-card.test.tsx",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "src/pages/promotions/simple-wizard/configuration/qualifying-products-card.test.tsx"
+    ],
+    "fetchedAt": "2026-12-08T20:06:01.936Z"
+  },
+  "GetDutchie/brands-portal#1547": {
+    "title": "feat: Default Insights product name to retailer name BRAND-4445",
+    "qualityComments": [
+      {
+        "path": "src/pages/insights/inventory-details-table/use-columns.tsx",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "src/api/operations/queries/insights/locations/get-brand-location-products-overview.gql",
+      "src/api/operations/queries/insights/lsps/get-brand-lsp-products-overview.gql",
+      "src/pages/insights/__mocks/index.ts",
+      "src/pages/insights/hooks/use-insights-query-params.test.ts",
+      "src/pages/insights/hooks/use-insights-query-params.ts",
+      "src/pages/insights/inventory-details-table/inventory-details-table-header.test.tsx",
+      "src/pages/insights/inventory-details-table/inventory-type-control.test.tsx",
+      "src/pages/insights/inventory-details-table/product-controls.test.tsx",
+      "src/pages/insights/inventory-details-table/product-controls.tsx",
+      "src/pages/insights/inventory-details-table/renderers.test.tsx",
+      "src/pages/insights/inventory-details-table/renderers.tsx",
+      "src/pages/insights/inventory-details-table/use-columns.test.ts",
+      "src/pages/insights/inventory-details-table/use-columns.tsx",
+      "src/pages/insights/tooltip-contents.tsx",
+      "src/pages/insights/utils/obfuscate-inventory-data.test.ts",
+      "src/pages/insights/utils/obfuscate-inventory-data.ts"
+    ],
+    "fetchedAt": "2026-12-08T20:06:02.964Z"
+  },
+  "GetDutchie/alchemy-implementation#876": {
+    "title": "chore(deps): take the 2026-12-07 train and retire the release-age gate",
+    "qualityComments": [],
+    "changedPaths": [
+      ".github/workflows/alchemy-ci.yml",
+      ".npmrc",
+      "package-lock.json",
+      "package.json"
+    ],
+    "fetchedAt": "2026-12-08T20:06:03.901Z"
+  },
+  "GetDutchie/alchemy-implementation#819": {
+    "title": "ci: add scheduled test-coverage audit",
+    "qualityComments": [],
+    "changedPaths": [
+      ".github/workflows/test-coverage-audit.yml"
+    ],
+    "fetchedAt": "2026-12-08T20:06:04.838Z"
+  },
+  "GetDutchie/alchemy-implementation#848": {
+    "title": "eng: group the accounts list on the stored Account 360 family before paging",
+    "qualityComments": [
+      {
+        "path": "src/db/account-family-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/api/routes/implementation-account-routes.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/api/routes/implementation-account-routes.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/api/routes/implementation-account-routes.ts",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "docs/implementation/account-family.md",
+      "docs/implementation/account-index-filters.md",
+      "docs/observability.md",
+      "src/__tests__/api/routes/accounts-index-stored-family.integration.test.ts",
+      "src/__tests__/api/routes/accounts-list-spans.integration.test.ts",
+      "src/__tests__/db/account-family-roots.unit.test.ts",
+      "src/__tests__/helpers/live-seed.ts",
+      "src/api/routes/implementation-account-routes.ts",
+      "src/db/account-family-pg.ts"
+    ],
+    "fetchedAt": "2026-12-08T20:06:05.741Z"
+  },
+  "GetDutchie/alchemy-implementation#843": {
+    "title": "fix(accounts): sort singleton rows with verified family roots by displayed name",
+    "qualityComments": [
+      {
+        "path": "src/lib/implementation/account-index-query.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/api/routes/implementation-account-routes.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/api/routes/implementation-account-routes.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/api/routes/implementation-account-routes.ts",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "src/__tests__/api/routes/implementation-accounts-index.integration.test.ts",
+      "src/__tests__/helpers/ui/features/implementation-views/accounts-index-emulator.ts",
+      "src/__tests__/lib/implementation/account-index-query.unit.test.ts",
+      "src/api/routes/implementation-account-routes.ts",
+      "src/lib/implementation/account-index-query.ts"
+    ],
+    "fetchedAt": "2026-12-08T20:06:06.812Z"
+  },
+  "GetDutchie/alchemy-implementation#851": {
+    "title": "eng: store the account family when intake or the backfill puts a new account in use",
+    "qualityComments": [
+      {
+        "path": "src/workers/temporal/activities.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/workers/temporal/activities.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/workers/temporal/account-family-fill.integration.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/__tests__/workers/temporal/account-family-fill.integration.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/__tests__/workers/temporal/account-family-fill.integration.test.ts",
+        "category": "Best practice"
+      }
+    ],
+    "changedPaths": [
+      "docs/implementation/account-family.md",
+      "src/__tests__/workers/temporal/account-family-fill.integration.test.ts",
+      "src/api/implementation-repository.ts",
+      "src/db/implementation-repository-pg.ts",
+      "src/workers/temporal/account-family-fill.ts",
+      "src/workers/temporal/activities.ts"
+    ],
+    "fetchedAt": "2026-12-08T20:06:07.932Z"
+  },
+  "GetDutchie/alchemy-implementation#846": {
+    "title": "eng: store each in-use account's Account 360 company and ownership group",
+    "qualityComments": [
+      {
+        "path": "src/integrations/account-360/account-360-reader.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/integrations/account-360/account-360-account-families.unit.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/db/implementation-repository-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/helpers/live-seed.ts",
+        "category": "Needs your judgment"
+      }
+    ],
+    "changedPaths": [
+      "AGENTS.md",
+      "docs/implementation/account-family.md",
+      "docs/temporal-schedules.md",
+      "src/__tests__/db/account-rekey-tables.unit.test.ts",
+      "src/__tests__/db/legacy-principal-id-remap.integration.test.ts",
+      "src/__tests__/db/migration-baseline.integration.test.ts",
+      "src/__tests__/db/schema/schema.unit.test.ts",
+      "src/__tests__/helpers/live-seed.ts",
+      "src/__tests__/integrations/account-360/account-360-account-families.unit.test.ts",
+      "src/__tests__/workers/temporal/account-family-refresh-activity.integration.test.ts",
+      "src/__tests__/workers/temporal/worker-activities.unit.test.ts",
+      "src/__tests__/workers/temporal/workflows-ticks.unit.test.ts",
+      "src/__tests__/workers/worker.unit.test.ts",
+      "src/api/implementation-repository.ts",
+      "src/db/account-drift-rekey-pg.ts",
+      "src/db/drizzle/0043_account_family.sql",
+      "src/db/drizzle/meta/_journal.json",
+      "src/db/implementation-repository-pg.ts",
+      "src/db/schema/account-family.ts",
+      "src/db/schema/index.ts",
+      "src/integrations/account-360/account-360-reader.ts",
+      "src/workers/activities.ts",
+      "src/workers/schedules.ts",
+      "src/workers/temporal/activities.ts",
+      "src/workers/temporal/worker-activities.ts",
+      "src/workers/temporal/workflows.ts"
+    ],
+    "fetchedAt": "2026-12-08T20:06:08.720Z"
   }
 }

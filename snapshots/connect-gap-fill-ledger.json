@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": "1796641793.419189",
+  "last_processed_ts": "1796728183.333969",
   "entries": {
     "862-src/auth/use-assume-role-exit.ts": {
       "classification": "e2e-out-of-scope",
@@ -52,7 +52,7 @@
       "first_seen": "2026-09-17",
       "last_seen": "2026-09-17",
       "times_seen": 1,
-      "last_notified": "2026-11-30",
+      "last_notified": "2026-12-08",
       "likelySeverity": "P2",
       "severityReasoning": "public-menu purchase path, revenue-adjacent"
     },
@@ -73,7 +73,7 @@
       "first_seen": "2026-09-18",
       "last_seen": "2026-09-18",
       "times_seen": 1,
-      "last_notified": "2026-11-30",
+      "last_notified": "2026-12-08",
       "likelySeverity": "P2",
       "severityReasoning": "public PO write path"
     },
@@ -84,7 +84,7 @@
       "first_seen": "2026-09-18",
       "last_seen": "2026-09-18",
       "times_seen": 1,
-      "last_notified": "2026-11-30",
+      "last_notified": "2026-12-08",
       "likelySeverity": "P3",
       "severityReasoning": "internal admin assume-role tool"
     },
@@ -95,7 +95,7 @@
       "first_seen": "2026-09-18",
       "last_seen": "2026-09-18",
       "times_seen": 1,
-      "last_notified": "2026-11-30",
+      "last_notified": "2026-12-08",
       "likelySeverity": "P3",
       "severityReasoning": "dead code, no runtime caller"
     },
@@ -106,7 +106,7 @@
       "first_seen": "2026-09-18",
       "last_seen": "2026-09-18",
       "times_seen": 1,
-      "last_notified": "2026-11-30",
+      "last_notified": "2026-12-08",
       "likelySeverity": "P3",
       "severityReasoning": "column display only"
     },
@@ -117,7 +117,7 @@
       "first_seen": "2026-09-18",
       "last_seen": "2026-09-18",
       "times_seen": 1,
-      "last_notified": "2026-11-30",
+      "last_notified": "2026-12-08",
       "likelySeverity": "P3",
       "severityReasoning": "internal admin assume-role tool"
     },
@@ -128,7 +128,7 @@
       "first_seen": "2026-09-18",
       "last_seen": "2026-09-18",
       "times_seen": 1,
-      "last_notified": "2026-11-30",
+      "last_notified": "2026-12-08",
       "likelySeverity": "P2, bordering P3",
       "severityReasoning": "cart state on public order flow"
     },
@@ -139,7 +139,7 @@
       "first_seen": "2026-09-21",
       "last_seen": "2026-09-21",
       "times_seen": 1,
-      "last_notified": "2026-11-30",
+      "last_notified": "2026-12-08",
       "likelySeverity": "P3",
       "severityReasoning": "display-only read-only PO detail"
     },
@@ -150,7 +150,7 @@
       "first_seen": "2026-09-22",
       "last_seen": "2026-09-22",
       "times_seen": 1,
-      "last_notified": "2026-11-30",
+      "last_notified": "2026-12-08",
       "likelySeverity": "P2",
       "severityReasoning": "public ordering flow"
     },
@@ -183,7 +183,7 @@
       "first_seen": "2026-10-09",
       "last_seen": "2026-11-06",
       "times_seen": 1,
-      "last_notified": "2026-11-30",
+      "last_notified": "2026-12-08",
       "likelySeverity": "P3",
       "severityReasoning": "dev-only proxy config"
     },
@@ -444,6 +444,111 @@
         "at": "2026-12-07 16:00Z"
       },
       "pr_merged_at": "2026-12-07 16:0xZ"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/brands-portal",
+      "number": 1588,
+      "node_id": "PR_kwDOOW0iBc8AAAABVLdtkA",
+      "base": "main",
+      "created_head_sha": "8f5ef1099ccca65bc3e4afbe03edbbb541813443",
+      "run_id": "connect-gf-20261208T153414Z",
+      "gap_keys": [
+        "1582-src/pages/orders/create/index.tsx"
+      ],
+      "pr_state": "merged",
+      "pr_merged_at": "2026-12-08T16:23:33Z",
+      "pr_merge_sha": "afa1816b3429bc9944bdc29db6f71a938a158163"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/brands-portal",
+      "number": 1589,
+      "node_id": "PR_kwDOOW0iBc8AAAABVLdzMQ",
+      "base": "main",
+      "created_head_sha": "3a6ece8bbb234a6d19277020083944c60779de15",
+      "run_id": "connect-gf-20261208T153414Z",
+      "gap_keys": [
+        "1582-src/pages/orders/detail/public-order-details-card.tsx"
+      ],
+      "pr_state": "merged",
+      "pr_merged_at": "2026-12-08T16:24:02Z",
+      "pr_merge_sha": "7700fb4240e757dc55046fad58da45bfac5036b1"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/brands-portal",
+      "number": 1590,
+      "node_id": "PR_kwDOOW0iBc8AAAABVLd3yQ",
+      "base": "main",
+      "created_head_sha": "596b0e09a568cf2c3bdf0e6ccf6e6ef6e590ff16",
+      "run_id": "connect-gf-20261208T153414Z",
+      "gap_keys": [
+        "1570-src/pages/transfer.tsx"
+      ],
+      "pr_state": "merged",
+      "pr_merged_at": "2026-12-08T16:24:24Z",
+      "pr_merge_sha": "89886633dcf08d0e2964e47da263ad10d8b883fd"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/brands-portal",
+      "number": 1591,
+      "node_id": "PR_kwDOOW0iBc8AAAABVLd7vQ",
+      "base": "main",
+      "created_head_sha": "c8bed5467ba6c779f463f9e1da079df7ccf257b2",
+      "run_id": "connect-gf-20261208T153414Z",
+      "gap_keys": [
+        "1578-configuration/index.tsx"
+      ],
+      "pr_state": "merged",
+      "pr_merged_at": "2026-12-08T16:24:48Z",
+      "pr_merge_sha": "8907fa8114c8c45ca526ea2bb079422a545a61f7"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/brands-portal",
+      "number": 1592,
+      "node_id": "PR_kwDOOW0iBc8AAAABVLeAtQ",
+      "base": "main",
+      "created_head_sha": "14d4bfb70d0098befbeea799dba19c084234d8b7",
+      "run_id": "connect-gf-20261208T153414Z",
+      "gap_keys": [
+        "1577-simple-wizard/index.tsx"
+      ],
+      "pr_state": "merged",
+      "pr_merged_at": "2026-12-08T16:25:13Z",
+      "pr_merge_sha": "48a35ce20b69a2103148e1916eb4379b0869450b"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/brands-portal",
+      "number": 1593,
+      "node_id": "PR_kwDOOW0iBc8AAAABVLeE3Q",
+      "base": "main",
+      "created_head_sha": "3a7d431a06ee9cb7b1813f17815498a6fbb582f3",
+      "run_id": "connect-gf-20261208T153414Z",
+      "gap_keys": [
+        "1581-qualifying-products-card.tsx"
+      ],
+      "pr_state": "merged",
+      "pr_merged_at": "2026-12-08T16:25:37Z",
+      "pr_merge_sha": "adedafb3d29502be30e626fcea81c8d695b620be"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/brands-portal",
+      "number": 1594,
+      "node_id": "PR_kwDOOW0iBc8AAAABVLeKFQ",
+      "base": "main",
+      "created_head_sha": "8f892d337ed5c49f44106f64eee7eae0eef3457e",
+      "run_id": "connect-gf-20261208T153414Z",
+      "gap_keys": [
+        "1547-use-columns.tsx"
+      ],
+      "pr_state": "merged",
+      "pr_merged_at": "2026-12-08T16:26:01Z",
+      "pr_merge_sha": "02e73ff97b2491dceac3b65b21b8a6cd58a77a44"
     }
   ]
 }
