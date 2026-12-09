@@ -740,7 +740,11 @@
       "gap_keys": [
         "484-api/src/routes/accounts.ts"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "cf3db5f50796bd62b156627e6ca3ef6de441e88c",
+        "at": "2026-12-09 14:21Z"
+      }
     },
     {
       "kind": "test",
@@ -753,7 +757,11 @@
       "gap_keys": [
         "482-drizzle/own/0056_embedding_inline_storage.sql"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "c3bc3a36a12e7e7545b803570e7198a5ba56b82b",
+        "at": "2026-12-09 14:21Z"
+      }
     }
   ]
 }
