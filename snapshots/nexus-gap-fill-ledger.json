@@ -1230,6 +1230,32 @@
         "4696-allotment-link"
       ],
       "pr_state": "open"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/dutchie-nexus",
+      "number": 4705,
+      "node_id": "PR_kwDOR_PUbs8AAAABVefHfQ",
+      "base": "develop",
+      "created_head_sha": "fdee2c85f82671d726f58e6657d94ce91192c3e7",
+      "run_id": "run-20261209T144146",
+      "gap_keys": [
+        "4576-site-verification-save"
+      ],
+      "pr_state": "open"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/dutchie-nexus",
+      "number": 4706,
+      "node_id": "PR_kwDOR_PUbs8AAAABVefSoA",
+      "base": "develop",
+      "created_head_sha": "5a01d0841e58f4b21c30075ba0497a26d3117356",
+      "run_id": "run-20261209T144146",
+      "gap_keys": [
+        "4594-signal-tower-regrouped"
+      ],
+      "pr_state": "open"
     }
   ]
 }
