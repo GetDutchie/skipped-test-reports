@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": "1796750730.591279",
+  "last_processed_ts": 1796825482.423629,
   "entries": {
     "1646-apps/nexus/src/pages/inventory/audits/audit-form-sheet.tsx": {
       "classification": "e2e-out-of-scope",
@@ -1143,6 +1143,46 @@
       "last_notified": "2026-12-08",
       "likelySeverity": "P3",
       "severityReasoning": "settings UI tab selection; no revenue/compliance path"
+    },
+    "4695-mcp-consent": {
+      "classification": "deferred",
+      "description": "Stale-risk #4695 (MCP consent) not inspected this run; deferred for volume",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "times_seen": 1,
+      "last_notified": "2026-12-09"
+    },
+    "4681-market-movers": {
+      "classification": "deferred",
+      "description": "Stale-risk #4681 (Market Movers) not inspected this run; deferred for volume",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "times_seen": 1,
+      "last_notified": "2026-12-09"
+    },
+    "4671-stale": {
+      "classification": "deferred",
+      "description": "Stale-risk #4671 not inspected this run; deferred for volume",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "times_seen": 1,
+      "last_notified": "2026-12-09"
+    },
+    "4654-stale": {
+      "classification": "deferred",
+      "description": "Stale-risk #4654 (2 assertions) not inspected this run; deferred for volume",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "times_seen": 1,
+      "last_notified": "2026-12-09"
+    },
+    "4431-stale": {
+      "classification": "deferred",
+      "description": "Stale-risk #4431 not inspected this run; deferred for volume",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "times_seen": 1,
+      "last_notified": "2026-12-09"
     }
   },
   "generated_prs": [
@@ -1190,7 +1230,7 @@
       "gap_keys": [
         "4642-project-task-tools"
       ],
-      "pr_state": "open"
+      "pr_state": "merged"
     },
     {
       "kind": "test",
@@ -1203,7 +1243,7 @@
       "gap_keys": [
         "4128-event-url-probe"
       ],
-      "pr_state": "open"
+      "pr_state": "merged"
     },
     {
       "kind": "test",
@@ -1216,7 +1256,7 @@
       "gap_keys": [
         "4697-fees-rutc-flag"
       ],
-      "pr_state": "open"
+      "pr_state": "merged"
     },
     {
       "kind": "test",
@@ -1242,7 +1282,7 @@
       "gap_keys": [
         "4576-site-verification-save"
       ],
-      "pr_state": "open"
+      "pr_state": "merged"
     },
     {
       "kind": "test",
@@ -1255,7 +1295,7 @@
       "gap_keys": [
         "4594-signal-tower-regrouped"
       ],
-      "pr_state": "open"
+      "pr_state": "merged"
     }
   ]
 }
