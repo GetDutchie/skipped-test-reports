@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": "1796750730.591279",
+  "last_processed_ts": 1796825482.423629,
   "entries": {
     "1646-apps/nexus/src/pages/inventory/audits/audit-form-sheet.tsx": {
       "classification": "e2e-out-of-scope",
@@ -1143,6 +1143,46 @@
       "last_notified": "2026-12-08",
       "likelySeverity": "P3",
       "severityReasoning": "settings UI tab selection; no revenue/compliance path"
+    },
+    "4695-mcp-consent": {
+      "classification": "deferred",
+      "description": "Stale-risk #4695 (MCP consent) not inspected this run; deferred for volume",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "times_seen": 1,
+      "last_notified": "2026-12-09"
+    },
+    "4681-market-movers": {
+      "classification": "deferred",
+      "description": "Stale-risk #4681 (Market Movers) not inspected this run; deferred for volume",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "times_seen": 1,
+      "last_notified": "2026-12-09"
+    },
+    "4671-stale": {
+      "classification": "deferred",
+      "description": "Stale-risk #4671 not inspected this run; deferred for volume",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "times_seen": 1,
+      "last_notified": "2026-12-09"
+    },
+    "4654-stale": {
+      "classification": "deferred",
+      "description": "Stale-risk #4654 (2 assertions) not inspected this run; deferred for volume",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "times_seen": 1,
+      "last_notified": "2026-12-09"
+    },
+    "4431-stale": {
+      "classification": "deferred",
+      "description": "Stale-risk #4431 not inspected this run; deferred for volume",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "times_seen": 1,
+      "last_notified": "2026-12-09"
     }
   },
   "generated_prs": [
@@ -1157,7 +1197,7 @@
       "gap_keys": [
         "4573-wurk-tabs.tsx"
       ],
-      "pr_state": "open",
+      "pr_state": "merged",
       "pr_blocker": "reviewer reconnect-behavior suggestion needs product decision / production change"
     },
     {
@@ -1178,6 +1218,84 @@
       },
       "pr_merged_at": "2026-12-08 20:05Z",
       "pr_merge_sha": "16c63ee09e2391eaea41511656c17786df15f020"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/dutchie-nexus",
+      "number": 4700,
+      "node_id": "PR_kwDOR_PUbs8AAAABVeaYnw",
+      "base": "develop",
+      "created_head_sha": "d1515087601137929fc5e68d31f7644c42195c36",
+      "run_id": "run-20261209T144146",
+      "gap_keys": [
+        "4642-project-task-tools"
+      ],
+      "pr_state": "merged"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/dutchie-nexus",
+      "number": 4701,
+      "node_id": "PR_kwDOR_PUbs8AAAABVea17g",
+      "base": "develop",
+      "created_head_sha": "25b7d6c0c2a5969d25691c8e0725af69b825602d",
+      "run_id": "run-20261209T144146",
+      "gap_keys": [
+        "4128-event-url-probe"
+      ],
+      "pr_state": "merged"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/dutchie-nexus",
+      "number": 4702,
+      "node_id": "PR_kwDOR_PUbs8AAAABVea_CQ",
+      "base": "develop",
+      "created_head_sha": "6e92a5808fa7f571e6ad4ac37b8aeeb785465a27",
+      "run_id": "run-20261209T144146",
+      "gap_keys": [
+        "4697-fees-rutc-flag"
+      ],
+      "pr_state": "merged"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/dutchie-nexus",
+      "number": 4703,
+      "node_id": "PR_kwDOR_PUbs8AAAABVebI1A",
+      "base": "develop",
+      "created_head_sha": "67ab0ec72118cd7e053db2a2e1c534aae818ef65",
+      "run_id": "run-20261209T144146",
+      "gap_keys": [
+        "4696-allotment-link"
+      ],
+      "pr_state": "open"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/dutchie-nexus",
+      "number": 4705,
+      "node_id": "PR_kwDOR_PUbs8AAAABVefHfQ",
+      "base": "develop",
+      "created_head_sha": "fdee2c85f82671d726f58e6657d94ce91192c3e7",
+      "run_id": "run-20261209T144146",
+      "gap_keys": [
+        "4576-site-verification-save"
+      ],
+      "pr_state": "merged"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/dutchie-nexus",
+      "number": 4706,
+      "node_id": "PR_kwDOR_PUbs8AAAABVefSoA",
+      "base": "develop",
+      "created_head_sha": "5a01d0841e58f4b21c30075ba0497a26d3117356",
+      "run_id": "run-20261209T144146",
+      "gap_keys": [
+        "4594-signal-tower-regrouped"
+      ],
+      "pr_state": "merged"
     }
   ]
 }
