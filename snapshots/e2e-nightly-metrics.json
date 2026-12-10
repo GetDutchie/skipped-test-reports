@@ -1804,6 +1804,25 @@
         "commit": "5595428",
         "run_timestamp": "2026-12-09T07:33:06.243619Z"
       }
+    },
+    {
+      "date": "2026-12-10",
+      "back_office": {
+        "flaky": 0,
+        "failed": 0,
+        "total": null,
+        "branch": null,
+        "commit": null,
+        "run_timestamp": "2026-12-10T06:24:13.010269Z"
+      },
+      "pos": {
+        "flaky": 0,
+        "failed": 0,
+        "total": 406,
+        "branch": "develop",
+        "commit": "fc3cd3e",
+        "run_timestamp": "2026-12-10T07:24:55.784559Z"
+      }
     }
   ],
   "thrash_candidates": [
