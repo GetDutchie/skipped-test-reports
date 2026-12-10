@@ -778,7 +778,11 @@
       "gap_keys": [
         "422-api/src/temporal/activities.ts"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "9454053be8b10341b9d09c2a9729f1ccffce94a0",
+        "at": "2026-12-10 14:37Z"
+      }
     },
     {
       "kind": "test",
@@ -792,7 +796,11 @@
         "493-registry.ts",
         "493-ActivityTimeline.tsx"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "7cd80b96ec3b0c3e2da8fca6aa1e27b926336ba6",
+        "at": "2026-12-10 14:37Z"
+      }
     },
     {
       "kind": "test",
@@ -805,7 +813,11 @@
       "gap_keys": [
         "492-panels/shared.tsx"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "b8de8bef9f2f30c579c3e7cd99a936a9cf2fd794",
+        "at": "2026-12-10 14:37Z"
+      }
     }
   ]
 }
