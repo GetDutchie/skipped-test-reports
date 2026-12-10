@@ -1,86 +1,139 @@
 {
- "schema_version": 1,
- "last_processed_ts": "1796816213.0",
- "entries": {
-  "876-package.json": {
-   "classification": "unclear",
-   "reason": "dependency bumps, no unit-testable seam",
-   "last_seen": "2026-12-08",
-   "times_seen": 1,
-   "last_notified": "2026-12-08"
+  "schema_version": 1,
+  "last_processed_ts": "1796816213.0",
+  "entries": {
+    "876-package.json": {
+      "classification": "unclear",
+      "reason": "dependency bumps, no unit-testable seam",
+      "last_seen": "2026-12-08",
+      "times_seen": 1,
+      "last_notified": "2026-12-08"
+    },
+    "851-src/workers/temporal/activities.ts": {
+      "classification": "unclear",
+      "reason": "default Account 360 discovery path has no injection seam; needs real network",
+      "last_seen": "2026-12-08",
+      "times_seen": 1,
+      "last_notified": "2026-12-08"
+    },
+    "886-src/db/reporting/reports/speed.ts+overview.ts": {
+      "classification": "unclear",
+      "reason": "stale-risk: shareableUpstream wrapping/joins only observable via heavy reporting integration harness; indirectly covered by reporting-result-cache integration test",
+      "last_seen": "2026-12-09",
+      "times_seen": 1,
+      "last_notified": "2026-12-09"
+    },
+    "862-scripts/audit-worked-abandonment-cancellations.mts": {
+      "classification": "unclear",
+      "reason": "CLI apply path mutates shared live DB; read paths need heavy abandonment seed; deferred",
+      "last_seen": "2026-12-10",
+      "times_seen": 1,
+      "last_notified": "2026-12-10"
+    },
+    "859-scripts/resolve-account-drift-collisions.mts": {
+      "classification": "unclear",
+      "reason": "CLI apply path mutates shared live DB; deferred, candidate: database_unavailable/--help paths",
+      "last_seen": "2026-12-10",
+      "times_seen": 1,
+      "last_notified": "2026-12-10"
+    }
   },
-  "851-src/workers/temporal/activities.ts": {
-   "classification": "unclear",
-   "reason": "default Account 360 discovery path has no injection seam; needs real network",
-   "last_seen": "2026-12-08",
-   "times_seen": 1,
-   "last_notified": "2026-12-08"
-  },
-  "886-src/db/reporting/reports/speed.ts+overview.ts": {
-   "classification": "unclear",
-   "reason": "stale-risk: shareableUpstream wrapping/joins only observable via heavy reporting integration harness; indirectly covered by reporting-result-cache integration test",
-   "last_seen": "2026-12-09",
-   "times_seen": 1,
-   "last_notified": "2026-12-09"
-  }
- },
- "generated_prs": [
-  {
-   "kind": "test",
-   "repo": "GetDutchie/alchemy-implementation",
-   "number": 844,
-   "node_id": "PR_kwDOU9Z4R88AAAABU5oHLA",
-   "base": "main",
-   "created_head_sha": "9c1f5d1eef78615c30a3e9541c9685e3cf0d4e97",
-   "run_id": "impl-1796667100",
-   "gap_keys": [
-    "835-principal-directory.ts"
-   ],
-   "pr_state": "merged",
-   "merge_intent": {
-    "head": "9c1f5d1eef78615c30a3e9541c9685e3cf0d4e97",
-    "at": "2026-12-07 18:50Z"
-   },
-   "pr_merged_at": "2026-12-07 19:00Z",
-   "pr_merge_sha": "ac6f62e0ceaaeaa8e264cb27f0a684b4e4cf1824"
-  },
-  {
-   "kind": "test",
-   "repo": "GetDutchie/alchemy-implementation",
-   "number": 845,
-   "node_id": "PR_kwDOU9Z4R88AAAABU5oJSg",
-   "base": "main",
-   "created_head_sha": "5900b435779d159c611a24bfaac632b65bbc1cbb",
-   "run_id": "impl-1796667100",
-   "gap_keys": [
-    "820-BulkGoLiveRequestDialog.tsx"
-   ],
-   "pr_state": "merged",
-   "merge_intent": {
-    "head": "fb13dd6632bf1d8ede18e1fb8d27d63f78060834",
-    "at": "2026-12-07 19:55Z"
-   },
-   "pr_merged_at": "2026-12-07 19:20Z",
-   "pr_merge_sha": "bbe0110e61435704afcf3f6401eeec04d360d5c3"
-  },
-  {
-   "kind": "test",
-   "repo": "GetDutchie/alchemy-implementation",
-   "number": 909,
-   "node_id": "PR_kwDOU9Z4R88AAAABVdoOXA",
-   "base": "main",
-   "created_head_sha": "f9a1328cb171634e85371486c0ca2968bd2aad77",
-   "run_id": "impl-1796826069",
-   "gap_keys": [
-    "886-upstream-span.ts"
-   ],
-   "pr_state": "merged",
-   "merge_intent": {
-    "head": "d6aeb82ce4caa67ee81faf9b103aa486416c0d2d",
-    "at": "2026-12-09 14:50Z"
-   },
-   "pr_merged_at": "2026-12-09 14:50Z",
-   "pr_merge_sha": "68308fde66083c838ca95741dd8da152ea95c6cd"
-  }
- ]
+  "generated_prs": [
+    {
+      "kind": "test",
+      "repo": "GetDutchie/alchemy-implementation",
+      "number": 844,
+      "node_id": "PR_kwDOU9Z4R88AAAABU5oHLA",
+      "base": "main",
+      "created_head_sha": "9c1f5d1eef78615c30a3e9541c9685e3cf0d4e97",
+      "run_id": "impl-1796667100",
+      "gap_keys": [
+        "835-principal-directory.ts"
+      ],
+      "pr_state": "merged",
+      "merge_intent": {
+        "head": "9c1f5d1eef78615c30a3e9541c9685e3cf0d4e97",
+        "at": "2026-12-07 18:50Z"
+      },
+      "pr_merged_at": "2026-12-07 19:00Z",
+      "pr_merge_sha": "ac6f62e0ceaaeaa8e264cb27f0a684b4e4cf1824"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/alchemy-implementation",
+      "number": 845,
+      "node_id": "PR_kwDOU9Z4R88AAAABU5oJSg",
+      "base": "main",
+      "created_head_sha": "5900b435779d159c611a24bfaac632b65bbc1cbb",
+      "run_id": "impl-1796667100",
+      "gap_keys": [
+        "820-BulkGoLiveRequestDialog.tsx"
+      ],
+      "pr_state": "merged",
+      "merge_intent": {
+        "head": "fb13dd6632bf1d8ede18e1fb8d27d63f78060834",
+        "at": "2026-12-07 19:55Z"
+      },
+      "pr_merged_at": "2026-12-07 19:20Z",
+      "pr_merge_sha": "bbe0110e61435704afcf3f6401eeec04d360d5c3"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/alchemy-implementation",
+      "number": 909,
+      "node_id": "PR_kwDOU9Z4R88AAAABVdoOXA",
+      "base": "main",
+      "created_head_sha": "f9a1328cb171634e85371486c0ca2968bd2aad77",
+      "run_id": "impl-1796826069",
+      "gap_keys": [
+        "886-upstream-span.ts"
+      ],
+      "pr_state": "merged",
+      "merge_intent": {
+        "head": "d6aeb82ce4caa67ee81faf9b103aa486416c0d2d",
+        "at": "2026-12-09 14:50Z"
+      },
+      "pr_merged_at": "2026-12-09 14:50Z",
+      "pr_merge_sha": "68308fde66083c838ca95741dd8da152ea95c6cd"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/alchemy-implementation",
+      "number": 911,
+      "base": "main",
+      "run_id": "impl-1796912479",
+      "gap_keys": [
+        "852-audit-mission-control-open-coverage.mts"
+      ],
+      "pr_state": "open",
+      "node_id": "PR_kwDOU9Z4R88AAAABVxvl9A",
+      "created_head_sha": "b61caf607037f3a7769cd2b240060d6eb193c3b8"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/alchemy-implementation",
+      "number": 912,
+      "base": "main",
+      "run_id": "impl-1796912479",
+      "gap_keys": [
+        "865-review-mission-control-duplicate-pairs.mts"
+      ],
+      "pr_state": "open",
+      "node_id": "PR_kwDOU9Z4R88AAAABVx2_tw",
+      "created_head_sha": "d9fbe51c022b271105575bd7ed5218119a957273"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/alchemy-implementation",
+      "number": 913,
+      "base": "main",
+      "run_id": "impl-1796912479",
+      "gap_keys": [
+        "864-review-protected-deactivated-stores.mts"
+      ],
+      "pr_state": "open",
+      "node_id": "PR_kwDOU9Z4R88AAAABVx96XQ",
+      "created_head_sha": "f7c1843bf60cb4596fb5f44c3ef369a18f13e602"
+    }
+  ]
 }
