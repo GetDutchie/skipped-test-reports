@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": 1796825482.423629,
+  "last_processed_ts": "1796911715.056309",
   "entries": {
     "1646-apps/nexus/src/pages/inventory/audits/audit-form-sheet.tsx": {
       "classification": "e2e-out-of-scope",
@@ -1269,7 +1269,8 @@
       "gap_keys": [
         "4696-allotment-link"
       ],
-      "pr_state": "open"
+      "pr_state": "open",
+      "pr_blocker": "no reviewer approval on current head 49bc528d (approval was on 67ab0ec7)"
     },
     {
       "kind": "test",
@@ -1296,6 +1297,25 @@
         "4594-signal-tower-regrouped"
       ],
       "pr_state": "merged"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/dutchie-nexus",
+      "number": 4768,
+      "node_id": "PR_kwDOR_PUbs8AAAABVyGzEw",
+      "base": "develop",
+      "created_head_sha": "cb91f5ca8668ce792d8ba4c9fb71a5fbcb6a8214",
+      "run_id": "run-20261210T144150Z",
+      "gap_keys": [
+        "4723-apps/nexus/src/_migrated/back-office/account/components/biotrack-account.tsx"
+      ],
+      "pr_state": "merged",
+      "pr_merged_at": "2026-12-10 15:12Z",
+      "pr_merge_sha": "be703ede937489bf8faee90784cba960b0ad24db",
+      "merge_intent": {
+        "head": "cb91f5ca8668ce792d8ba4c9fb71a5fbcb6a8214",
+        "at": "2026-12-10 15:11Z"
+      }
     }
   ]
 }
