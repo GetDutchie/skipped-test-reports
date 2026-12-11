@@ -1269,8 +1269,12 @@
       "gap_keys": [
         "4696-allotment-link"
       ],
-      "pr_state": "open",
-      "pr_blocker": "no reviewer approval on current head 49bc528d (approval was on 67ab0ec7)"
+      "pr_state": "pending_automerge",
+      "pr_blocker": "no reviewer approval on current head 49bc528d (approval was on 67ab0ec7)",
+      "merge_intent": {
+        "head": "49bc528d7d0e9d568eea995943612581c6d9b05a",
+        "at": "2026-12-11 15:54Z"
+      }
     },
     {
       "kind": "test",
