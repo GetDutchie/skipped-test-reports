@@ -1341,7 +1341,11 @@
       "gap_keys": [
         "4874-closing-report-schedule-suro"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "a57c3f911f10e7140f72db94c782d12cf82c9098",
+        "at": "2026-12-11 15:12Z"
+      }
     },
     {
       "kind": "test",
