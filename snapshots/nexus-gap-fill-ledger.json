@@ -1342,6 +1342,19 @@
         "4874-closing-report-schedule-suro"
       ],
       "pr_state": "open"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/dutchie-nexus",
+      "number": 4955,
+      "node_id": "PR_kwDOR_PUbs8AAAABWFrBig",
+      "base": "develop",
+      "created_head_sha": "0885fb6d79ead1331a4f326ecd69fca2a17fc47d",
+      "run_id": "run-20261211T144147",
+      "gap_keys": [
+        "4837-order-guide-auto-preview"
+      ],
+      "pr_state": "open"
     }
   ]
 }
