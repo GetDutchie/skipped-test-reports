@@ -846,7 +846,11 @@
       "gap_keys": [
         "498-api/src/lib/mission-control-hydration-projection.ts"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "62a512d01854a119e2b99521bba95e3f6bd73f64",
+        "at": "2026-12-11 14:25Z"
+      }
     },
     {
       "kind": "test",
