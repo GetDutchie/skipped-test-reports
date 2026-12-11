@@ -1671,6 +1671,177 @@
         "commit": "7f2227d",
         "run_timestamp": "2026-11-30T07:26:14.736539Z"
       }
+    },
+    {
+      "date": "2026-12-01",
+      "back_office": {
+        "flaky": 2,
+        "failed": 0,
+        "total": null,
+        "branch": null,
+        "commit": null,
+        "run_timestamp": "2026-12-01T06:22:52.840209Z"
+      },
+      "pos": {
+        "flaky": 1,
+        "failed": 0,
+        "total": 406,
+        "branch": "develop",
+        "commit": "4f486fb",
+        "run_timestamp": "2026-12-01T07:31:32.964159Z"
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "back_office": {
+        "flaky": 0,
+        "failed": 0,
+        "total": null,
+        "branch": null,
+        "commit": null,
+        "run_timestamp": "2026-12-02T06:22:03.600109Z"
+      },
+      "pos": {
+        "flaky": 0,
+        "failed": 0,
+        "total": 406,
+        "branch": "develop",
+        "commit": "575bd0e",
+        "run_timestamp": "2026-12-02T07:28:10.455719Z"
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "back_office": {
+        "flaky": 0,
+        "failed": 0,
+        "total": null,
+        "branch": null,
+        "commit": null,
+        "run_timestamp": "2026-12-03T06:23:46.137629Z"
+      },
+      "pos": {
+        "flaky": 0,
+        "failed": 0,
+        "total": 406,
+        "branch": "develop",
+        "commit": "2350d0c",
+        "run_timestamp": "2026-12-03T07:31:29.873469Z"
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "back_office": {
+        "flaky": 1,
+        "failed": 0,
+        "total": null,
+        "branch": null,
+        "commit": null,
+        "run_timestamp": "2026-12-04T06:21:33.444259Z"
+      },
+      "pos": {
+        "flaky": 2,
+        "failed": 0,
+        "total": 406,
+        "branch": "develop",
+        "commit": "265c014",
+        "run_timestamp": "2026-12-04T07:26:03.419219Z"
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "back_office": {
+        "flaky": 0,
+        "failed": 0,
+        "total": null,
+        "branch": null,
+        "commit": null,
+        "run_timestamp": "2026-12-07T06:24:43.131689Z"
+      },
+      "pos": {
+        "flaky": 1,
+        "failed": 0,
+        "total": 406,
+        "branch": "develop",
+        "commit": "1357da1",
+        "run_timestamp": "2026-12-07T07:25:55.359959Z"
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "back_office": {
+        "flaky": 0,
+        "failed": 0,
+        "total": null,
+        "branch": null,
+        "commit": null,
+        "run_timestamp": "2026-12-08T06:19:44.948049Z"
+      },
+      "pos": {
+        "flaky": 0,
+        "failed": 0,
+        "total": 406,
+        "branch": "develop",
+        "commit": "674e806",
+        "run_timestamp": "2026-12-08T07:23:19.033879Z"
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "back_office": {
+        "flaky": 0,
+        "failed": 0,
+        "total": null,
+        "branch": null,
+        "commit": null,
+        "run_timestamp": "2026-12-09T06:22:04.194219Z"
+      },
+      "pos": {
+        "flaky": 0,
+        "failed": 0,
+        "total": 406,
+        "branch": "develop",
+        "commit": "5595428",
+        "run_timestamp": "2026-12-09T07:33:06.243619Z"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "back_office": {
+        "flaky": 0,
+        "failed": 0,
+        "total": null,
+        "branch": null,
+        "commit": null,
+        "run_timestamp": "2026-12-10T06:24:13.010269Z"
+      },
+      "pos": {
+        "flaky": 0,
+        "failed": 0,
+        "total": 406,
+        "branch": "develop",
+        "commit": "fc3cd3e",
+        "run_timestamp": "2026-12-10T07:24:55.784559Z"
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "back_office": {
+        "flaky": 0,
+        "failed": 0,
+        "total": null,
+        "branch": null,
+        "commit": null,
+        "run_timestamp": "2026-12-11T06:22:21.847919Z"
+      },
+      "pos": {
+        "flaky": 0,
+        "failed": 0,
+        "total": 406,
+        "branch": "develop",
+        "commit": "dee0fb9",
+        "run_timestamp": "2026-12-11T07:23:10.326889Z"
+      }
     }
   ],
   "thrash_candidates": [
