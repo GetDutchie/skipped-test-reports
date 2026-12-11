@@ -1396,7 +1396,11 @@
       "gap_keys": [
         "4763-create-company-grant"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "13269a73f365e87561bdd0345b3236c93df8e9ed",
+        "at": "2026-12-11 15:39Z"
+      }
     }
   ]
 }
