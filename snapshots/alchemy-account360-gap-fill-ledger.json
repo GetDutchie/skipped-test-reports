@@ -833,7 +833,11 @@
       "gap_keys": [
         "500-api/src/temporal/mission-control-hydration-worker.ts"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "190cfa9fcbe1f8bf7b8b0e0abbc9e3de1e4861b5",
+        "at": "2026-12-11 14:40Z"
+      }
     },
     {
       "kind": "test",
@@ -846,11 +850,12 @@
       "gap_keys": [
         "498-api/src/lib/mission-control-hydration-projection.ts"
       ],
-      "pr_state": "pending_automerge",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "62a512d01854a119e2b99521bba95e3f6bd73f64",
         "at": "2026-12-11 14:25Z"
-      }
+      },
+      "pr_merged_at": "2026-12-11 14:33Z"
     },
     {
       "kind": "test",
@@ -863,7 +868,11 @@
       "gap_keys": [
         "499-api/src/routes/insights.ts"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "cb2014a7c0f11dcad63d8698e310583063c31929",
+        "at": "2026-12-11 14:40Z"
+      }
     }
   ]
 }
