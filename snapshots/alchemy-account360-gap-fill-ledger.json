@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": "1796900711.930839",
+  "last_processed_ts": "1796987109.961949",
   "entries": {
     "1095-apps/gtm/pipeline/api/src/routes/pipeline/deals-reads.ts": {
       "classification": "unclear",
@@ -833,11 +833,13 @@
       "gap_keys": [
         "500-api/src/temporal/mission-control-hydration-worker.ts"
       ],
-      "pr_state": "pending_automerge",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "190cfa9fcbe1f8bf7b8b0e0abbc9e3de1e4861b5",
         "at": "2026-12-11 14:40Z"
-      }
+      },
+      "pr_merged_at": "2026-12-11 14:44Z",
+      "pr_merge_sha": "e3a9df0bfbdf6031269c40ee734d738ca5fbdedb"
     },
     {
       "kind": "test",
@@ -868,11 +870,13 @@
       "gap_keys": [
         "499-api/src/routes/insights.ts"
       ],
-      "pr_state": "pending_automerge",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "cb2014a7c0f11dcad63d8698e310583063c31929",
         "at": "2026-12-11 14:40Z"
-      }
+      },
+      "pr_merged_at": "2026-12-11 14:44Z",
+      "pr_merge_sha": "95f7608285cf0f71fe9e7a62d94c5039a7362709"
     }
   ]
 }
