@@ -1316,6 +1316,19 @@
         "head": "cb91f5ca8668ce792d8ba4c9fb71a5fbcb6a8214",
         "at": "2026-12-10 15:11Z"
       }
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/dutchie-nexus",
+      "number": 4953,
+      "node_id": "PR_kwDOR_PUbs8AAAABWFhXvw",
+      "base": "develop",
+      "created_head_sha": "52a5c596932e74700b4fb9c67f8e397abbe19eb7",
+      "run_id": "run-20261211T144147",
+      "gap_keys": [
+        "4680-dex-project-run-failure"
+      ],
+      "pr_state": "open"
     }
   ]
 }
