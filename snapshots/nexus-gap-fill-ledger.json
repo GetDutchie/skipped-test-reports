@@ -1453,14 +1453,14 @@
       "gap_keys": [
         "4696-allotment-link"
       ],
-      "pr_state": "open",
-      "pr_blocker": "dequeued from merge queue (failed_checks); no queue_group_sha observed, not re-enqueued automatically",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "49bc528d7d0e9d568eea995943612581c6d9b05a",
         "at": "2026-12-11 15:54Z"
       },
-      "enqueue_attempts": 1,
-      "last_dequeue_reason": "failed_checks"
+      "enqueue_attempts": 2,
+      "last_dequeue_reason": "failed_checks",
+      "pr_merged_at": "2026-12-11"
     },
     {
       "kind": "test",
