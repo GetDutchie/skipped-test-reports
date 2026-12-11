@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": 1796898000.0,
+  "last_processed_ts": 1796985399.0,
   "entries": {
     "876-package.json": {
       "classification": "unclear",
@@ -36,6 +36,20 @@
       "last_seen": "2026-12-10",
       "times_seen": 1,
       "last_notified": "2026-12-10"
+    },
+    "927-src/workers/temporal/activities.ts": {
+      "classification": "unclear",
+      "reason": "worker principal-directory now uncached; no seam to observe extra Identity reads without a real Identity",
+      "last_seen": "2026-12-11",
+      "times_seen": 1,
+      "last_notified": "2026-12-11"
+    },
+    "923-WorkDatesEditor.tsx+ProjectWorkScope.tsx": {
+      "classification": "unclear",
+      "reason": "copy/className-only change; asserting would pin copy/classes (low value)",
+      "last_seen": "2026-12-11",
+      "times_seen": 1,
+      "last_notified": "2026-12-11"
     }
   },
   "generated_prs": [
@@ -152,6 +166,25 @@
         "head": "90a210c60805747da635b07bfdbfaa606851d89e",
         "at": "2026-12-10 15:14Z"
       }
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/alchemy-implementation",
+      "number": 931,
+      "node_id": "PR_kwDOU9Z4R88AAAABWFJK3Q",
+      "base": "main",
+      "created_head_sha": "4ae650e5da598b982c732c5b2106b9cc9d99f5b2",
+      "run_id": "impl-1796998887",
+      "gap_keys": [
+        "907-verify-mission-control-survivor-work.mts"
+      ],
+      "pr_state": "merged",
+      "merge_intent": {
+        "head": "622f7adc63d7f291a4baebdac2198be4e61642a8",
+        "at": "2026-12-11 14:55Z"
+      },
+      "pr_merged_at": "2026-12-11 14:55Z",
+      "pr_merge_sha": "dcd8b2b3bdfb3f339861ecd0f7a70bd9ec3a3625"
     }
   ]
 }
