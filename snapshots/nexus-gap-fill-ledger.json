@@ -1328,7 +1328,11 @@
       "gap_keys": [
         "4680-dex-project-run-failure"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "38b746c31ae05972b079344a9f3ee0d8bfde34b1",
+        "at": "2026-12-11 15:38Z"
+      }
     },
     {
       "kind": "test",
