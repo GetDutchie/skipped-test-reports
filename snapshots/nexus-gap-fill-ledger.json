@@ -1453,12 +1453,14 @@
       "gap_keys": [
         "4696-allotment-link"
       ],
-      "pr_state": "pending_automerge",
-      "pr_blocker": "no reviewer approval on current head 49bc528d (approval was on 67ab0ec7)",
+      "pr_state": "open",
+      "pr_blocker": "dequeued from merge queue (failed_checks); no queue_group_sha observed, not re-enqueued automatically",
       "merge_intent": {
         "head": "49bc528d7d0e9d568eea995943612581c6d9b05a",
         "at": "2026-12-11 15:54Z"
-      }
+      },
+      "enqueue_attempts": 1,
+      "last_dequeue_reason": "failed_checks"
     },
     {
       "kind": "test",
@@ -1516,11 +1518,12 @@
       "gap_keys": [
         "4680-dex-project-run-failure"
       ],
-      "pr_state": "pending_automerge",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "38b746c31ae05972b079344a9f3ee0d8bfde34b1",
         "at": "2026-12-11 15:38Z"
-      }
+      },
+      "pr_merged_at": "2026-12-11"
     },
     {
       "kind": "test",
@@ -1533,11 +1536,12 @@
       "gap_keys": [
         "4874-closing-report-schedule-suro"
       ],
-      "pr_state": "pending_automerge",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "a57c3f911f10e7140f72db94c782d12cf82c9098",
         "at": "2026-12-11 15:12Z"
-      }
+      },
+      "pr_merged_at": "2026-12-11"
     },
     {
       "kind": "test",
@@ -1550,11 +1554,12 @@
       "gap_keys": [
         "4837-order-guide-auto-preview"
       ],
-      "pr_state": "pending_automerge",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "0885fb6d79ead1331a4f326ecd69fca2a17fc47d",
         "at": "2026-12-11 15:12Z"
-      }
+      },
+      "pr_merged_at": "2026-12-11"
     },
     {
       "kind": "test",
@@ -1567,11 +1572,12 @@
       "gap_keys": [
         "4791-vmi-optin-neither-read"
       ],
-      "pr_state": "pending_automerge",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "0c2bc6589a320f19b49121084f8117529f18653b",
         "at": "2026-12-11 15:24Z"
-      }
+      },
+      "pr_merged_at": "2026-12-11"
     },
     {
       "kind": "test",
@@ -1584,11 +1590,12 @@
       "gap_keys": [
         "4763-create-company-grant"
       ],
-      "pr_state": "pending_automerge",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "13269a73f365e87561bdd0345b3236c93df8e9ed",
         "at": "2026-12-11 15:39Z"
-      }
+      },
+      "pr_merged_at": "2026-12-11"
     }
   ]
 }
