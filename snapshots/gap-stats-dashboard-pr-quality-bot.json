@@ -9421,5 +9421,1043 @@
       "src/workers/temporal/workflows.ts"
     ],
     "fetchedAt": "2026-12-08T20:06:08.720Z"
+  },
+  "GetDutchie/brands-portal#1585": {
+    "title": "feat: payment due date on received purchase orders BRAND-4419",
+    "qualityComments": [
+      {
+        "path": "src/pages/orders/detail/order-details-card.test.tsx",
+        "category": "Needs your judgment"
+      }
+    ],
+    "changedPaths": [
+      "src/api/operations/queries/orders/get-purchase-order.gql",
+      "src/pages/orders/detail/order-details-card.test.tsx",
+      "src/pages/orders/detail/order-details-card.tsx"
+    ],
+    "fetchedAt": "2026-12-10T20:04:59.422Z"
+  },
+  "GetDutchie/alchemy-implementation#862": {
+    "title": "feat(implementation): spot-check worked jobs cancelled by Salesforce abandonment",
+    "qualityComments": [
+      {
+        "path": "src/db/legacy-abandonment-audit-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/legacy-abandonment-audit-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/db/legacy-abandonment-audit.integration.test.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/__tests__/db/legacy-abandonment-audit.integration.test.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/db/legacy-abandonment-audit-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/legacy-abandonment-audit-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/lib/legacy-abandonment-audit.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/lib/legacy-abandonment-audit.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/legacy-abandonment-audit-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/db/legacy-abandonment-audit.integration.test.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/legacy-abandonment-audit-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/db/legacy-abandonment-audit.integration.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/db/legacy-abandonment-audit-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/legacy-abandonment-audit-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/legacy-abandonment-audit-pg.ts",
+        "category": "Pyramid"
+      },
+      {
+        "path": "src/db/legacy-abandonment-audit-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/db/legacy-abandonment-audit.integration.test.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/db/legacy-abandonment-audit-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/legacy-abandonment-audit-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/legacy-abandonment-audit-pg.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/__tests__/lib/legacy-abandonment-audit.unit.test.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/legacy-abandonment-audit-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/legacy-abandonment-audit-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/lib/legacy-abandonment-audit.unit.test.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/lib/legacy-abandonment-audit.unit.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/db/legacy-abandonment-audit-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/legacy-abandonment-audit-pg.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/db/legacy-abandonment-audit-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/legacy-abandonment-audit-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/legacy-abandonment-audit-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/db/legacy-abandonment-audit.integration.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/db/legacy-abandonment-audit-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/legacy-abandonment-audit-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/legacy-abandonment-audit-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/lib/legacy-abandonment-audit.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/legacy-abandonment-audit-pg.ts",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      ".gitignore",
+      "AGENTS.md",
+      "docs/implementation/worked-abandonment-cancellation-audit.md",
+      "scripts/audit-worked-abandonment-cancellations.mts",
+      "src/__tests__/db/legacy-abandonment-audit.integration.test.ts",
+      "src/__tests__/helpers/live-seed.ts",
+      "src/__tests__/lib/legacy-abandonment-audit.unit.test.ts",
+      "src/db/legacy-abandonment-audit-pg.ts",
+      "src/lib/legacy-abandonment-audit.ts",
+      "src/lib/system-actors.ts"
+    ],
+    "fetchedAt": "2026-12-10T20:05:00.367Z"
+  },
+  "GetDutchie/alchemy-implementation#864": {
+    "title": "feat(closure): prepare owner review for protected work on deactivated stores",
+    "qualityComments": [
+      {
+        "path": "src/db/protected-deactivated-review-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/protected-deactivated-review-pg.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/db/protected-deactivated-review-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/lib/protected-deactivated-review.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/lib/protected-deactivated-review.unit.test.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/__tests__/lib/protected-deactivated-review.unit.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/__tests__/db/protected-deactivated-review.integration.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/__tests__/db/protected-deactivated-review.integration.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/db/protected-deactivated-review-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/protected-deactivated-review-pg.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/lib/protected-deactivated-review.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/db/protected-deactivated-review.integration.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/db/protected-deactivated-review-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "scripts/review-protected-deactivated-stores.mts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/db/protected-deactivated-review-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/db/protected-deactivated-review.integration.test.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/protected-deactivated-review-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/protected-deactivated-review-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/protected-deactivated-review-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/protected-deactivated-review-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/protected-deactivated-review-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/protected-deactivated-review-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/protected-deactivated-review-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/protected-deactivated-review-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/db/protected-deactivated-review.integration.test.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/db/protected-deactivated-review-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/protected-deactivated-review-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/lib/protected-deactivated-review.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/db/protected-deactivated-review.integration.test.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/db/protected-deactivated-review-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/db/protected-deactivated-review.integration.test.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/db/protected-deactivated-review.integration.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/db/protected-deactivated-review-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/protected-deactivated-review-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/protected-deactivated-review-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/protected-deactivated-review-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "scripts/review-protected-deactivated-stores.mts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/__tests__/db/protected-deactivated-review.integration.test.ts",
+        "category": "Pyramid"
+      },
+      {
+        "path": "src/db/protected-deactivated-review-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/protected-deactivated-review-pg.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/__tests__/db/protected-deactivated-review.integration.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/db/protected-deactivated-review-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/lib/protected-deactivated-review.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/lib/protected-deactivated-review.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/lib/protected-deactivated-review.unit.test.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/protected-deactivated-review-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/lib/protected-deactivated-review.unit.test.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "scripts/review-protected-deactivated-stores.mts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/db/protected-deactivated-review-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/protected-deactivated-review-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/db/protected-deactivated-review.integration.test.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/__tests__/db/protected-deactivated-review.integration.test.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/__tests__/db/protected-deactivated-review.integration.test.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/db/implementation-repository-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/db/protected-deactivated-review.integration.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/db/protected-deactivated-review-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/protected-deactivated-review-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/db/protected-deactivated-review.integration.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/db/protected-deactivated-review-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/protected-deactivated-review-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/db/protected-deactivated-review.integration.test.ts",
+        "category": "Test convention"
+      },
+      {
+        "path": "src/db/protected-deactivated-review-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/lib/protected-deactivated-review.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/db/protected-deactivated-review.integration.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/__tests__/lib/protected-deactivated-review.unit.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/__tests__/db/protected-deactivated-review.integration.test.ts",
+        "category": "Needs your judgment"
+      }
+    ],
+    "changedPaths": [
+      "AGENTS.md",
+      "STATUS.md",
+      "docs/implementation/protected-deactivated-store-review.md",
+      "scripts/review-protected-deactivated-stores.mts",
+      "src/__tests__/db/protected-deactivated-review.integration.test.ts",
+      "src/__tests__/lib/protected-deactivated-review.unit.test.ts",
+      "src/db/implementation-repository-pg.ts",
+      "src/db/protected-deactivated-review-pg.ts",
+      "src/lib/protected-deactivated-review.ts",
+      "src/lib/system-actors.ts"
+    ],
+    "fetchedAt": "2026-12-10T20:05:01.490Z"
+  },
+  "GetDutchie/alchemy-implementation#859": {
+    "title": "feat(intake): prepare safe resolution of remaining account-rekey collisions",
+    "qualityComments": [
+      {
+        "path": "src/db/account-drift-collision-resolution-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/db/account-drift-collision-resolution.integration.test.ts",
+        "category": "Test convention"
+      },
+      {
+        "path": "src/db/account-drift-collision-resolution-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/db/account-drift-collision-resolution.integration.test.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/lib/account-drift-collision.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/account-drift-collision-resolution-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/account-drift-collision-resolution-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/account-drift-collision-resolution-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/account-drift-collision-resolution-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/account-drift-collision-resolution-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/db/account-drift-collision-resolution.integration.test.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/lib/account-drift-collision.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/account-drift-collision-resolution-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/db/account-drift-collision-resolution.integration.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/db/account-drift-collision-resolution-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/account-drift-collision-resolution-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/lib/account-drift-collision.unit.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/__tests__/db/account-drift-collision-resolution.integration.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/db/account-drift-collision-resolution-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/account-drift-collision-resolution-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/account-drift-collision-resolution-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/account-drift-collision-resolution-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/db/account-drift-collision-resolution.integration.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/db/account-drift-collision-resolution-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/lib/account-drift-collision.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/account-drift-collision-resolution-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/account-drift-collision-resolution-pg.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/lib/account-drift-collision.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/db/account-drift-collision-resolution.integration.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/db/account-drift-collision-resolution-pg.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/db/account-drift-collision-resolution-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/account-drift-collision-resolution-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/db/account-drift-collision-resolution.integration.test.ts",
+        "category": "Test convention"
+      },
+      {
+        "path": "src/db/account-drift-collision-resolution-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/account-drift-collision-resolution-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/account-drift-collision-resolution-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/account-drift-collision-resolution-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/lib/account-drift-collision.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/db/account-drift-collision-resolution.integration.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/__tests__/lib/account-drift-collision.unit.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/db/account-drift-collision-resolution-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/account-drift-collision-resolution-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/account-drift-collision-resolution-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/account-drift-collision-resolution-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/lib/account-drift-collision.unit.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/db/account-drift-collision-resolution-pg.ts",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "AGENTS.md",
+      "docs/implementation/account-rekey-collision-resolution.md",
+      "scripts/resolve-account-drift-collisions.mts",
+      "src/__tests__/db/account-drift-collision-resolution.integration.test.ts",
+      "src/__tests__/lib/account-drift-collision.unit.test.ts",
+      "src/__tests__/ui/features/account-preview/AccountActions.milestones.unit.test.tsx",
+      "src/api/implementation-repository.ts",
+      "src/db/account-drift-collision-resolution-pg.ts",
+      "src/db/implementation-repository-pg.ts",
+      "src/lib/account-drift-collision.ts",
+      "src/lib/system-actors.ts"
+    ],
+    "fetchedAt": "2026-12-10T20:05:02.511Z"
+  },
+  "GetDutchie/alchemy-implementation#865": {
+    "title": "feat(implementation): review remaining Mission Control and Legacy duplicate pairs",
+    "qualityComments": [
+      {
+        "path": "src/db/mission-control-duplicate-pairs-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/mission-control-duplicate-pairs-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/mission-control-duplicate-pairs-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/mission-control-duplicate-pairs-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/db/mission-control-duplicate-pairs.integration.test.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/lib/mission-control-duplicate-pairs.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/db/mission-control-duplicate-pairs.integration.test.ts",
+        "category": "Test convention"
+      },
+      {
+        "path": "src/__tests__/db/mission-control-duplicate-pairs.integration.test.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/db/mission-control-duplicate-pairs-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/mission-control-duplicate-pairs-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/mission-control-duplicate-pairs-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/mission-control-duplicate-pairs-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/mission-control-duplicate-pairs-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/mission-control-duplicate-pairs-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/db/mission-control-duplicate-pairs.integration.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/__tests__/db/mission-control-duplicate-pairs.integration.test.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/db/mission-control-duplicate-pairs.integration.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/__tests__/db/mission-control-duplicate-pairs.integration.test.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/mission-control-duplicate-pairs-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/mission-control-duplicate-pairs-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/mission-control-duplicate-pairs-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/lib/mission-control-duplicate-pairs.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/mission-control-duplicate-pairs-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/lib/mission-control-duplicate-pairs.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/db/mission-control-duplicate-pairs.integration.test.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/db/mission-control-duplicate-pairs.integration.test.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/__tests__/db/mission-control-duplicate-pairs.integration.test.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/db/mission-control-duplicate-pairs.integration.test.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/mission-control-duplicate-pairs-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/mission-control-duplicate-pairs-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/db/mission-control-duplicate-pairs.integration.test.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/__tests__/db/mission-control-duplicate-pairs.integration.test.ts",
+        "category": "Test convention"
+      },
+      {
+        "path": "src/db/mission-control-duplicate-pairs-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/db/mission-control-duplicate-pairs.integration.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/db/mission-control-duplicate-pairs-pg.ts",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "AGENTS.md",
+      "docs/implementation/mission-control-duplicate-pairs-review.md",
+      "scripts/review-mission-control-duplicate-pairs.mts",
+      "src/__tests__/db/mission-control-duplicate-pairs.integration.test.ts",
+      "src/__tests__/lib/mission-control-duplicate-pairs.unit.test.ts",
+      "src/db/mission-control-duplicate-pairs-pg.ts",
+      "src/lib/mission-control-duplicate-pairs.ts"
+    ],
+    "fetchedAt": "2026-12-10T20:05:03.633Z"
+  },
+  "GetDutchie/alchemy-implementation#852": {
+    "title": "feat(implementation): audit coverage of open Mission Control milestones",
+    "qualityComments": [
+      {
+        "path": "src/lib/mission-control-coverage-audit.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/lib/mission-control-coverage-audit.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/__tests__/lib/mission-control-coverage-audit.unit.test.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/__tests__/lib/mission-control-coverage-audit.unit.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/__tests__/lib/mission-control-coverage-audit.unit.test.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/lib/mission-control-coverage-audit.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/lib/mission-control-coverage-audit.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/lib/mission-control-coverage-audit.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/lib/mission-control-coverage-audit.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/lib/mission-control-coverage-audit.unit.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/lib/mission-control-coverage-audit.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/lib/mission-control-coverage-audit.ts",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "AGENTS.md",
+      "docs/implementation/mission-control-open-coverage-audit.md",
+      "scripts/audit-mission-control-open-coverage.mts",
+      "src/__tests__/lib/mission-control-coverage-audit.unit.test.ts",
+      "src/lib/mission-control-coverage-audit.ts"
+    ],
+    "fetchedAt": "2026-12-10T20:05:04.465Z"
+  },
+  "GetDutchie/alchemy-implementation#771": {
+    "title": "fix(authorization): revoke specialist scope on terminal projects",
+    "qualityComments": [
+      {
+        "path": "src/db/implementation-repository-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/implementation-repository-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/implementation-repository-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/implementation-repository-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/implementation-repository-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/db/store-inactive-cancel.integration.test.ts",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "docs/source-project-closure.md",
+      "scripts/reopen-store-inactive-cancel.mts",
+      "src/__tests__/db/store-inactive-cancel.integration.test.ts",
+      "src/__tests__/db/terminal-project-assignment-scope.integration.test.ts",
+      "src/api/implementation-repository.ts",
+      "src/db/authorization-policy.ts",
+      "src/db/implementation-repository-pg.ts"
+    ],
+    "fetchedAt": "2026-12-10T20:05:05.255Z"
+  },
+  "GetDutchie/alchemy-implementation#722": {
+    "title": "Apply shared notes to the selected Projects",
+    "qualityComments": [
+      {
+        "path": "src/api/routes/implementation-note-routes.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/api/routes/implementation-note-routes.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/implementation-repository-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/insights/providers/implementation-brief.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/portfolio-query.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/lib/implementation/note-scope-label.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/api/routes/implementation-shared-note-scope.integration.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/db/implementation-repository-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/implementation-repository-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/implementation-repository-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/ui/features/implementation-views/UnifiedAccountWork.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/api/routes/implementation-shared-note-scope.integration.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/ui/features/implementation-views/account-geography.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/ui/features/implementation-views/UnifiedAccountWork.tsx",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "docs/account-workflow.md",
+      "docs/guided-tour.md",
+      "src/__tests__/api/routes/implementation-shared-note-scope.integration.test.ts",
+      "src/__tests__/db/account-rekey-tables.unit.test.ts",
+      "src/__tests__/db/implementation-notes-scopes.integration.test.ts",
+      "src/__tests__/db/insights/providers/implementation-brief.corpus-caps.integration.test.ts",
+      "src/__tests__/db/migration-baseline.integration.test.ts",
+      "src/__tests__/db/platform-migrator.integration.test.ts",
+      "src/__tests__/db/portfolio-query.parity.integration.test.ts",
+      "src/__tests__/db/schema/schema.unit.test.ts",
+      "src/__tests__/helpers/insights/implementation-brief-seed.ts",
+      "src/__tests__/lib/implementation/note-scope-label.unit.test.ts",
+      "src/__tests__/ui/ImplementationShowcase.real.unit.test.tsx",
+      "src/__tests__/ui/data-access/work-view-refresh.unit.test.tsx",
+      "src/__tests__/ui/features/account-preview/AccountNotesEditor.human-defaults.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-home/HomeWorkTable.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-tour/TourStepGuide.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-tour/tour-app-sync.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/AccountGeographyGroup.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/UnifiedAccountWork.family.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/UnifiedAccountWork.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/account-work-note-scope.unit.test.ts",
+      "src/__tests__/ui/features/implementation-views/intake-source-context.unit.test.ts",
+      "src/__tests__/ui/main.milestone-focus.unit.test.tsx",
+      "src/api/implementation-domain.ts",
+      "src/api/implementation-repository.ts",
+      "src/api/routes/implementation-account-routes.ts",
+      "src/api/routes/implementation-job-routes.ts",
+      "src/api/routes/implementation-note-routes.ts",
+      "src/api/routes/implementation-portfolio-routes.ts",
+      "src/api/routes/implementation-route-context.ts",
+      "src/db/account-drift-rekey-pg.ts",
+      "src/db/drizzle/0040_exact_shared_note_scope.sql",
+      "src/db/drizzle/meta/_journal.json",
+      "src/db/grants.ts",
+      "src/db/implementation-repository-pg.ts",
+      "src/db/insights/providers/implementation-brief.ts",
+      "src/db/note-scope-sql.ts",
+      "src/db/portfolio-query.ts",
+      "src/db/schema/notes.ts",
+      "src/lib/implementation/note-scope-label.ts",
+      "src/lib/implementation/shared-note-scope.ts",
+      "src/ui/ImplementationShowcase.tsx",
+      "src/ui/data-access/implementation-workspace.ts",
+      "src/ui/data-access/wire.gen.ts",
+      "src/ui/data-access/work-view-refresh.ts",
+      "src/ui/features/account-preview/AccountActions.tsx",
+      "src/ui/features/account-preview/AccountNotesEditor.tsx",
+      "src/ui/features/account-preview/sampleAdapter.ts",
+      "src/ui/features/implementation-home/HomeWorkTable.tsx",
+      "src/ui/features/implementation-tour/tour-copy.ts",
+      "src/ui/features/implementation-views/AccountsView.tsx",
+      "src/ui/features/implementation-views/UnifiedAccountWork.tsx",
+      "src/ui/features/implementation-views/account-geography.ts",
+      "src/ui/features/implementation-views/account-work-note-scope.ts",
+      "src/ui/features/implementation-views/account-work-outcomes.ts",
+      "src/ui/features/implementation-workspace/types.ts"
+    ],
+    "fetchedAt": "2026-12-10T20:05:06.275Z"
   }
 }
