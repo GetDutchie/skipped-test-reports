@@ -1358,7 +1358,11 @@
       "gap_keys": [
         "4837-order-guide-auto-preview"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "0885fb6d79ead1331a4f326ecd69fca2a17fc47d",
+        "at": "2026-12-11 15:12Z"
+      }
     },
     {
       "kind": "test",
