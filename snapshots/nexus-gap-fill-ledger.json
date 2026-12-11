@@ -1329,6 +1329,19 @@
         "4680-dex-project-run-failure"
       ],
       "pr_state": "open"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/dutchie-nexus",
+      "number": 4954,
+      "node_id": "PR_kwDOR_PUbs8AAAABWFml5g",
+      "base": "develop",
+      "created_head_sha": "a57c3f911f10e7140f72db94c782d12cf82c9098",
+      "run_id": "run-20261211T144147",
+      "gap_keys": [
+        "4874-closing-report-schedule-suro"
+      ],
+      "pr_state": "open"
     }
   ]
 }
