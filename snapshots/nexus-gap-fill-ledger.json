@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": "1796998643.627139",
+  "last_processed_ts": "1797258432.838279",
   "entries": {
     "1646-apps/nexus/src/pages/inventory/audits/audit-form-sheet.tsx": {
       "classification": "e2e-out-of-scope",
@@ -1338,16 +1338,6 @@
       "likelySeverity": "P3",
       "severityReasoning": "not inspected this cycle"
     },
-    "4874-closing-report-real-route-and-print": {
-      "classification": "deferred-for-volume",
-      "description": "closing report real route / print action (medium)",
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
-      "times_seen": 1,
-      "last_notified": null,
-      "likelySeverity": "P3",
-      "severityReasoning": "not inspected this cycle"
-    },
     "4730-4751-4734-4639-4883-4801-4428-low-risks": {
       "classification": "deferred-for-volume",
       "description": "nine low stale/assertion risks from 12-11 report (items 14-22)",
@@ -1367,6 +1357,56 @@
       "last_notified": null,
       "likelySeverity": "P3",
       "severityReasoning": "not inspected this cycle"
+    },
+    "5014-event-publish-page-test": {
+      "classification": "deferred-for-volume",
+      "description": "Event Publish: no page test confirms Publish into one scoped Active upsert (medium)",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "times_seen": 1,
+      "last_notified": null,
+      "likelySeverity": "P3",
+      "severityReasoning": "not inspected this run"
+    },
+    "5046-dex-staged-campaign-email-join": {
+      "classification": "deferred-for-volume",
+      "description": "Dex staged campaign email mounted join: write_email, preview/Undo, explicit Save once (medium)",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "times_seen": 1,
+      "last_notified": null,
+      "likelySeverity": "P3",
+      "severityReasoning": "not inspected this run"
+    },
+    "4919-dex-campaign-actions-ready-vs-blocked": {
+      "classification": "deferred-for-volume",
+      "description": "Dex campaign actions ready-vs-blocked after selection/permission loss (medium)",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "times_seen": 1,
+      "last_notified": null,
+      "likelySeverity": "P3",
+      "severityReasoning": "not inspected this run"
+    },
+    "4974-order-guide-saveorders-only": {
+      "classification": "deferred-for-volume",
+      "description": "Order Guide native mode SaveOrders-only Add to cart / Continue draft (medium)",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "times_seen": 1,
+      "last_notified": null,
+      "likelySeverity": "P3",
+      "severityReasoning": "not inspected this run"
+    },
+    "4938-connect-naming-nondefault-format": {
+      "classification": "deferred-for-volume",
+      "description": "Connect naming: dutchie-name-row non-default format / duplicate nouns (low)",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "times_seen": 1,
+      "last_notified": null,
+      "likelySeverity": "P3",
+      "severityReasoning": "not inspected this run"
     }
   },
   "generated_prs": [
@@ -1608,7 +1648,7 @@
       "gap_keys": [
         "4874-closing-report-print"
       ],
-      "pr_state": "open"
+      "pr_state": "merged"
     },
     {
       "kind": "test",
@@ -1621,7 +1661,7 @@
       "gap_keys": [
         "4952-api-keys-permission-read-error"
       ],
-      "pr_state": "pending_automerge",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "0e95adfdd54d39d66fe7ab33daf9d13f506e5524",
         "at": "2026-12-14 15:44Z"
@@ -1638,7 +1678,7 @@
       "gap_keys": [
         "4285-audit-abandoned-open"
       ],
-      "pr_state": "pending_automerge",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "e5bdce489409cc65298d87bed0ea1476506eb536",
         "at": "2026-12-14 15:44Z"
@@ -1655,7 +1695,7 @@
       "gap_keys": [
         "4867-payment-terms-failed-read"
       ],
-      "pr_state": "pending_automerge",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "ca35a1debd47d7612505dcd055da0f321af30a49",
         "at": "2026-12-14 15:44Z"
