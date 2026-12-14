@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": 1796985399.0,
+  "last_processed_ts": 1797248311.0,
   "entries": {
     "876-package.json": {
       "classification": "unclear",
@@ -217,11 +217,13 @@
       "gap_keys": [
         "855-reconcile-mission-control-closures.mts"
       ],
-      "pr_state": "open",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "a88575f9bcc7320fcf048bc9fd698786a7257059",
         "at": "2026-12-14 15:20Z"
-      }
+      },
+      "pr_merged_at": "2026-12-14 15:04Z",
+      "pr_merge_sha": "d24a9420b9aceb80a7338a06853535e3d1748d89"
     }
   ]
 }
