@@ -50,6 +50,22 @@
       "last_seen": "2026-12-11",
       "times_seen": 1,
       "last_notified": "2026-12-11"
+    },
+    "932-src/ui/features/implementation-home/HomeWorkTable.tsx": {
+      "classification": "unclear",
+      "reason": "covered only via HomePresentation; no direct seam",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "times_seen": 1,
+      "last_notified": "2026-12-14"
+    },
+    "930-src/api/routes/milestone-progress-routes.ts": {
+      "classification": "unclear",
+      "reason": "authorizer extraction; route integration test covers it",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "times_seen": 1,
+      "last_notified": "2026-12-14"
     }
   },
   "generated_prs": [
