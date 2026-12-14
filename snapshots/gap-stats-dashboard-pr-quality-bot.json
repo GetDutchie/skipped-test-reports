@@ -10459,5 +10459,477 @@
       "src/ui/features/implementation-workspace/types.ts"
     ],
     "fetchedAt": "2026-12-10T20:05:06.275Z"
+  },
+  "GetDutchie/brands-portal#1584": {
+    "title": "feat: brand default payment terms settings and public order terms BRAND-4418",
+    "qualityComments": [
+      {
+        "path": "src/pages/settings/payment-terms/use-payment-terms-defaults.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/settings/payment-terms/payment-terms-modal.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/settings/payment-terms/index.test.tsx",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/pages/settings/payment-terms/index.test.tsx",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/pages/public-brand-menu/use-public-payment-terms.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/public-brand-menu/use-public-order-submission.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/orders/payment-terms/payment-terms-field.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/routes/links.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/settings/payment-terms/use-payment-terms-defaults.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/settings/payment-terms/use-payment-terms-defaults.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/settings/payment-terms/index.test.tsx",
+        "category": "Best practice"
+      }
+    ],
+    "changedPaths": [
+      "src/App.tsx",
+      "src/api/operations/mutations/payment-terms-defaults/delete-payment-terms-default.gql",
+      "src/api/operations/mutations/payment-terms-defaults/upsert-payment-terms-default.gql",
+      "src/api/operations/queries/payment-terms-defaults/get-payment-terms-defaults.gql",
+      "src/pages/orders/payment-terms/payment-terms-field.tsx",
+      "src/pages/orders/payment-terms/payment-terms.test.ts",
+      "src/pages/orders/payment-terms/payment-terms.ts",
+      "src/pages/public-brand-menu/public-brand-menu-api.test.ts",
+      "src/pages/public-brand-menu/public-brand-menu-api.ts",
+      "src/pages/public-brand-menu/public-order-confirmation-stage.test.tsx",
+      "src/pages/public-brand-menu/public-order-confirmation-stage.tsx",
+      "src/pages/public-brand-menu/public-order-editor-stage.tsx",
+      "src/pages/public-brand-menu/public-order-review-types.ts",
+      "src/pages/public-brand-menu/public-order-submission.ts",
+      "src/pages/public-brand-menu/styled.ts",
+      "src/pages/public-brand-menu/use-public-order-submission.ts",
+      "src/pages/public-brand-menu/use-public-payment-terms.ts",
+      "src/pages/settings/payment-terms/dialog-label.tsx",
+      "src/pages/settings/payment-terms/index.test.tsx",
+      "src/pages/settings/payment-terms/index.tsx",
+      "src/pages/settings/payment-terms/payment-terms-modal.tsx",
+      "src/pages/settings/payment-terms/styled.ts",
+      "src/pages/settings/payment-terms/use-payment-terms-defaults.ts",
+      "src/routes/index.ts",
+      "src/routes/links.ts"
+    ],
+    "fetchedAt": "2026-12-11T20:07:27.648Z"
+  },
+  "GetDutchie/brands-portal#1602": {
+    "title": "eng: use bulkUpsertBrandLspSettings for vertical-only add and remove",
+    "qualityComments": [
+      {
+        "path": "src/pages/settings/brands/edit/vertical-only-relationships.test.tsx",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "src/api/operations/mutations/bulk-upsert-brand-lsp-settings.gql",
+      "src/api/operations/mutations/disable-brand-vertical-settings.gql",
+      "src/api/operations/mutations/enable-brand-vertical-settings.gql",
+      "src/pages/settings/brands/edit/enterprise-batch.apollo.test.tsx",
+      "src/pages/settings/brands/edit/query-lifecycle.test.tsx",
+      "src/pages/settings/brands/edit/use-vertical-only-relationship-mutation.test.tsx",
+      "src/pages/settings/brands/edit/use-vertical-only-relationship-mutation.ts",
+      "src/pages/settings/brands/edit/use-vertical-only-relationships.test.tsx",
+      "src/pages/settings/brands/edit/use-vertical-only-relationships.ts",
+      "src/pages/settings/brands/edit/vertical-only-relationships-model.test.ts",
+      "src/pages/settings/brands/edit/vertical-only-relationships-model.ts",
+      "src/pages/settings/brands/edit/vertical-only-relationships.test.tsx"
+    ],
+    "fetchedAt": "2026-12-11T20:07:28.411Z"
+  },
+  "GetDutchie/alchemy-implementation#907": {
+    "title": "feat(implementation): verify survivor work after historical Mission Control duplicate repairs",
+    "qualityComments": [
+      {
+        "path": "src/db/mission-control-historical-survivor-assurance-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/db/mission-control-historical-survivor-assurance.integration.test.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/lib/mission-control-historical-survivor-assurance.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/lib/mission-control-historical-survivor-assurance.unit.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/__tests__/db/mission-control-historical-survivor-assurance.integration.test.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/db/mission-control-historical-survivor-assurance-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/db/mission-control-historical-survivor-assurance.integration.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/db/mission-control-historical-survivor-assurance-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/mission-control-historical-survivor-assurance-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/db/mission-control-historical-survivor-assurance.integration.test.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/db/mission-control-historical-survivor-assurance-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/mission-control-historical-survivor-assurance-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/mission-control-historical-survivor-assurance-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/lib/mission-control-historical-survivor-assurance.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/db/mission-control-historical-survivor-assurance-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/mission-control-historical-survivor-assurance-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/mission-control-historical-survivor-assurance-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/db/mission-control-historical-survivor-assurance.integration.test.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/db/mission-control-historical-survivor-assurance-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/mission-control-historical-survivor-assurance-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/mission-control-historical-survivor-assurance-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/lib/mission-control-historical-survivor-assurance.unit.test.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/db/mission-control-historical-survivor-assurance-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/mission-control-historical-survivor-assurance-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/lib/mission-control-historical-survivor-assurance.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/mission-control-historical-survivor-assurance-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/mission-control-historical-survivor-assurance-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/lib/mission-control-historical-survivor-assurance.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/mission-control-historical-survivor-assurance-pg.ts",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "AGENTS.md",
+      "docs/implementation/mission-control-historical-survivor-assurance.md",
+      "scripts/verify-mission-control-survivor-work.mts",
+      "src/__tests__/db/mission-control-historical-survivor-assurance.integration.test.ts",
+      "src/__tests__/helpers/api/handoff-seed.ts",
+      "src/__tests__/lib/mission-control-historical-survivor-assurance.unit.test.ts",
+      "src/__tests__/ui/features/implementation-views/IntakeCoverage.unit.test.tsx",
+      "src/db/mission-control-historical-survivor-assurance-pg.ts",
+      "src/lib/mission-control-historical-survivor-assurance.ts"
+    ],
+    "fetchedAt": "2026-12-11T20:07:29.396Z"
+  },
+  "GetDutchie/alchemy-implementation#927": {
+    "title": "perf(cache): serve display reads from Valkey and keep no cache in pod memory",
+    "qualityComments": [
+      {
+        "path": "src/integrations/cache/shared-cache.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/api/routes/display-reads-shared-cache.integration.test.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/api/routes/accounts-index-entry-size.integration.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/api/customer-wide-products-service.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/api/customer-wide-products-service.unit.test.ts",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "docs/account-workflow.md",
+      "docs/api-runtime-limits.md",
+      "docs/cross-app-reads.md",
+      "docs/implementation/account-index-filters.md",
+      "docs/implementation/job-store.md",
+      "docs/implementation/jobs-portfolio-paging.md",
+      "docs/observability.md",
+      "docs/perf-profile.md",
+      "docs/reporting/TEAM_CONTRACT.md",
+      "docs/reporting/TEAM_PERFORMANCE.md",
+      "docs/shared-cache.md",
+      "src/__tests__/api/accounts-index-cache.unit.test.ts",
+      "src/__tests__/api/app-read-helpers.unit.test.ts",
+      "src/__tests__/api/auth-path-spans.unit.test.ts",
+      "src/__tests__/api/coo-projects-command.integration.test.ts",
+      "src/__tests__/api/customer-wide-products-service.unit.test.ts",
+      "src/__tests__/api/intake-diagnostics-cache-spans.unit.test.ts",
+      "src/__tests__/api/production-cache-seam.integration.test.ts",
+      "src/__tests__/api/routes/account-scope-inventory-http.integration.test.ts",
+      "src/__tests__/api/routes/account-scope-inventory.integration.test.ts",
+      "src/__tests__/api/routes/accounts-index-entry-size.integration.test.ts",
+      "src/__tests__/api/routes/accounts-list-spans.integration.test.ts",
+      "src/__tests__/api/routes/accounts-upstream-calls.integration.test.ts",
+      "src/__tests__/api/routes/assignment-create-spans.integration.test.ts",
+      "src/__tests__/api/routes/display-reads-shared-cache.integration.test.ts",
+      "src/__tests__/api/routes/implementation-accounts-index.integration.test.ts",
+      "src/__tests__/api/routes/implementation-job-routes.jobids-lookup.integration.test.ts",
+      "src/__tests__/api/routes/implementation-routes.click-in.integration.test.ts",
+      "src/__tests__/api/routes/implementation-routes.optional-source-context.integration.test.ts",
+      "src/__tests__/api/routes/implementation-routes.owner-projection.integration.test.ts",
+      "src/__tests__/api/routes/intake-diagnostics-route.integration.test.ts",
+      "src/__tests__/api/routes/reporting-result-cache.integration.test.ts",
+      "src/__tests__/api/routes/tech-task-routes.paging.integration.test.ts",
+      "src/__tests__/db/authorization-fga-scope-cache.unit.test.ts",
+      "src/__tests__/db/authorization-policy-spans.integration.test.ts",
+      "src/__tests__/db/authorization-policy.unit.test.ts",
+      "src/__tests__/db/implementation-instance-projection-identity.integration.test.ts",
+      "src/__tests__/db/implementation-instance-repository-pg.integration.test.ts",
+      "src/__tests__/db/implementation-instance-repository-pg.projection.integration.test.ts",
+      "src/__tests__/db/implementation-repository-pg.bounded-jobs.integration.test.ts",
+      "src/__tests__/db/implementation-repository-pg.read-cache.integration.test.ts",
+      "src/__tests__/db/implementation-repository-pg.tech-task-filters.integration.test.ts",
+      "src/__tests__/db/implementation-text-bounds-pg.integration.test.ts",
+      "src/__tests__/db/reporting/reports/bottlenecks-shared-reads.integration.test.ts",
+      "src/__tests__/db/reporting/reports/team-dependencies.integration.test.ts",
+      "src/__tests__/db/reporting/reports/team-failed-load.integration.test.ts",
+      "src/__tests__/db/reporting/reports/team-job-order.integration.test.ts",
+      "src/__tests__/db/reporting/reports/team-lazy-rows.integration.test.ts",
+      "src/__tests__/db/reporting/reports/team-page-load.integration.test.ts",
+      "src/__tests__/db/reporting/reports/team-performance.integration.test.ts",
+      "src/__tests__/db/reporting/reports/team-roster-overlap.integration.test.ts",
+      "src/__tests__/db/reporting/reports/team-snapshot.integration.test.ts",
+      "src/__tests__/db/reporting/reports/team-spans.integration.test.ts",
+      "src/__tests__/db/reporting/reports/team-view-cache.integration.test.ts",
+      "src/__tests__/db/reporting/reports/team-view-cache.unit.test.ts",
+      "src/__tests__/db/reporting/reports/team-whole-scope.integration.test.ts",
+      "src/__tests__/db/reporting/reports/team.integration.test.ts",
+      "src/__tests__/db/reporting/reports/team.unit.test.ts",
+      "src/__tests__/helpers/accounts-index-volume-seed.ts",
+      "src/__tests__/helpers/perf/perf-boot.ts",
+      "src/__tests__/helpers/perf/profile-knobs.ts",
+      "src/__tests__/helpers/perf/report-profiles.ts",
+      "src/__tests__/integrations/account-360/account-360-composite-context.unit.test.ts",
+      "src/__tests__/integrations/account-360/account-360-delivery-candidates.unit.test.ts",
+      "src/__tests__/integrations/account-360/account-360-exact-references.unit.test.ts",
+      "src/__tests__/integrations/account-360/account-360-opportunity-owner.unit.test.ts",
+      "src/__tests__/integrations/account-360/account-360-reader-cache.unit.test.ts",
+      "src/__tests__/integrations/account-360/account-360-reader-tally.unit.test.ts",
+      "src/__tests__/integrations/account-360/account-360-reader.unit.test.ts",
+      "src/__tests__/integrations/account-360/account-360-request-reads.unit.test.ts",
+      "src/__tests__/integrations/account-360/account-360-shared-reads.unit.test.ts",
+      "src/__tests__/integrations/cache/shared-cache.unit.test.ts",
+      "src/__tests__/integrations/identity/principal-directory-cache.unit.test.ts",
+      "src/__tests__/integrations/identity/principal-directory.unit.test.ts",
+      "src/__tests__/integrations/notifications/notification-engine.unit.test.ts",
+      "src/__tests__/integrations/upstream-span.unit.test.ts",
+      "src/__tests__/lib/reporting/account-context-memo.unit.test.ts",
+      "src/__tests__/lib/reporting/settled-base-cache.unit.test.ts",
+      "src/api/accounts-index-cache.ts",
+      "src/api/app-read-helpers.ts",
+      "src/api/app.ts",
+      "src/api/auth-path-spans.ts",
+      "src/api/customer-wide-products-service.ts",
+      "src/api/implementation-repository.ts",
+      "src/api/reporting/registry.ts",
+      "src/api/reporting/result-cache.ts",
+      "src/api/routes.ts",
+      "src/api/routes/implementation-account-routes.ts",
+      "src/api/routes/implementation-job-routes.ts",
+      "src/api/routes/implementation-portfolio-routes.ts",
+      "src/api/routes/implementation-project-routes.ts",
+      "src/api/routes/implementation-route-context.ts",
+      "src/api/routes/implementation-routes.ts",
+      "src/api/routes/intake-routes.ts",
+      "src/api/routes/reporting-routes.ts",
+      "src/db/authorization-policy.ts",
+      "src/db/implementation-instance-repository-pg.ts",
+      "src/db/implementation-repository-pg.ts",
+      "src/db/intake-diagnostics.ts",
+      "src/db/reporting/reports/team-view-cache.ts"
+    ],
+    "fetchedAt": "2026-12-11T20:07:30.190Z"
+  },
+  "GetDutchie/alchemy-implementation#923": {
+    "title": "Improve Work on Account selector default, filter layout, and FAD-confidence coupling (FLUX-WP-6264)",
+    "qualityComments": [
+      {
+        "path": "src/ui/features/account-preview/AccountActions.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/ui/features/implementation-views/UnifiedAccountWork.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/ui/features/implementation-views/UnifiedAccountWork.unit.test.tsx",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/__tests__/ui/features/implementation-views/UnifiedAccountWork.unit.test.tsx",
+        "category": "Best practice"
+      }
+    ],
+    "changedPaths": [
+      "src/__tests__/ui/ImplementationAppRoot.browser-router.unit.test.tsx",
+      "src/__tests__/ui/features/account-preview/responsive-context.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/AccountsView.personal-scope-proof.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/UnifiedAccountWork.action-safety.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/UnifiedAccountWork.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/UnifiedAccountsView.unit.test.tsx",
+      "src/ui/features/account-preview/AccountActions.tsx",
+      "src/ui/features/implementation-views/ProjectWorkScope.tsx",
+      "src/ui/features/implementation-views/UnifiedAccountWork.tsx",
+      "src/ui/features/implementation-views/WorkDatesEditor.tsx",
+      "src/ui/index.css"
+    ],
+    "fetchedAt": "2026-12-11T20:07:30.895Z"
+  },
+  "GetDutchie/alchemy-implementation#929": {
+    "title": "build: give the image build a 4 GB Node heap",
+    "qualityComments": [],
+    "changedPaths": [
+      "Dockerfile"
+    ],
+    "fetchedAt": "2026-12-11T20:07:31.691Z"
+  },
+  "GetDutchie/alchemy-implementation#713": {
+    "title": "ls/ui selects workspace",
+    "qualityComments": [
+      {
+        "path": "src/ui/features/implementation-workspace/SourceReviewPanel.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/ui/features/implementation-views/AccountHistoryPage.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/ui/features/implementation-views/WorkDatesEditor.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/ui/features/account-preview/workspace-actions-design.unit.test.tsx",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "src/__tests__/ui/ImplementationAppRoot.browser-router.unit.test.tsx",
+      "src/__tests__/ui/ImplementationShowcase.real.unit.test.tsx",
+      "src/__tests__/ui/ImplementationShowcase.unit.test.tsx",
+      "src/__tests__/ui/features/account-preview/AssignmentReplacementDialog.unit.test.tsx",
+      "src/__tests__/ui/features/account-preview/scoped-bulk-controls.unit.test.tsx",
+      "src/__tests__/ui/features/account-preview/workspace-actions-design.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-tour/ImplementationTour.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-tour/tour-app-sync.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/AccountHistoryPage.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/JoblessAccounts.priority-network.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/OwnerAssignmentEditor.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/UnifiedAccountWork.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/WorkDatesEditor.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-workspace/AccountPriorityControl.network.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-workspace/SourceReviewPanel.unit.test.tsx",
+      "src/__tests__/ui/features/mutation-feedback-surfaces.unit.test.tsx",
+      "src/ui/features/account-preview/AssignmentReplacementDialog.tsx",
+      "src/ui/features/account-preview/HoldReasonSelect.tsx",
+      "src/ui/features/implementation-views/AccountHistoryPage.tsx",
+      "src/ui/features/implementation-views/OwnerAssignmentEditor.tsx",
+      "src/ui/features/implementation-views/WorkDatesEditor.tsx",
+      "src/ui/features/implementation-workspace/AccountPriorityControl.tsx",
+      "src/ui/features/implementation-workspace/SourceReviewPanel.tsx",
+      "src/ui/features/semantic-badges/badge-colors.ts"
+    ],
+    "fetchedAt": "2026-12-11T20:07:32.505Z"
+  },
+  "GetDutchie/alchemy-implementation#790": {
+    "title": "fix(scope): label FAD and FUD columns in Work on Account product selector",
+    "qualityComments": [
+      {
+        "path": "src/__tests__/ui/features/implementation-views/ProjectWorkScope.unit.test.tsx",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/ui/features/implementation-views/ProjectWorkScope.tsx",
+        "category": "Needs your judgment"
+      }
+    ],
+    "changedPaths": [
+      "src/__tests__/ui/features/implementation-views/ProjectWorkScope.unit.test.tsx",
+      "src/ui/features/implementation-views/ProjectWorkScope.tsx",
+      "src/ui/index.css"
+    ],
+    "fetchedAt": "2026-12-11T20:07:33.431Z"
   }
 }
