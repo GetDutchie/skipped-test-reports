@@ -1621,7 +1621,11 @@
       "gap_keys": [
         "4952-api-keys-permission-read-error"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "0e95adfdd54d39d66fe7ab33daf9d13f506e5524",
+        "at": "2026-12-14 15:44Z"
+      }
     },
     {
       "kind": "test",
@@ -1634,7 +1638,11 @@
       "gap_keys": [
         "4285-audit-abandoned-open"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "e5bdce489409cc65298d87bed0ea1476506eb536",
+        "at": "2026-12-14 15:44Z"
+      }
     },
     {
       "kind": "test",
@@ -1647,7 +1655,11 @@
       "gap_keys": [
         "4867-payment-terms-failed-read"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "ca35a1debd47d7612505dcd055da0f321af30a49",
+        "at": "2026-12-14 15:44Z"
+      }
     }
   ]
 }
