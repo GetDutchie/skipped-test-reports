@@ -217,7 +217,11 @@
       "gap_keys": [
         "855-reconcile-mission-control-closures.mts"
       ],
-      "pr_state": "open"
+      "pr_state": "open",
+      "merge_intent": {
+        "head": "a88575f9bcc7320fcf048bc9fd698786a7257059",
+        "at": "2026-12-14 15:20Z"
+      }
     }
   ]
 }
