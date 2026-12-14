@@ -198,11 +198,13 @@
         "932-home-url-state.ts",
         "932-InfoTooltip.tsx"
       ],
-      "pr_state": "open",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "d5c0bb946d6f15392c31332579ffd8579da305cb",
         "at": "2026-12-14 14:55Z"
-      }
+      },
+      "pr_merged_at": "2026-12-14 14:52Z",
+      "pr_merge_sha": "715a9f193f3722670187c623a40553146a1fe867"
     },
     {
       "kind": "test",
