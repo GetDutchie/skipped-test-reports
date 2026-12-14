@@ -1596,6 +1596,58 @@
         "at": "2026-12-11 15:39Z"
       },
       "pr_merged_at": "2026-12-11"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/dutchie-nexus",
+      "number": 5060,
+      "node_id": "PR_kwDOR_PUbs8AAAABWyQ7cw",
+      "base": "develop",
+      "created_head_sha": "69be6861fb186943330427e9bb082ae59ff0cd5f",
+      "run_id": "run-20261214-1441",
+      "gap_keys": [
+        "4874-closing-report-print"
+      ],
+      "pr_state": "open"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/dutchie-nexus",
+      "number": 5061,
+      "node_id": "PR_kwDOR_PUbs8AAAABWyRBIw",
+      "base": "develop",
+      "created_head_sha": "0e95adfdd54d39d66fe7ab33daf9d13f506e5524",
+      "run_id": "run-20261214-1441",
+      "gap_keys": [
+        "4952-api-keys-permission-read-error"
+      ],
+      "pr_state": "open"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/dutchie-nexus",
+      "number": 5062,
+      "node_id": "PR_kwDOR_PUbs8AAAABWyRGww",
+      "base": "develop",
+      "created_head_sha": "6f5672492d280801480158cfafd30c2612f99c6c",
+      "run_id": "run-20261214-1441",
+      "gap_keys": [
+        "4285-audit-abandoned-open"
+      ],
+      "pr_state": "open"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/dutchie-nexus",
+      "number": 5063,
+      "node_id": "PR_kwDOR_PUbs8AAAABWyRLig",
+      "base": "develop",
+      "created_head_sha": "ca35a1debd47d7612505dcd055da0f321af30a49",
+      "run_id": "run-20261214-1441",
+      "gap_keys": [
+        "4867-payment-terms-failed-read"
+      ],
+      "pr_state": "open"
     }
   ]
 }
