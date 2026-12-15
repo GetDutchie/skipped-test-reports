@@ -1725,7 +1725,12 @@
       "gap_keys": [
         "4899-canada-partial-file-ops"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "815c9f983cbac2a3d274612c3c845a32f8bc3020",
+        "at": "2026-12-15 15:15Z"
+      },
+      "enqueue_attempts": 0
     },
     {
       "kind": "test",
@@ -1751,7 +1756,12 @@
       "gap_keys": [
         "5142-retailid-removal-check"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "d3021f91036716072d3bddc44885e5312061bbb7",
+        "at": "2026-12-15 15:15Z"
+      },
+      "enqueue_attempts": 0
     },
     {
       "kind": "test",
@@ -1764,7 +1774,12 @@
       "gap_keys": [
         "5104-brandkit-rpc-exports"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "95f119dd908383a0a1604190ca9f0c964960ee8f",
+        "at": "2026-12-15 15:15Z"
+      },
+      "enqueue_attempts": 0
     }
   ]
 }
