@@ -916,7 +916,11 @@
       "gap_keys": [
         "528-api/src/temporal/activities.ts::throttle-query"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "1db90c06624712de43ee9237df5862c98e06e832",
+        "at": "2026-12-15 14:50Z"
+      }
     }
   ]
 }
