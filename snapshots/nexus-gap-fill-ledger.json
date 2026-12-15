@@ -1712,7 +1712,11 @@
       "gap_keys": [
         "4911-canada-partial-file-sales"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "f40d0879b60fca13688bd5735f11bd38810e425f",
+        "at": "2026-12-15 15:32Z"
+      }
     },
     {
       "kind": "test",
@@ -1728,9 +1732,9 @@
       "pr_state": "pending_automerge",
       "merge_intent": {
         "head": "815c9f983cbac2a3d274612c3c845a32f8bc3020",
-        "at": "2026-12-15 15:15Z"
+        "at": "2026-12-15 15:32Z"
       },
-      "enqueue_attempts": 0
+      "enqueue_attempts": 2
     },
     {
       "kind": "test",
@@ -1743,7 +1747,11 @@
       "gap_keys": [
         "4013-po-confirm-write"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "3fc640c7a4f90571e010b2af1869ae9ad7bf6288",
+        "at": "2026-12-15 15:32Z"
+      }
     },
     {
       "kind": "test",
