@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "last_processed_ts": "1797293735.908139",
+  "entries": {
+    "26458-apps/armageddon/app/workers/order_messaging/order_pickup_reminder_worker.rb": {
+      "classification": "unclear",
+      "description": "pickup reminder worker disabled/blank integration",
+      "blocker": "RSpec not verified runnable here (bundle exec rspec began installing gems; not completed)",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "times_seen": 1,
+      "last_notified": "2026-12-15",
+      "likelySeverity": "P2",
+      "severityReasoning": "POS integration lookup may pick/skip wrong integration; reasoning from report"
+    },
+    "26458-apps/armageddon/app/services/messaging/push_notification.rb": {
+      "classification": "unclear",
+      "description": "push_notification disabled leaflogix integration",
+      "blocker": "RSpec not verified runnable here (bundle exec rspec began installing gems; not completed)",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "times_seen": 1,
+      "last_notified": "2026-12-15",
+      "likelySeverity": "P2",
+      "severityReasoning": "POS integration lookup may pick/skip wrong integration; reasoning from report"
+    },
+    "26458-apps/armageddon/app/services/loyalty/save_points_boost.rb": {
+      "classification": "unclear",
+      "description": "save_points_boost disabled integration lookup",
+      "blocker": "RSpec not verified runnable here (bundle exec rspec began installing gems; not completed)",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "times_seen": 1,
+      "last_notified": "2026-12-15",
+      "likelySeverity": "P2",
+      "severityReasoning": "POS integration lookup may pick/skip wrong integration; reasoning from report"
+    },
+    "26458-apps/armageddon/app/services/purchase_limits/rollout.rb": {
+      "classification": "unclear",
+      "description": "rollout disabled filter",
+      "blocker": "RSpec not verified runnable here (bundle exec rspec began installing gems; not completed)",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "times_seen": 1,
+      "last_notified": "2026-12-15",
+      "likelySeverity": "P2",
+      "severityReasoning": "POS integration lookup may pick/skip wrong integration; reasoning from report"
+    },
+    "26931-apps/marketplace/src/components/product-card-v2/views/card-view.tsx": {
+      "classification": "deferred-for-volume",
+      "description": "card-view no co-located test (refactor)",
+      "blocker": null,
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "times_seen": 1,
+      "last_notified": "2026-12-15",
+      "likelySeverity": "P3",
+      "severityReasoning": "display refactor, preview tested"
+    },
+    "26911-apps/armageddon/app/services/public_context_sessions/operations/claim_by_phone.rb": {
+      "classification": "unclear",
+      "description": "claim_by_phone op spec (RSpec)",
+      "blocker": "RSpec not verified runnable",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "times_seen": 1,
+      "last_notified": "2026-12-15",
+      "likelySeverity": "P3",
+      "severityReasoning": "refactor, collaborators have specs"
+    },
+    "26846-apps/marketplace/src/cms/components/*.tsx": {
+      "classification": "deferred-for-volume",
+      "description": "styling only empty-state boxes",
+      "blocker": null,
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "times_seen": 1,
+      "last_notified": "2026-12-15",
+      "likelySeverity": "P3",
+      "severityReasoning": "cosmetic"
+    },
+    "26877-apps/marketplace/src/cms/components/flex-layout.tsx": {
+      "classification": "deferred-for-volume",
+      "description": "AI instruction copy no test",
+      "blocker": null,
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "times_seen": 1,
+      "last_notified": "2026-12-15",
+      "likelySeverity": "P3",
+      "severityReasoning": "copy only"
+    }
+  },
+  "generated_prs": [
+    {
+      "kind": "test",
+      "repo": "GetDutchie/Dutchie",
+      "number": 26946,
+      "node_id": "PR_kwDOB_ZXY88AAAABW7RWCw",
+      "base": "develop",
+      "created_head_sha": "0ea39326504c0370c3125069c877c0ac277d1f33",
+      "run_id": "dutchie-20261215T002803Z",
+      "gap_keys": [
+        "26819-apps/marketplace/src/payments/instore-cart/instore-cart-controller/hooks/use-instore-cart-data-sync.ts"
+      ],
+      "pr_state": "open",
+      "pr_blocker": "first run open-only: awaiting owner review"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/Dutchie",
+      "number": 26948,
+      "node_id": "PR_kwDOB_ZXY88AAAABW7SkAw",
+      "base": "develop",
+      "created_head_sha": "a67f9e474710bbc6757d33bbd5e502856e4fc1c3",
+      "run_id": "dutchie-20261215T002803Z",
+      "gap_keys": [
+        "25619-apps/api/src/calculations/calculate-product-discounts/ecomm.ts"
+      ],
+      "pr_state": "open",
+      "pr_blocker": "first run open-only: awaiting owner review"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/Dutchie",
+      "number": 26949,
+      "node_id": "PR_kwDOB_ZXY88AAAABW7TJPg",
+      "base": "develop",
+      "created_head_sha": "d31e81d404eafb3ebcdba7497caba02b03931967",
+      "run_id": "dutchie-20261215T002803Z",
+      "gap_keys": [
+        "25670-apps/api/src/plus/shared/transforms/product-transform.js"
+      ],
+      "pr_state": "open",
+      "pr_blocker": "first run open-only: awaiting owner review"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/Dutchie",
+      "number": 26951,
+      "node_id": "PR_kwDOB_ZXY88AAAABW7Tnsg",
+      "base": "develop",
+      "created_head_sha": "9222652aeb74244c2a853c9c7851a077b5125bdc",
+      "run_id": "dutchie-20261215T002803Z",
+      "gap_keys": [
+        "25854-packages/shared/core/constants/product.ts"
+      ],
+      "pr_state": "open",
+      "pr_blocker": "first run open-only: awaiting owner review"
+    }
+  ]
+}

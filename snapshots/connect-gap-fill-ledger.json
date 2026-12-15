@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": "1796901008.418079",
+  "last_processed_ts": "1797246666.372779",
   "entries": {
     "862-src/auth/use-assume-role-exit.ts": {
       "classification": "e2e-out-of-scope",
@@ -171,7 +171,7 @@
       "first_seen": "2026-10-08",
       "last_seen": "2026-11-04",
       "times_seen": 2,
-      "last_notified": "2026-12-04",
+      "last_notified": "2026-12-14",
       "likelySeverity": "P3",
       "severityReasoning": "Only which Campaign Insights tab opens by default; unit tests cover the selection logic and users can switch tabs (cosmetic, workaround exists).",
       "resolved": "2026-11-04 \u2014 obsolete: data-source-context.tsx deleted by brands-portal#1314 (Moloco/Kevel data-source provider removed)"
@@ -194,7 +194,7 @@
       "first_seen": "2026-10-15",
       "last_seen": "2026-11-10",
       "times_seen": 2,
-      "last_notified": "2026-12-04",
+      "last_notified": "2026-12-14",
       "likelySeverity": "P3",
       "severityReasoning": "Missing E2E check on purchase-order status rendering for a single brand; unit tests (orders/utils.test.ts, use-orders-data.test.ts) already cover these states."
     },
@@ -215,7 +215,7 @@
       "first_seen": "2026-10-26",
       "last_seen": "2026-10-28",
       "times_seen": 2,
-      "last_notified": "2026-12-04",
+      "last_notified": "2026-12-14",
       "likelySeverity": "P3",
       "severityReasoning": "Mis-rendered match-confidence label only if the backend sends a prototype-key string as confidence_level; single-brand Link Desk display issue, no revenue/compliance path."
     },
@@ -226,7 +226,7 @@
       "first_seen": "2026-11-03",
       "last_seen": "2026-11-04",
       "times_seen": 1,
-      "last_notified": "2026-12-04",
+      "last_notified": "2026-12-14",
       "likelySeverity": "P2",
       "severityReasoning": "If released before the backend enum, the catalog grid query fails for every brand that sorts by Subcategory (multi-account scope); clearing the sort is a workaround, no revenue/compliance path.",
       "resolved": "2026-11-04 \u2014 blocker cleared (Dutchie main now has LibraryProductSortByEnum.subcategory); brands-portal#1333 reopened with main merged in, ship-show + CI green"
@@ -249,7 +249,7 @@
       "first_seen": "2026-11-10",
       "last_seen": "2026-11-10",
       "times_seen": 1,
-      "last_notified": "2026-12-04",
+      "last_notified": "2026-12-14",
       "likelySeverity": "P3",
       "severityReasoning": "a flaky/ambiguous e2e wait, not a product defect; masks an update-mutation regression in one admin flow"
     },
@@ -271,7 +271,7 @@
       "first_seen": "2026-11-18",
       "last_seen": "2026-11-18",
       "times_seen": 1,
-      "last_notified": "2026-12-04",
+      "last_notified": "2026-12-14",
       "likelySeverity": "P3",
       "severityReasoning": "test-hygiene only; super-admin-only export"
     }
@@ -564,6 +564,125 @@
       "pr_state": "merged",
       "pr_merged_at": "2026-12-10 15:45Z",
       "pr_merge_sha": "d174153a9f73cf46c05ad09c872d648dc67c9d02"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/brands-portal",
+      "number": 1616,
+      "node_id": "PR_kwDOOW0iBc8AAAABWzMzaA",
+      "base": "main",
+      "created_head_sha": "635f26613d2fa118d8df5846234408ca31f726a2",
+      "run_id": "connect-gf-20261214T153659Z",
+      "gap_keys": [
+        "1584/1602/1605 report 1796987443.836659"
+      ],
+      "pr_state": "merged",
+      "pr_merge_sha": "c5a190f5621fe4728ac6e658868ab2d0c1fd475f",
+      "pr_merged_at": "2026-12-14T17:39:59Z"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/brands-portal",
+      "number": 1617,
+      "node_id": "PR_kwDOOW0iBc8AAAABWzNTOA",
+      "base": "main",
+      "created_head_sha": "d31f377f867279e4cd9d7bdf24c760199ab97485",
+      "run_id": "connect-gf-20261214T153659Z",
+      "gap_keys": [
+        "1584/1602/1605 report 1796987443.836659"
+      ],
+      "pr_state": "merged",
+      "pr_merge_sha": "679872eae514fc26aacfbf2a9a1677eb1b0a9095",
+      "pr_merged_at": "2026-12-14T17:40:21Z"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/brands-portal",
+      "number": 1618,
+      "node_id": "PR_kwDOOW0iBc8AAAABWzq54g",
+      "base": "main",
+      "created_head_sha": "8662bfe625dc30b35408e7082e338e894d3a7a7f",
+      "run_id": "connect-gf-20261214T153659Z",
+      "gap_keys": [
+        "1584/1602/1605 report 1796987443.836659"
+      ],
+      "pr_state": "merged",
+      "pr_merge_sha": "c1ece6c010c8efd87c1556d0d67311cba3660c10",
+      "pr_merged_at": "2026-12-14T17:40:44Z"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/brands-portal",
+      "number": 1619,
+      "node_id": "PR_kwDOOW0iBc8AAAABWzrV4g",
+      "base": "main",
+      "created_head_sha": "b7718ba7314dd0814d76d06ede61c50725ea7496",
+      "run_id": "connect-gf-20261214T153659Z",
+      "gap_keys": [
+        "1584/1602/1605 report 1796987443.836659"
+      ],
+      "pr_state": "merged",
+      "pr_merge_sha": "a115daf7f16f5f242737a14b40336686b2ee449c",
+      "pr_merged_at": "2026-12-14T17:41:11Z"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/brands-portal",
+      "number": 1620,
+      "node_id": "PR_kwDOOW0iBc8AAAABWz8x4A",
+      "base": "main",
+      "created_head_sha": "886ded985dfcd13f8156d7ebf87834d280fb8606",
+      "run_id": "connect-gf-20261214T153659Z",
+      "gap_keys": [
+        "1584/1602/1605 report 1796987443.836659"
+      ],
+      "pr_state": "merged",
+      "pr_merge_sha": "3a69045f562c5e2f2806c779d51dd9a1644b122d",
+      "pr_merged_at": "2026-12-14T17:41:33Z"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/brands-portal",
+      "number": 1621,
+      "node_id": "PR_kwDOOW0iBc8AAAABW0Klcw",
+      "base": "main",
+      "created_head_sha": "d6abd518b31b292974d70bad13d4023f0175d297",
+      "run_id": "connect-gf-20261214T153659Z",
+      "gap_keys": [
+        "1584/1602/1605 report 1796987443.836659"
+      ],
+      "pr_state": "open",
+      "pr_blocker": "DutchieBot Releases check stuck pending; mergeState UNSTABLE"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/brands-portal",
+      "number": 1622,
+      "node_id": "PR_kwDOOW0iBc8AAAABW0gBZQ",
+      "base": "main",
+      "created_head_sha": "26ea89f4b6a88cead824287f2910056086781f52",
+      "run_id": "connect-gf-20261214T153659Z",
+      "gap_keys": [
+        "1584/1602/1605 report 1796987443.836659"
+      ],
+      "pr_state": "merged",
+      "pr_merge_sha": "d5af6844e94a7fc7e5271974a773ebda847ebf5d",
+      "pr_merged_at": "2026-12-14T17:43:31Z"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/brands-portal",
+      "number": 1623,
+      "node_id": "PR_kwDOOW0iBc8AAAABW00olA",
+      "base": "main",
+      "created_head_sha": "2b7a30b183bae5f4550a9af3804eef5ab0302c1c",
+      "run_id": "connect-gf-20261214T153659Z",
+      "gap_keys": [
+        "1584/1602/1605 report 1796987443.836659"
+      ],
+      "pr_state": "merged",
+      "pr_merge_sha": "8e9a2b1865904ae83163debaf24e6a2a46321688",
+      "pr_merged_at": "2026-12-14T18:03:54Z"
     }
   ]
 }

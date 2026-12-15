@@ -10931,5 +10931,382 @@
       "src/ui/index.css"
     ],
     "fetchedAt": "2026-12-11T20:07:33.431Z"
+  },
+  "GetDutchie/alchemy-implementation#796": {
+    "title": "fix(notifications): align tech-task recipient routing and delivery parity",
+    "qualityComments": [
+      {
+        "path": "src/api/routes/tech-task-routes.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/api/routes/tech-task-routes.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/api/routes/tech-task-routes.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/api/routes/tech-task-routes.scheduled-notifications.integration.test.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/api/routes/tech-task-routes.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/api/routes/tech-task-routes.scheduled-notifications.integration.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/api/routes/tech-task-routes.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/api/routes/tech-task-routes.scheduled-notifications.integration.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/__tests__/api/routes/tech-task-routes.scheduled-notifications.integration.test.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/api/routes/tech-task-routes.scheduled-notifications.integration.test.ts",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "AGENTS.md",
+      "docs/implementation/tech-task-notifications.md",
+      "src/__tests__/api/routes/tech-task-routes.scheduled-notifications.integration.test.ts",
+      "src/__tests__/db/implementation-tech-tasks-bulk-pg.integration.test.ts",
+      "src/api/routes/tech-task-routes.ts",
+      "src/api/tech-task-bulk-contract.ts",
+      "src/db/implementation-repository-pg.ts",
+      "src/ui/data-access/wire.gen.ts"
+    ],
+    "fetchedAt": "2026-12-14T20:06:01.373Z"
+  },
+  "GetDutchie/alchemy-implementation#932": {
+    "title": "Refine Home KPI tiles to 6 time-bounded buckets with per-tile tooltips and My day batch updates (FLUX-WP-6259)",
+    "qualityComments": [
+      {
+        "path": "src/db/portfolio-query.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/api/routes/implementation-portfolio-routes.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/ui/features/implementation-home/HomeView.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/ui/features/implementation-home/home-model.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/ui/features/implementation-home/home-model.unit.test.ts",
+        "category": "Best practice"
+      }
+    ],
+    "changedPaths": [
+      "docs/implementation/jobs-portfolio-paging.md",
+      "src/__tests__/api/routes/implementation-job-routes.portfolio.integration.test.ts",
+      "src/__tests__/api/routes/jobs-mine-spans.integration.test.ts",
+      "src/__tests__/db/portfolio-query.parity.integration.test.ts",
+      "src/__tests__/db/portfolio-query.unit.test.ts",
+      "src/__tests__/helpers/live-pinned-progress.ts",
+      "src/__tests__/ui/features/implementation-home/HomePresentation.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-home/HomeView.network.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-home/HomeView.served-read-role.acceptance.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-home/HomeView.verified-personal-defaults.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-home/home-daily-queue.unit.test.ts",
+      "src/__tests__/ui/features/implementation-home/home-filter-preferences.unit.test.ts",
+      "src/__tests__/ui/features/implementation-home/home-model.unit.test.ts",
+      "src/__tests__/ui/features/implementation-home/mapLegacyRoute.unit.test.ts",
+      "src/__tests__/ui/features/implementation-tour/TourStepGuide.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-tour/tour-app-sync.unit.test.tsx",
+      "src/api/routes/implementation-portfolio-routes.ts",
+      "src/db/portfolio-query.ts",
+      "src/ui/features/implementation-home/HomePresentation.tsx",
+      "src/ui/features/implementation-home/HomeView.tsx",
+      "src/ui/features/implementation-home/HomeWorkTable.tsx",
+      "src/ui/features/implementation-home/home-filter-preferences.ts",
+      "src/ui/features/implementation-home/home-model.ts",
+      "src/ui/features/implementation-home/home-url-state.ts",
+      "src/ui/features/implementation-home/mapLegacyRoute.ts",
+      "src/ui/features/implementation-tour/tour-copy.ts",
+      "src/ui/features/implementation-workspace/InfoTooltip.tsx"
+    ],
+    "fetchedAt": "2026-12-14T20:06:02.098Z"
+  },
+  "GetDutchie/alchemy-implementation#930": {
+    "title": "Add an Alchemist agent for bulk implementation changes",
+    "qualityComments": [
+      {
+        "path": "src/__tests__/api/agent/agent-kinds.integration.test.ts",
+        "category": "Test convention"
+      },
+      {
+        "path": "src/api/agent/plan-token.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/api/authz/acting-user-lookup.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/api/agent/agent-adversarial.integration.test.ts",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "alchemy/sandbox.yaml",
+      "src/__tests__/api/agent/agent-account-reads.integration.test.ts",
+      "src/__tests__/api/agent/agent-adversarial.integration.test.ts",
+      "src/__tests__/api/agent/agent-deployed-grants.integration.test.ts",
+      "src/__tests__/api/agent/agent-follow-ups-scale.integration.test.ts",
+      "src/__tests__/api/agent/agent-follow-ups.integration.test.ts",
+      "src/__tests__/api/agent/agent-kinds-scale.integration.test.ts",
+      "src/__tests__/api/agent/agent-kinds.integration.test.ts",
+      "src/__tests__/api/agent/agent-reads.integration.test.ts",
+      "src/__tests__/api/agent/agent-review-fixes.integration.test.ts",
+      "src/__tests__/api/agent/agent-surface.integration.test.ts",
+      "src/__tests__/api/agent/agent-write-grants.integration.test.ts",
+      "src/__tests__/api/agent/plan-token.unit.test.ts",
+      "src/__tests__/api/agent/write-grant-cases.ts",
+      "src/__tests__/api/auth-surface.unit.test.ts",
+      "src/__tests__/api/authz/acting-user-lookup.unit.test.ts",
+      "src/__tests__/api/route-surface.unit.test.ts",
+      "src/__tests__/api/sandbox-boot.integration.test.ts",
+      "src/__tests__/api/user-chain.unit.test.ts",
+      "src/__tests__/db/agent-plans-migration.integration.test.ts",
+      "src/__tests__/db/legacy-principal-id-remap.integration.test.ts",
+      "src/__tests__/db/migration-baseline.integration.test.ts",
+      "src/__tests__/db/schema/schema.unit.test.ts",
+      "src/__tests__/helpers/api/real-boot.ts",
+      "src/__tests__/helpers/live-seed.ts",
+      "src/__tests__/scripts/dev/dev-identity-alias.unit.test.ts",
+      "src/api/agent/actions.ts",
+      "src/api/agent/agent-http.ts",
+      "src/api/agent/agent.ts",
+      "src/api/agent/job-filters.ts",
+      "src/api/agent/kinds.ts",
+      "src/api/agent/plan-token.ts",
+      "src/api/agent/plans.ts",
+      "src/api/agent/write-actions.ts",
+      "src/api/app.ts",
+      "src/api/authz/acting-user-lookup.ts",
+      "src/api/implementation-capabilities.ts",
+      "src/api/routes/implementation-note-routes.ts",
+      "src/api/routes/implementation-route-context.ts",
+      "src/api/routes/milestone-progress-routes.ts",
+      "src/db/agent-job-query.ts",
+      "src/db/agent-milestone-query.ts",
+      "src/db/drizzle/0045_agent_plans.sql",
+      "src/db/drizzle/0046_agent_plan_sweep_indexes.sql",
+      "src/db/drizzle/meta/_journal.json",
+      "src/db/implementation-progress-repository-pg.ts",
+      "src/db/implementation-repository-pg.ts",
+      "src/db/schema/agent-plans.ts",
+      "src/db/schema/index.ts"
+    ],
+    "fetchedAt": "2026-12-14T20:06:03.120Z"
+  },
+  "GetDutchie/alchemy-implementation#855": {
+    "title": "feat(implementation): reconcile Mission Control closures remaining open in Alchemy",
+    "qualityComments": [
+      {
+        "path": "src/db/mission-control-closure-reconciliation-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/db/mission-control-closure-reconciliation.integration.test.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/db/mission-control-closure-reconciliation-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/mission-control-closure-reconciliation-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/lib/mission-control-closure-reconciliation.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/lib/mission-control-closure-reconciliation.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/lib/mission-control-closure-reconciliation.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/lib/mission-control-closure-reconciliation.unit.test.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/__tests__/lib/mission-control-closure-reconciliation.unit.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/db/mission-control-closure-reconciliation-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/lib/mission-control-closure-reconciliation.unit.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/__tests__/db/mission-control-closure-reconciliation.integration.test.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/mission-control-closure-reconciliation-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/db/mission-control-closure-reconciliation.integration.test.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/__tests__/db/mission-control-closure-reconciliation.integration.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/__tests__/db/mission-control-closure-reconciliation.integration.test.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/db/mission-control-closure-reconciliation.integration.test.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/lib/mission-control-closure-reconciliation.unit.test.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/mission-control-closure-reconciliation-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/db/mission-control-closure-reconciliation.integration.test.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/db/mission-control-closure-reconciliation-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/db/mission-control-closure-reconciliation.integration.test.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/lib/mission-control-closure-reconciliation.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/mission-control-closure-reconciliation-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/mission-control-closure-reconciliation-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/mission-control-closure-reconciliation-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/lib/mission-control-closure-reconciliation.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/lib/mission-control-closure-reconciliation.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/lib/mission-control-closure-reconciliation.unit.test.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/db/mission-control-closure-reconciliation-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/mission-control-closure-reconciliation-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/mission-control-closure-reconciliation-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/lib/mission-control-closure-reconciliation.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/lib/mission-control-closure-reconciliation.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/lib/mission-control-closure-reconciliation.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/db/mission-control-closure-reconciliation.integration.test.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/lib/mission-control-closure-reconciliation.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/lib/mission-control-closure-reconciliation.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/lib/mission-control-closure-reconciliation.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/lib/mission-control-closure-reconciliation.ts",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "AGENTS.md",
+      "STATUS.md",
+      "docs/implementation/mission-control-closure-reconciliation.md",
+      "scripts/reconcile-mission-control-closures.mts",
+      "src/__tests__/db/mission-control-closure-reconciliation.integration.test.ts",
+      "src/__tests__/integrations/cache/shared-cache.unit.test.ts",
+      "src/__tests__/lib/mission-control-closure-reconciliation.unit.test.ts",
+      "src/db/mission-control-closure-reconciliation-pg.ts",
+      "src/lib/mission-control-closure-reconciliation.ts"
+    ],
+    "fetchedAt": "2026-12-14T20:06:04.323Z"
+  },
+  "GetDutchie/alchemy-implementation#935": {
+    "title": "test(tech-tasks): align clone recipient assertion with #796 routing policy",
+    "qualityComments": [],
+    "changedPaths": [
+      "src/__tests__/api/routes/tech-task-routes.workflow.integration.test.ts"
+    ],
+    "fetchedAt": "2026-12-14T20:06:05.059Z"
+  },
+  "GetDutchie/alchemy-implementation#936": {
+    "title": "eng: expect the clone notification to go to the assigned specialist",
+    "qualityComments": [],
+    "changedPaths": [
+      "src/__tests__/api/routes/tech-task-routes.workflow.integration.test.ts"
+    ],
+    "fetchedAt": "2026-12-14T20:06:05.823Z"
   }
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": 1796985399.0,
+  "last_processed_ts": 1797248311.0,
   "entries": {
     "876-package.json": {
       "classification": "unclear",
@@ -50,6 +50,22 @@
       "last_seen": "2026-12-11",
       "times_seen": 1,
       "last_notified": "2026-12-11"
+    },
+    "932-src/ui/features/implementation-home/HomeWorkTable.tsx": {
+      "classification": "unclear",
+      "reason": "covered only via HomePresentation; no direct seam",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "times_seen": 1,
+      "last_notified": "2026-12-14"
+    },
+    "930-src/api/routes/milestone-progress-routes.ts": {
+      "classification": "unclear",
+      "reason": "authorizer extraction; route integration test covers it",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "times_seen": 1,
+      "last_notified": "2026-12-14"
     }
   },
   "generated_prs": [
@@ -185,6 +201,45 @@
       },
       "pr_merged_at": "2026-12-11 14:55Z",
       "pr_merge_sha": "dcd8b2b3bdfb3f339861ecd0f7a70bd9ec3a3625"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/alchemy-implementation",
+      "number": 953,
+      "node_id": "PR_kwDOU9Z4R88AAAABWxrkLw",
+      "base": "main",
+      "created_head_sha": "d5c0bb946d6f15392c31332579ffd8579da305cb",
+      "run_id": "run-20261214T142154",
+      "gap_keys": [
+        "932-home-url-state.ts",
+        "932-InfoTooltip.tsx"
+      ],
+      "pr_state": "merged",
+      "merge_intent": {
+        "head": "d5c0bb946d6f15392c31332579ffd8579da305cb",
+        "at": "2026-12-14 14:55Z"
+      },
+      "pr_merged_at": "2026-12-14 14:52Z",
+      "pr_merge_sha": "715a9f193f3722670187c623a40553146a1fe867"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/alchemy-implementation",
+      "number": 954,
+      "node_id": "PR_kwDOU9Z4R88AAAABWxrwsw",
+      "base": "main",
+      "created_head_sha": "f1b30eeea4feaf9cf0453b9b46618b358bc444fd",
+      "run_id": "run-20261214T142154",
+      "gap_keys": [
+        "855-reconcile-mission-control-closures.mts"
+      ],
+      "pr_state": "merged",
+      "merge_intent": {
+        "head": "a88575f9bcc7320fcf048bc9fd698786a7257059",
+        "at": "2026-12-14 15:20Z"
+      },
+      "pr_merged_at": "2026-12-14 15:04Z",
+      "pr_merge_sha": "d24a9420b9aceb80a7338a06853535e3d1748d89"
     }
   ]
 }

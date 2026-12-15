@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": "1796987109.961949",
+  "last_processed_ts": "1797246310.716859",
   "entries": {
     "1095-apps/gtm/pipeline/api/src/routes/pipeline/deals-reads.ts": {
       "classification": "unclear",
@@ -543,7 +543,7 @@
       "first_seen": "2026-12-04",
       "last_seen": "2026-12-04",
       "times_seen": 1,
-      "last_notified": "2026-12-04T14:30:00Z",
+      "last_notified": "2026-12-14T14:35:00Z",
       "surfaced_bug": false
     },
     "460-alchemy/datadog/monitors.json": {
@@ -552,7 +552,7 @@
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
       "times_seen": 1,
-      "last_notified": "2026-12-07T14:30:00Z"
+      "last_notified": "2026-12-14T14:35:00Z"
     },
     "423-alchemy/stable.yaml": {
       "classification": "unclear",
@@ -560,7 +560,7 @@
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
       "times_seen": 1,
-      "last_notified": "2026-12-07T14:30:00Z"
+      "last_notified": "2026-12-14T14:35:00Z"
     },
     "436-drizzle/own/0053_read_path_indexes.sql": {
       "classification": "unclear",
@@ -568,7 +568,7 @@
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
       "times_seen": 1,
-      "last_notified": "2026-12-07T14:30:00Z"
+      "last_notified": "2026-12-14T14:35:00Z"
     },
     "433-api/src/routes/preferences.ts+playbook-contributions.ts+data/sf-users.ts+data/playbook.ts+lib/playbook-acting-user.ts": {
       "classification": "unclear",
@@ -576,7 +576,7 @@
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-08",
       "times_seen": 1,
-      "last_notified": "2026-12-07T14:30:00Z"
+      "last_notified": "2026-12-14T14:35:00Z"
     },
     "457-api/src/routes/intelligence.ts::inputHash-no-prompt-version": {
       "classification": "needs-production-change",
@@ -590,6 +590,14 @@
       "surfaced_bug": true,
       "bugEvidence": "suspected",
       "likely_severity": "N/A (forced-analogy: P3)"
+    },
+    "477-package.json": {
+      "classification": "unclear",
+      "reason": "major platform dep bump (api-core 3->4, core 6->7) with no source/test change; nothing to assert beyond existing suite + check:platform-dependencies gate",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "times_seen": 1,
+      "last_notified": "2026-12-14T14:35:00Z"
     }
   },
   "generated_prs": [
@@ -877,6 +885,25 @@
       },
       "pr_merged_at": "2026-12-11 14:44Z",
       "pr_merge_sha": "95f7608285cf0f71fe9e7a62d94c5039a7362709"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/alchemy-account-360",
+      "number": 527,
+      "node_id": "PR_kwDOUqgyVs8AAAABWxXXng",
+      "base": "main",
+      "created_head_sha": "3cd976690886a827a26d2a612973e838fbcc5c74",
+      "run_id": "alchemy-a360-run-20261214T140220Z-1403",
+      "gap_keys": [
+        "430-web/src/features/account360/Account360View.tsx"
+      ],
+      "pr_state": "merged",
+      "merge_intent": {
+        "head": "3cd976690886a827a26d2a612973e838fbcc5c74",
+        "at": "2026-12-14 14:20Z"
+      },
+      "pr_merged_at": "2026-12-14 14:29Z",
+      "pr_merge_sha": "a93a246b4cd8fab54e8549420a6d3f3549ba81a1"
     }
   ]
 }
