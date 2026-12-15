@@ -11308,5 +11308,252 @@
       "src/__tests__/api/routes/tech-task-routes.workflow.integration.test.ts"
     ],
     "fetchedAt": "2026-12-14T20:06:05.823Z"
+  },
+  "GetDutchie/alchemy-implementation#958": {
+    "title": "Let the agent find a parent account and open its family",
+    "qualityComments": [
+      {
+        "path": "src/api/agent/actions.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/agent-job-query.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/api/agent/family.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/api/agent/family.ts",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "src/__tests__/api/agent/agent-account-family.integration.test.ts",
+      "src/__tests__/api/agent/agent-surface.integration.test.ts",
+      "src/__tests__/api/route-surface.unit.test.ts",
+      "src/__tests__/helpers/api/real-boot.ts",
+      "src/api/account-family-visibility.ts",
+      "src/api/agent/actions.ts",
+      "src/api/agent/agent.ts",
+      "src/api/agent/family.ts",
+      "src/api/agent/places.ts",
+      "src/api/agent/write-actions.ts",
+      "src/api/routes/implementation-account-routes.ts",
+      "src/db/agent-account-family-query.ts",
+      "src/db/agent-job-query.ts",
+      "src/lib/implementation/account-index-query.ts",
+      "src/lib/navigation/account-workspace-url.ts",
+      "src/ui/features/account-links/ProjectNavigation.tsx"
+    ],
+    "fetchedAt": "2026-12-15T20:06:03.417Z"
+  },
+  "GetDutchie/alchemy-implementation#881": {
+    "title": "eng: group the accounts index on the family root only, not on account names",
+    "qualityComments": [
+      {
+        "path": "src/lib/implementation/account-index-query.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/api/routes/implementation-account-routes.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/api/routes/accounts-list-spans.integration.test.ts",
+        "category": "Needs your judgment"
+      }
+    ],
+    "changedPaths": [
+      "docs/implementation/account-family.md",
+      "docs/implementation/account-index-filters.md",
+      "docs/observability.md",
+      "src/__tests__/api/routes/accounts-index-stored-family.integration.test.ts",
+      "src/__tests__/api/routes/accounts-list-spans.integration.test.ts",
+      "src/__tests__/api/routes/accounts-upstream-calls.integration.test.ts",
+      "src/__tests__/api/routes/implementation-accounts-index.integration.test.ts",
+      "src/__tests__/helpers/ui/features/implementation-views/accounts-index-emulator.ts",
+      "src/__tests__/lib/implementation/account-index-query.unit.test.ts",
+      "src/__tests__/ui/features/implementation-views/UnifiedAccountsView.unit.test.tsx",
+      "src/api/routes/implementation-account-routes.ts",
+      "src/lib/implementation/account-index-query.ts"
+    ],
+    "fetchedAt": "2026-12-15T20:06:04.180Z"
+  },
+  "GetDutchie/alchemy-implementation#940": {
+    "title": "perf(api): ship a job summary on accounts rows and keep Account 360 reads five minutes",
+    "qualityComments": [
+      {
+        "path": "src/ui/features/implementation-views/account-index-adapter.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/lib/implementation/account-index-query.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/lib/implementation/account-index-query.unit.test.ts",
+        "category": "While you're here (optional)"
+      }
+    ],
+    "changedPaths": [
+      ".github/workflows/alchemy-ci.yml",
+      "docs/implementation/account-index-filters.md",
+      "docs/openapi-version-approval.md",
+      "docs/perf-profile.md",
+      "docs/shared-cache.md",
+      "src/__tests__/api/routes/accounts-index-location-search.integration.test.ts",
+      "src/__tests__/api/routes/implementation-accounts-index.integration.test.ts",
+      "src/__tests__/helpers/ui/features/implementation-views/accounts-index-emulator.ts",
+      "src/__tests__/integrations/account-360/account-360-shared-reads.unit.test.ts",
+      "src/__tests__/lib/implementation/account-index-query.unit.test.ts",
+      "src/__tests__/openapi-major-approval-guard.unit.test.ts",
+      "src/__tests__/ui/features/implementation-views/AccountList-model.unit.test.ts",
+      "src/__tests__/ui/features/implementation-views/account-index-adapter.unit.test.ts",
+      "src/api/routes/implementation-account-routes.ts",
+      "src/integrations/account-360/shared-read-cache.ts",
+      "src/lib/implementation/account-index-query.ts",
+      "src/ui/data-access/wire.gen.ts",
+      "src/ui/features/implementation-views/AccountList-model.ts",
+      "src/ui/features/implementation-views/account-index-adapter.ts"
+    ],
+    "fetchedAt": "2026-12-15T20:06:05.025Z"
+  },
+  "GetDutchie/alchemy-implementation#878": {
+    "title": "eng: open Account 360 on the family root from a grouped account's detail",
+    "qualityComments": [
+      {
+        "path": "src/ui/features/implementation-views/UnifiedAccountsView.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/ui/features/account-links/ProjectNavigation.unit.test.tsx",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/__tests__/ui/features/account-links/ProjectNavigation.unit.test.tsx",
+        "category": "Best practice"
+      }
+    ],
+    "changedPaths": [
+      "docs/implementation/account-family.md",
+      "src/__tests__/ui/features/account-links/ProjectNavigation.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/AccountDetailLinks.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/UnifiedAccountsView.unit.test.tsx",
+      "src/ui/features/account-links/ProjectNavigation.tsx",
+      "src/ui/features/implementation-views/AccountDetailLinks.tsx",
+      "src/ui/features/implementation-views/AccountOverviewPanel.tsx",
+      "src/ui/features/implementation-views/UnifiedAccountsView.tsx",
+      "src/ui/features/sample-test/sampleTestDataset.ts"
+    ],
+    "fetchedAt": "2026-12-15T20:06:05.768Z"
+  },
+  "GetDutchie/alchemy-implementation#957": {
+    "title": "eng: make no bundle project on an amendment or renewal for a product already live at the store",
+    "qualityComments": [
+      {
+        "path": "src/db/implementation-repository-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/workers/temporal/legacy-opportunity-reconciliation.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/lib/legacy-product-golive.unit.test.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/__tests__/workers/temporal/legacy-opportunity-reconciliation.integration.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/workers/temporal/legacy-opportunity-reconciliation.ts",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "docs/source-project-closure.md",
+      "src/__tests__/integrations/account-360/legacy-implementation-intake-reader.unit.test.ts",
+      "src/__tests__/lib/legacy-product-golive.unit.test.ts",
+      "src/__tests__/workers/temporal/legacy-opportunity-reconciliation.integration.test.ts",
+      "src/__tests__/workers/temporal/legacy-opportunity-reconciliation.unit.test.ts",
+      "src/api/implementation-repository.ts",
+      "src/db/implementation-repository-pg.ts",
+      "src/integrations/account-360/account-360-reader.ts",
+      "src/integrations/account-360/internal-clients.ts",
+      "src/lib/legacy-product-golive.ts",
+      "src/workers/temporal/activities.ts",
+      "src/workers/temporal/legacy-intake-run.ts",
+      "src/workers/temporal/legacy-opportunity-reconciliation.ts"
+    ],
+    "fetchedAt": "2026-12-15T20:06:06.604Z"
+  },
+  "GetDutchie/alchemy-implementation#861": {
+    "title": "feat(intake): resolve worked repeat-sale review denominators and diagnostics",
+    "qualityComments": [
+      {
+        "path": "src/db/legacy-repeat-sale-repair-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/legacy-repeat-sale-repair-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/legacy-repeat-sale-repair-pg.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/__tests__/db/legacy-repeat-sale-repair.integration.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/__tests__/db/legacy-repeat-sale-repair.integration.test.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/workers/temporal/legacy-intake-run.unit.test.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/legacy-repeat-sale-repair-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/legacy-repeat-sale-repair-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/db/legacy-repeat-sale-repair.integration.test.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/__tests__/db/legacy-repeat-sale-repair.integration.test.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/workers/temporal/legacy-opportunity-reconciliation.ts",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "AGENTS.md",
+      "docs/implementation/repeat-sale-review-disposition.md",
+      "src/__tests__/db/legacy-repeat-sale-repair.integration.test.ts",
+      "src/__tests__/ui/features/implementation-views/IntakeCoverage.unit.test.tsx",
+      "src/__tests__/workers/temporal/legacy-intake-run.unit.test.ts",
+      "src/__tests__/workers/temporal/legacy-opportunity-reconciliation.integration.test.ts",
+      "src/api/implementation-repository.ts",
+      "src/db/implementation-repository-pg.ts",
+      "src/db/legacy-repeat-sale-repair-pg.ts",
+      "src/lib/legacy-bundle-fallback.ts",
+      "src/lib/legacy-bundle-review-reason.ts",
+      "src/ui/features/implementation-views/IntakeDiagnosticsPanel.tsx",
+      "src/workers/temporal/legacy-intake-run.ts",
+      "src/workers/temporal/legacy-opportunity-reconciliation.ts"
+    ],
+    "fetchedAt": "2026-12-15T20:06:07.395Z"
   }
 }
