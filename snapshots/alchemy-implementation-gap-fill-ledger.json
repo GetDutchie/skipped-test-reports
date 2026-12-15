@@ -252,7 +252,11 @@
       "gap_keys": [
         "958-src/lib/implementation/account-index-query.ts"
       ],
-      "pr_state": "open"
+      "pr_state": "open",
+      "merge_intent": {
+        "head": "f3734ed52826b8bae67e793ed34cc7bc14bf5e53",
+        "at": "2026-12-15 14:46Z"
+      }
     }
   ]
 }
