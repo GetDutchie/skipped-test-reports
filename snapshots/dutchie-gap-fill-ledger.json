@@ -172,7 +172,11 @@
       "gap_keys": [
         "26458-apps/armageddon/app/workers/concerns/retriable_order_status_update_worker.rb"
       ],
-      "pr_state": "open"
+      "pr_state": "open",
+      "merge_intent": {
+        "head": "f305623fc2b652528188af02f693c6edb4157d5d",
+        "at": "2026-12-16 01:10Z"
+      }
     },
     {
       "kind": "test",
