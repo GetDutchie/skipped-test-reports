@@ -944,7 +944,11 @@
       "gap_keys": [
         "534-api/src/temporal/activities.ts::relinkDays"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "c0eccdb5882381efbd369366cccf7aa0d0b589d5",
+        "at": "2026-12-16 14:21Z"
+      }
     },
     {
       "kind": "test",
