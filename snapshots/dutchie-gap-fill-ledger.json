@@ -147,6 +147,19 @@
       ],
       "pr_state": "open",
       "pr_blocker": "first run open-only: awaiting owner review"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/Dutchie",
+      "number": 27039,
+      "node_id": "PR_kwDOB_ZXY88AAAABXPqRkQ",
+      "base": "develop",
+      "created_head_sha": "ec40c457bec8f0cfe19db0f063c097dcac99d178",
+      "run_id": "dutchie-20261215T235814Z",
+      "gap_keys": [
+        "26458-apps/armageddon/app/services/loyalty_passes/operations/create_shared.rb"
+      ],
+      "pr_state": "open"
     }
   ]
 }
