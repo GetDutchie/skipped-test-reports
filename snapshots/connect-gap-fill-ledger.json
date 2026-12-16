@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": "1797333039.925259",
+  "last_processed_ts": "1797419359.216909",
   "entries": {
     "862-src/auth/use-assume-role-exit.ts": {
       "classification": "e2e-out-of-scope",
@@ -652,7 +652,7 @@
         "1584/1602/1605 report 1796987443.836659"
       ],
       "pr_state": "open",
-      "pr_blocker": "DutchieBot Releases check stuck pending; mergeState UNSTABLE"
+      "pr_blocker": "mergeStateStatus UNKNOWN/behind after base moved; DutchieBot Releases not reported"
     },
     {
       "kind": "test",
@@ -696,7 +696,9 @@
         "1626-configuration-card.tsx",
         "1626-stale"
       ],
-      "pr_state": "open"
+      "pr_state": "merged",
+      "pr_merged_at": "2026-12-16T16:22:53Z",
+      "pr_merge_sha": "1364d0343b03f868b3735c7141cc53c680e4c1f8"
     },
     {
       "kind": "test",
@@ -709,7 +711,9 @@
       "gap_keys": [
         "1629-use-vertical-only-relationships.ts"
       ],
-      "pr_state": "open"
+      "pr_state": "merged",
+      "pr_merged_at": "2026-12-16T16:01:48Z",
+      "pr_merge_sha": "7e95b25ac0a03b1a345ae48d51c6f64426ce5335"
     },
     {
       "kind": "test",
@@ -722,7 +726,9 @@
       "gap_keys": [
         "1625-insights/index.tsx"
       ],
-      "pr_state": "open"
+      "pr_state": "merged",
+      "pr_merged_at": "2026-12-16T16:11:50Z",
+      "pr_merge_sha": "ec20a027fec42235d601d4ab2d0b3dbe85dd1859"
     },
     {
       "kind": "test",
@@ -735,7 +741,9 @@
       "gap_keys": [
         "1625-orders/list/index.tsx-stale"
       ],
-      "pr_state": "open"
+      "pr_state": "merged",
+      "pr_merged_at": "2026-12-16T16:11:56Z",
+      "pr_merge_sha": "adc1b12b20495b205252b85f0f41ca425f63f122"
     }
   ]
 }
