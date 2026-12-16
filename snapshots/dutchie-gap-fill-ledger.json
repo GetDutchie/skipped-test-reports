@@ -217,11 +217,13 @@
       "gap_keys": [
         "26458-apps/armageddon/app/services/messaging/push_notification.rb"
       ],
-      "pr_state": "open",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "c6524f66895a05266d3b51e1fe8e09c85aae2c2e",
         "at": "2026-12-16 01:13Z"
-      }
+      },
+      "pr_merged_at": "2026-12-16 01:13Z",
+      "pr_merge_sha": "14d2c55b7888465e04649bfd4c31e21245af5944"
     },
     {
       "kind": "test",
