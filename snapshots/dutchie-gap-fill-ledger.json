@@ -360,7 +360,13 @@
    "gap_keys": [
     "26754-apps/marketplace/src/checkout/components/sections/payment/selection/selection.tsx"
    ],
-   "pr_state": "open"
+   "pr_state": "merged",
+   "merge_intent": {
+    "head": "0e927fffa317ba67a327a34d80da84804fde62e4",
+    "at": "2026-12-16 17:15Z"
+   },
+   "pr_merged_at": "2026-12-16T17:15:59Z",
+   "pr_merge_sha": "40d58928f6ca2638cdfe0ab150bb4c8bbfe86e83"
   },
   {
    "kind": "test",
