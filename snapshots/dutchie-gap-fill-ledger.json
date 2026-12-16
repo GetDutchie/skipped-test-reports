@@ -242,7 +242,11 @@
       "gap_keys": [
         "26458-apps/armageddon/app/services/loyalty/save_points_boost.rb"
       ],
-      "pr_state": "open"
+      "pr_state": "open",
+      "merge_intent": {
+        "head": "cc0f5ac0a2b0543c20932234b0d4bb611b7f7293",
+        "at": "2026-12-16 01:30Z"
+      }
     }
   ]
 }
