@@ -322,7 +322,13 @@
    "gap_keys": [
     "26965-apps/marketplace/src/components/core/embedded-external-link.jsx"
    ],
-   "pr_state": "open"
+   "pr_state": "merged",
+   "merge_intent": {
+    "head": "41cbc738d3e98c92fd548ceede184b9cdfe7baea",
+    "at": "2026-12-16 16:47Z"
+   },
+   "pr_merged_at": "2026-12-16T16:47:05Z",
+   "pr_merge_sha": "baf21fe11cdb35908ca8daae17fb9a84b9113fe8"
   },
   {
    "kind": "test",
