@@ -186,6 +186,19 @@
         "26944-apps/armageddon/lib/tasks/brand_portal/vertical_settings_recovery.rake"
       ],
       "pr_state": "open"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/Dutchie",
+      "number": 27042,
+      "node_id": "PR_kwDOB_ZXY88AAAABXP0y1w",
+      "base": "develop",
+      "created_head_sha": "8685f02d31752f49154998df81ed0454f9e672f4",
+      "run_id": "dutchie-20261215T235814Z",
+      "gap_keys": [
+        "26458-apps/armageddon/app/workers/order_messaging/order_pickup_reminder_worker.rb"
+      ],
+      "pr_state": "open"
     }
   ]
 }
