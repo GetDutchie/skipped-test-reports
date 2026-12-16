@@ -259,6 +259,19 @@
       },
       "pr_merged_at": "2026-12-15 14:52Z",
       "pr_merge_sha": "b9b5416f6aa1ebd67a2cdc2059f4a3cd7245dcee"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/alchemy-implementation",
+      "number": 974,
+      "node_id": "PR_kwDOU9Z4R88AAAABXbOXzA",
+      "base": "main",
+      "created_head_sha": "32c3cb9f1df281a20f59aa24e4ae60c98587d85d",
+      "run_id": "run-20261216-1014",
+      "gap_keys": [
+        "854-src/db/salesforce-handoff-repository-pg.ts"
+      ],
+      "pr_state": "open"
     }
   ]
 }
