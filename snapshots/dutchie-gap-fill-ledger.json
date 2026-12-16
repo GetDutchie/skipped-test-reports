@@ -191,11 +191,13 @@
       "gap_keys": [
         "26944-apps/armageddon/lib/tasks/brand_portal/vertical_settings_recovery.rake"
       ],
-      "pr_state": "open",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "bbfd3b773563216d69a4ef1ea5a814ee5fc71e3f",
         "at": "2026-12-16 01:24Z"
-      }
+      },
+      "pr_merged_at": "2026-12-16 01:24Z",
+      "pr_merge_sha": "399f44433367f6abeac43615e7d439626d6fbf71"
     },
     {
       "kind": "test",
