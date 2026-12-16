@@ -125,8 +125,10 @@
       "gap_keys": [
         "26819-apps/marketplace/src/payments/instore-cart/instore-cart-controller/hooks/use-instore-cart-data-sync.ts"
       ],
-      "pr_state": "open",
-      "pr_blocker": "first run open-only: awaiting owner review"
+      "pr_state": "merged",
+      "pr_merged_at": "2026-12-15 21:34Z",
+      "pr_merge_sha": "9c7bef14fa66440e66ff673231b4c1b270d18ca5",
+      "merged_by": "human (not this agent)"
     },
     {
       "kind": "test",
@@ -139,8 +141,10 @@
       "gap_keys": [
         "25619-apps/api/src/calculations/calculate-product-discounts/ecomm.ts"
       ],
-      "pr_state": "open",
-      "pr_blocker": "first run open-only: awaiting owner review"
+      "pr_state": "merged",
+      "pr_merged_at": "2026-12-15 21:35Z",
+      "pr_merge_sha": "093ff7a645b71610a6c3a5825a0fbda49267a6a1",
+      "merged_by": "human (not this agent)"
     },
     {
       "kind": "test",
@@ -153,8 +157,10 @@
       "gap_keys": [
         "25670-apps/api/src/plus/shared/transforms/product-transform.js"
       ],
-      "pr_state": "open",
-      "pr_blocker": "first run open-only: awaiting owner review"
+      "pr_state": "merged",
+      "pr_merged_at": "2026-12-15 21:35Z",
+      "pr_merge_sha": "dfb45e8929a9b3bf5b89764d840c7bfc7697ec9f",
+      "merged_by": "human (not this agent)"
     },
     {
       "kind": "test",
@@ -167,8 +173,10 @@
       "gap_keys": [
         "25854-packages/shared/core/constants/product.ts"
       ],
-      "pr_state": "open",
-      "pr_blocker": "first run open-only: awaiting owner review"
+      "pr_state": "merged",
+      "pr_merged_at": "2026-12-15 21:36Z",
+      "pr_merge_sha": "a35915b2fe6d59a78a8c45b8c1e29a0e072be62f",
+      "merged_by": "human (not this agent)"
     },
     {
       "kind": "test",
