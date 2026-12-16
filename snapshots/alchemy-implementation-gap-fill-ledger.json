@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": 1797334800.0,
+  "last_processed_ts": 1797427200.0,
   "entries": {
     "876-package.json": {
       "classification": "unclear",
@@ -21,7 +21,7 @@
       "reason": "stale-risk: shareableUpstream wrapping/joins only observable via heavy reporting integration harness; indirectly covered by reporting-result-cache integration test",
       "last_seen": "2026-12-09",
       "times_seen": 1,
-      "last_notified": "2026-12-09"
+      "last_notified": "2026-12-16"
     },
     "862-scripts/audit-worked-abandonment-cancellations.mts": {
       "classification": "unclear",
@@ -271,11 +271,13 @@
       "gap_keys": [
         "854-src/db/salesforce-handoff-repository-pg.ts"
       ],
-      "pr_state": "open",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "c12865fb3cff16e8a736109b942131e03ab11e11",
         "at": "2026-12-16 14:50Z"
-      }
+      },
+      "pr_merged_at": "2026-12-16 14:56Z",
+      "pr_merge_sha": "f9aae504943501d307d319c70095d65f698d061b"
     }
   ]
 }
