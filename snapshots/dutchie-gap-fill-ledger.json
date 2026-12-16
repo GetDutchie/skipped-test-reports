@@ -216,11 +216,13 @@
       "gap_keys": [
         "26458-apps/armageddon/app/workers/order_messaging/order_pickup_reminder_worker.rb"
       ],
-      "pr_state": "open",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "57231efde3da0f2b353c7e38c576befe9bac4cf8",
         "at": "2026-12-16 01:40Z"
-      }
+      },
+      "pr_merged_at": "2026-12-16 01:40Z",
+      "pr_merge_sha": "94149c81464a2cd1425b8382bb1381fb3331c50f"
     },
     {
       "kind": "test",
