@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": "1797246310.716859",
+  "last_processed_ts": "1797332707.218179",
   "entries": {
     "1095-apps/gtm/pipeline/api/src/routes/pipeline/deals-reads.ts": {
       "classification": "unclear",
@@ -586,7 +586,7 @@
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
       "times_seen": 1,
-      "last_notified": "2026-12-08T14:30:00Z",
+      "last_notified": "2026-12-15T14:45:00Z",
       "surfaced_bug": true,
       "bugEvidence": "suspected",
       "likely_severity": "N/A (forced-analogy: P3)"
@@ -598,6 +598,14 @@
       "last_seen": "2026-12-14",
       "times_seen": 1,
       "last_notified": "2026-12-14T14:35:00Z"
+    },
+    "528-alchemy/datadog/monitors.json": {
+      "classification": "unclear",
+      "reason": "Monitor window config (2h/>=4 -> 3h/>=2); AGENTS.md says no test asserts manifest/monitor values",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "times_seen": 1,
+      "last_notified": "2026-12-15T14:45:00Z"
     }
   },
   "generated_prs": [
@@ -904,6 +912,26 @@
       },
       "pr_merged_at": "2026-12-14 14:29Z",
       "pr_merge_sha": "a93a246b4cd8fab54e8549420a6d3f3549ba81a1"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/alchemy-account-360",
+      "number": 533,
+      "node_id": "PR_kwDOUqgyVs8AAAABXGKOSQ",
+      "base": "main",
+      "created_head_sha": "3cb951cef85faa41ba0651f9ba90bcbeeffbcf76",
+      "run_id": "alchemy-a360-run-20261215T140132Z-1391",
+      "gap_keys": [
+        "528-api/src/temporal/activities.ts::throttle-query"
+      ],
+      "pr_state": "merged",
+      "merge_intent": {
+        "head": "1db90c06624712de43ee9237df5862c98e06e832",
+        "at": "2026-12-15 14:50Z"
+      },
+      "pr_merged_at": "2026-12-15 14:38Z",
+      "pr_merge_sha": "0b60587e6af539d7e293b93ce4ca4b1d9cbf53fd",
+      "enqueue_attempts": 1
     }
   ]
 }

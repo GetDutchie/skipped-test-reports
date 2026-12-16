@@ -1,70 +1,37 @@
 {
   "schema_version": 1,
-  "last_processed_ts": "1797293735.908139",
+  "last_processed_ts": "1797333487.455809",
   "entries": {
-    "26458-apps/armageddon/app/workers/order_messaging/order_pickup_reminder_worker.rb": {
-      "classification": "unclear",
-      "description": "pickup reminder worker disabled/blank integration",
-      "blocker": "RSpec not verified runnable here (bundle exec rspec began installing gems; not completed)",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "times_seen": 1,
-      "last_notified": "2026-12-15",
-      "likelySeverity": "P2",
-      "severityReasoning": "POS integration lookup may pick/skip wrong integration; reasoning from report"
-    },
-    "26458-apps/armageddon/app/services/messaging/push_notification.rb": {
-      "classification": "unclear",
-      "description": "push_notification disabled leaflogix integration",
-      "blocker": "RSpec not verified runnable here (bundle exec rspec began installing gems; not completed)",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "times_seen": 1,
-      "last_notified": "2026-12-15",
-      "likelySeverity": "P2",
-      "severityReasoning": "POS integration lookup may pick/skip wrong integration; reasoning from report"
-    },
-    "26458-apps/armageddon/app/services/loyalty/save_points_boost.rb": {
-      "classification": "unclear",
-      "description": "save_points_boost disabled integration lookup",
-      "blocker": "RSpec not verified runnable here (bundle exec rspec began installing gems; not completed)",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "times_seen": 1,
-      "last_notified": "2026-12-15",
-      "likelySeverity": "P2",
-      "severityReasoning": "POS integration lookup may pick/skip wrong integration; reasoning from report"
-    },
     "26458-apps/armageddon/app/services/purchase_limits/rollout.rb": {
-      "classification": "unclear",
-      "description": "rollout disabled filter",
-      "blocker": "RSpec not verified runnable here (bundle exec rspec began installing gems; not completed)",
+      "classification": "deferred-for-volume",
+      "description": "rollout disabled-integration filter not asserted (stale, RSpec now runnable)",
+      "blocker": null,
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "times_seen": 1,
-      "last_notified": "2026-12-15",
-      "likelySeverity": "P2",
-      "severityReasoning": "POS integration lookup may pick/skip wrong integration; reasoning from report"
+      "last_seen": "2026-12-16",
+      "times_seen": 2,
+      "last_notified": "2026-12-16",
+      "likelySeverity": "P3",
+      "severityReasoning": "rollout config lookup; single location"
     },
     "26931-apps/marketplace/src/components/product-card-v2/views/card-view.tsx": {
       "classification": "deferred-for-volume",
       "description": "card-view no co-located test (refactor)",
       "blocker": null,
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "times_seen": 1,
-      "last_notified": "2026-12-15",
+      "last_seen": "2026-12-16",
+      "times_seen": 2,
+      "last_notified": "2026-12-16",
       "likelySeverity": "P3",
       "severityReasoning": "display refactor, preview tested"
     },
     "26911-apps/armageddon/app/services/public_context_sessions/operations/claim_by_phone.rb": {
-      "classification": "unclear",
-      "description": "claim_by_phone op spec (RSpec)",
-      "blocker": "RSpec not verified runnable",
+      "classification": "deferred-for-volume",
+      "description": "claim_by_phone op spec (RSpec now runnable here)",
+      "blocker": null,
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "times_seen": 1,
-      "last_notified": "2026-12-15",
+      "last_seen": "2026-12-16",
+      "times_seen": 2,
+      "last_notified": "2026-12-16",
       "likelySeverity": "P3",
       "severityReasoning": "refactor, collaborators have specs"
     },
@@ -73,22 +40,77 @@
       "description": "styling only empty-state boxes",
       "blocker": null,
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "times_seen": 1,
-      "last_notified": "2026-12-15",
+      "last_seen": "2026-12-16",
+      "times_seen": 2,
+      "last_notified": "2026-12-16",
       "likelySeverity": "P3",
       "severityReasoning": "cosmetic"
     },
     "26877-apps/marketplace/src/cms/components/flex-layout.tsx": {
       "classification": "deferred-for-volume",
-      "description": "AI instruction copy no test",
+      "description": "AI instruction copy; stale copy assertions may drift",
       "blocker": null,
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "times_seen": 1,
-      "last_notified": "2026-12-15",
+      "last_seen": "2026-12-16",
+      "times_seen": 2,
+      "last_notified": "2026-12-16",
       "likelySeverity": "P3",
       "severityReasoning": "copy only"
+    },
+    "26458-apps/armageddon/app/services/concepts/integrations/operations/load_integration.rb": {
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "times_seen": 1,
+      "classification": "deferred-for-volume",
+      "description": "load_integration spec does not check disabled skip (stale)",
+      "blocker": null,
+      "likelySeverity": "P2",
+      "severityReasoning": "shared lookup used by POS flows; reasoning from report",
+      "last_notified": "2026-12-16"
+    },
+    "26458-apps/armageddon/app/workers/(fetch_user_segments|get_bulk_statuses|finds_integration|integration_helpers|dpos_location_mapping_worker|batch_location_update).rb": {
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "times_seen": 1,
+      "classification": "deferred-for-volume",
+      "description": "~8 more files with disabled filter and no spec assertion (PR cap)",
+      "blocker": null,
+      "likelySeverity": "P3",
+      "severityReasoning": "same filter, individually low blast radius",
+      "last_notified": "2026-12-16"
+    },
+    "26913-apps/armageddon/app/serializable/serializable_purchase_order.rb": {
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "times_seen": 1,
+      "classification": "deferred-for-volume",
+      "description": "version_vendor_field branching covered via show_spec, not serializer spec",
+      "blocker": null,
+      "likelySeverity": "P3",
+      "severityReasoning": "PO display of historical vendor",
+      "last_notified": "2026-12-16"
+    },
+    "26936-apps/marketplace/src/components/modals/kiosk-checkout/v3/medical-verification/kiosk-medical-verification-view.tsx": {
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "times_seen": 1,
+      "classification": "deferred-for-volume",
+      "description": "view-level DOB case could be added (stale)",
+      "blocker": null,
+      "likelySeverity": "P3",
+      "severityReasoning": "normalizer has own tests",
+      "last_notified": "2026-12-16"
+    },
+    "26890-apps/marketplace/src/utils/analytics/trackers/sift-tracker.ts": {
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "times_seen": 1,
+      "classification": "deferred-for-volume",
+      "description": "no-op handler added only; low risk",
+      "blocker": null,
+      "likelySeverity": "P3",
+      "severityReasoning": "telemetry no-op",
+      "last_notified": "2026-12-16"
     }
   },
   "generated_prs": [
@@ -103,8 +125,10 @@
       "gap_keys": [
         "26819-apps/marketplace/src/payments/instore-cart/instore-cart-controller/hooks/use-instore-cart-data-sync.ts"
       ],
-      "pr_state": "open",
-      "pr_blocker": "first run open-only: awaiting owner review"
+      "pr_state": "merged",
+      "pr_merged_at": "2026-12-15 21:34Z",
+      "pr_merge_sha": "9c7bef14fa66440e66ff673231b4c1b270d18ca5",
+      "merged_by": "human (not this agent)"
     },
     {
       "kind": "test",
@@ -117,8 +141,10 @@
       "gap_keys": [
         "25619-apps/api/src/calculations/calculate-product-discounts/ecomm.ts"
       ],
-      "pr_state": "open",
-      "pr_blocker": "first run open-only: awaiting owner review"
+      "pr_state": "merged",
+      "pr_merged_at": "2026-12-15 21:35Z",
+      "pr_merge_sha": "093ff7a645b71610a6c3a5825a0fbda49267a6a1",
+      "merged_by": "human (not this agent)"
     },
     {
       "kind": "test",
@@ -131,8 +157,10 @@
       "gap_keys": [
         "25670-apps/api/src/plus/shared/transforms/product-transform.js"
       ],
-      "pr_state": "open",
-      "pr_blocker": "first run open-only: awaiting owner review"
+      "pr_state": "merged",
+      "pr_merged_at": "2026-12-15 21:35Z",
+      "pr_merge_sha": "dfb45e8929a9b3bf5b89764d840c7bfc7697ec9f",
+      "merged_by": "human (not this agent)"
     },
     {
       "kind": "test",
@@ -145,8 +173,124 @@
       "gap_keys": [
         "25854-packages/shared/core/constants/product.ts"
       ],
-      "pr_state": "open",
-      "pr_blocker": "first run open-only: awaiting owner review"
+      "pr_state": "merged",
+      "pr_merged_at": "2026-12-15 21:36Z",
+      "pr_merge_sha": "a35915b2fe6d59a78a8c45b8c1e29a0e072be62f",
+      "merged_by": "human (not this agent)"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/Dutchie",
+      "number": 27039,
+      "node_id": "PR_kwDOB_ZXY88AAAABXPqRkQ",
+      "base": "develop",
+      "created_head_sha": "ec40c457bec8f0cfe19db0f063c097dcac99d178",
+      "run_id": "dutchie-20261215T235814Z",
+      "gap_keys": [
+        "26458-apps/armageddon/app/services/loyalty_passes/operations/create_shared.rb"
+      ],
+      "pr_state": "merged",
+      "merge_intent": {
+        "head": "b0465571bea5d5780dea7030c0e6b7b7abfc0e61",
+        "at": "2026-12-16 01:39Z"
+      },
+      "pr_merged_at": "2026-12-16 01:39Z",
+      "pr_merge_sha": "f39a15baf5d522c650caae6b9d5474e07c1b7ddf"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/Dutchie",
+      "number": 27040,
+      "node_id": "PR_kwDOB_ZXY88AAAABXPw34A",
+      "base": "develop",
+      "created_head_sha": "336cc5de09b95d5eeea626a2b66945c9dac61c5b",
+      "run_id": "dutchie-20261215T235814Z",
+      "gap_keys": [
+        "26458-apps/armageddon/app/workers/concerns/retriable_order_status_update_worker.rb"
+      ],
+      "pr_state": "merged",
+      "merge_intent": {
+        "head": "f305623fc2b652528188af02f693c6edb4157d5d",
+        "at": "2026-12-16 01:10Z"
+      },
+      "pr_merged_at": "2026-12-16 01:10Z",
+      "pr_merge_sha": "c70dfb64bd8319b41ec20c93469de7e75f2e7cff"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/Dutchie",
+      "number": 27041,
+      "node_id": "PR_kwDOB_ZXY88AAAABXPzSTA",
+      "base": "develop",
+      "created_head_sha": "065dd727ce29e6e3b34cb316a70a7c2e36f1e110",
+      "run_id": "dutchie-20261215T235814Z",
+      "gap_keys": [
+        "26944-apps/armageddon/lib/tasks/brand_portal/vertical_settings_recovery.rake"
+      ],
+      "pr_state": "merged",
+      "merge_intent": {
+        "head": "bbfd3b773563216d69a4ef1ea5a814ee5fc71e3f",
+        "at": "2026-12-16 01:24Z"
+      },
+      "pr_merged_at": "2026-12-16 01:24Z",
+      "pr_merge_sha": "399f44433367f6abeac43615e7d439626d6fbf71"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/Dutchie",
+      "number": 27042,
+      "node_id": "PR_kwDOB_ZXY88AAAABXP0y1w",
+      "base": "develop",
+      "created_head_sha": "8685f02d31752f49154998df81ed0454f9e672f4",
+      "run_id": "dutchie-20261215T235814Z",
+      "gap_keys": [
+        "26458-apps/armageddon/app/workers/order_messaging/order_pickup_reminder_worker.rb"
+      ],
+      "pr_state": "merged",
+      "merge_intent": {
+        "head": "57231efde3da0f2b353c7e38c576befe9bac4cf8",
+        "at": "2026-12-16 01:40Z"
+      },
+      "pr_merged_at": "2026-12-16 01:40Z",
+      "pr_merge_sha": "94149c81464a2cd1425b8382bb1381fb3331c50f"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/Dutchie",
+      "number": 27043,
+      "node_id": "PR_kwDOB_ZXY88AAAABXP2OFA",
+      "base": "develop",
+      "created_head_sha": "06d71f66a4003c7cc31f4e5f55bab30bf1aa7840",
+      "run_id": "dutchie-20261215T235814Z",
+      "gap_keys": [
+        "26458-apps/armageddon/app/services/messaging/push_notification.rb"
+      ],
+      "pr_state": "merged",
+      "merge_intent": {
+        "head": "c6524f66895a05266d3b51e1fe8e09c85aae2c2e",
+        "at": "2026-12-16 01:13Z"
+      },
+      "pr_merged_at": "2026-12-16 01:13Z",
+      "pr_merge_sha": "14d2c55b7888465e04649bfd4c31e21245af5944"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/Dutchie",
+      "number": 27044,
+      "node_id": "PR_kwDOB_ZXY88AAAABXP4RNQ",
+      "base": "develop",
+      "created_head_sha": "4459dd2ad27f73e22aa67c4099ac485ed79cd971",
+      "run_id": "dutchie-20261215T235814Z",
+      "gap_keys": [
+        "26458-apps/armageddon/app/services/loyalty/save_points_boost.rb"
+      ],
+      "pr_state": "merged",
+      "merge_intent": {
+        "head": "cc0f5ac0a2b0543c20932234b0d4bb611b7f7293",
+        "at": "2026-12-16 01:30Z"
+      },
+      "pr_merged_at": "2026-12-16 01:30Z",
+      "pr_merge_sha": "1b4870b7fd48bbc0832e0bbbb28638a1f16bbae9"
     }
   ]
 }

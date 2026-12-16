@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "last_processed_ts": 1797248311.0,
+  "last_processed_ts": 1797334800.0,
   "entries": {
     "876-package.json": {
       "classification": "unclear",
       "reason": "dependency bumps, no unit-testable seam",
       "last_seen": "2026-12-08",
       "times_seen": 1,
-      "last_notified": "2026-12-08"
+      "last_notified": "2026-12-15"
     },
     "851-src/workers/temporal/activities.ts": {
       "classification": "unclear",
       "reason": "default Account 360 discovery path has no injection seam; needs real network",
       "last_seen": "2026-12-08",
       "times_seen": 1,
-      "last_notified": "2026-12-08"
+      "last_notified": "2026-12-15"
     },
     "886-src/db/reporting/reports/speed.ts+overview.ts": {
       "classification": "unclear",
@@ -240,6 +240,25 @@
       },
       "pr_merged_at": "2026-12-14 15:04Z",
       "pr_merge_sha": "d24a9420b9aceb80a7338a06853535e3d1748d89"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/alchemy-implementation",
+      "number": 965,
+      "node_id": "PR_kwDOU9Z4R88AAAABXGe7cw",
+      "base": "main",
+      "created_head_sha": "a88ba368586f6ceddab8044f4e325de19dd46a75",
+      "run_id": "impl-1797344462",
+      "gap_keys": [
+        "958-src/lib/implementation/account-index-query.ts"
+      ],
+      "pr_state": "merged",
+      "merge_intent": {
+        "head": "f3734ed52826b8bae67e793ed34cc7bc14bf5e53",
+        "at": "2026-12-15 14:46Z"
+      },
+      "pr_merged_at": "2026-12-15 14:52Z",
+      "pr_merge_sha": "b9b5416f6aa1ebd67a2cdc2059f4a3cd7245dcee"
     }
   ]
 }
