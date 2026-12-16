@@ -160,6 +160,19 @@
         "26458-apps/armageddon/app/services/loyalty_passes/operations/create_shared.rb"
       ],
       "pr_state": "open"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/Dutchie",
+      "number": 27040,
+      "node_id": "PR_kwDOB_ZXY88AAAABXPw34A",
+      "base": "develop",
+      "created_head_sha": "336cc5de09b95d5eeea626a2b66945c9dac61c5b",
+      "run_id": "dutchie-20261215T235814Z",
+      "gap_keys": [
+        "26458-apps/armageddon/app/workers/concerns/retriable_order_status_update_worker.rb"
+      ],
+      "pr_state": "open"
     }
   ]
 }
