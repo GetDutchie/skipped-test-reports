@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": "1797332707.218179",
+  "last_processed_ts": "1797419066.678479",
   "entries": {
     "1095-apps/gtm/pipeline/api/src/routes/pipeline/deals-reads.ts": {
       "classification": "unclear",
@@ -962,11 +962,12 @@
       "gap_keys": [
         "525-api/src/temporal/activities.ts::watermarkCutoff"
       ],
-      "pr_state": "queued",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "cc2d6513102fc14d15384193ca6730abba1dcfc9",
         "at": "2026-12-16 14:43Z"
-      }
+      },
+      "pr_merged_at": "2026-12-16 14:53Z"
     },
     {
       "kind": "test",
@@ -979,11 +980,12 @@
       "gap_keys": [
         "534-api/src/sync/stages/voice-gong-sync.ts::relinking-purge"
       ],
-      "pr_state": "queued",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "485737091f7b0219c1e571371d22c041ab94b7d1",
         "at": "2026-12-16 14:43Z"
-      }
+      },
+      "pr_merged_at": "2026-12-16 14:53Z"
     }
   ]
 }
