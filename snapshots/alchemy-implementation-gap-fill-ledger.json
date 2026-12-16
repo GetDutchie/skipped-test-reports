@@ -271,7 +271,11 @@
       "gap_keys": [
         "854-src/db/salesforce-handoff-repository-pg.ts"
       ],
-      "pr_state": "open"
+      "pr_state": "open",
+      "merge_intent": {
+        "head": "c12865fb3cff16e8a736109b942131e03ab11e11",
+        "at": "2026-12-16 14:50Z"
+      }
     }
   ]
 }
