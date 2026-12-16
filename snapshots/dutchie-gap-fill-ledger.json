@@ -335,7 +335,13 @@
    "gap_keys": [
     "26754-apps/marketplace/src/payments/layout/signup/layout.tsx"
    ],
-   "pr_state": "open"
+   "pr_state": "merged",
+   "merge_intent": {
+    "head": "deb56bb97ecb199c31036a6dbf3579473e81de22",
+    "at": "2026-12-16 16:32Z"
+   },
+   "pr_merged_at": "2026-12-16T16:32:17Z",
+   "pr_merge_sha": "33da79ef274dee038bc0f38af640598b59a2e224"
   },
   {
    "kind": "test",
