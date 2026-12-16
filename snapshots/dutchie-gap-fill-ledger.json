@@ -173,6 +173,19 @@
         "26458-apps/armageddon/app/workers/concerns/retriable_order_status_update_worker.rb"
       ],
       "pr_state": "open"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/Dutchie",
+      "number": 27041,
+      "node_id": "PR_kwDOB_ZXY88AAAABXPzSTA",
+      "base": "develop",
+      "created_head_sha": "065dd727ce29e6e3b34cb316a70a7c2e36f1e110",
+      "run_id": "dutchie-20261215T235814Z",
+      "gap_keys": [
+        "26944-apps/armageddon/lib/tasks/brand_portal/vertical_settings_recovery.rake"
+      ],
+      "pr_state": "open"
     }
   ]
 }
