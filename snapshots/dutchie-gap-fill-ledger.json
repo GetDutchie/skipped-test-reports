@@ -303,7 +303,13 @@
    "gap_keys": [
     "26996-apps/api/src/utils/apollo-data-cache.ts"
    ],
-   "pr_state": "open"
+   "pr_state": "merged",
+   "merge_intent": {
+    "head": "f7e6844f120e7f84940d6c39b1e5c9633afcddea",
+    "at": "2026-12-16 15:35Z"
+   },
+   "pr_merged_at": "2026-12-16T15:35:51Z",
+   "pr_merge_sha": "899b3af3537d839dd7e3f0ea0983b90c92930e80"
   },
   {
    "kind": "test",
