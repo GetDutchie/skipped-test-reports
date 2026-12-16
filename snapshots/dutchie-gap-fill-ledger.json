@@ -379,7 +379,13 @@
    "gap_keys": [
     "26458-apps/armageddon/app/services/purchase_limits/rollout.rb"
    ],
-   "pr_state": "open"
+   "pr_state": "merged",
+   "merge_intent": {
+    "head": "3cd5cb9e0cdfb0325a11e7b8741a8eb29c8170c6",
+    "at": "2026-12-16 17:44Z"
+   },
+   "pr_merged_at": "2026-12-16T17:44:55Z",
+   "pr_merge_sha": "81999ced9be374b4ae12be41ca6a66d571b00b74"
   }
  ]
 }
