@@ -159,7 +159,11 @@
       "gap_keys": [
         "26458-apps/armageddon/app/services/loyalty_passes/operations/create_shared.rb"
       ],
-      "pr_state": "open"
+      "pr_state": "open",
+      "merge_intent": {
+        "head": "b0465571bea5d5780dea7030c0e6b7b7abfc0e61",
+        "at": "2026-12-16 01:39Z"
+      }
     },
     {
       "kind": "test",
