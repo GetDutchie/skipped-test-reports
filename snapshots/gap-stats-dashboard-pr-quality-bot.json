@@ -11555,5 +11555,335 @@
       "src/workers/temporal/legacy-opportunity-reconciliation.ts"
     ],
     "fetchedAt": "2026-12-15T20:06:07.395Z"
+  },
+  "GetDutchie/brands-portal#1626": {
+    "title": "feat(discounts): target offers by product line BRAND-4697",
+    "qualityComments": [
+      {
+        "path": "src/pages/promotions/simple-wizard/configuration/use-qualifying-catalog.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/promotions/simple-wizard/configuration/use-qualifying-filter-data.ts",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "src/pages/promotions/hooks/use-qualified-products.test.tsx",
+      "src/pages/promotions/hooks/use-qualified-products.ts",
+      "src/pages/promotions/simple-wizard/api/build-create-discount-campaign-input.test.ts",
+      "src/pages/promotions/simple-wizard/api/build-create-discount-campaign-input.ts",
+      "src/pages/promotions/simple-wizard/configuration/filter-labels.ts",
+      "src/pages/promotions/simple-wizard/configuration/flat-filter-modal.tsx",
+      "src/pages/promotions/simple-wizard/configuration/qualifying-products-card.test.tsx",
+      "src/pages/promotions/simple-wizard/configuration/qualifying-products-card.tsx",
+      "src/pages/promotions/simple-wizard/configuration/use-qualifying-catalog.test.ts",
+      "src/pages/promotions/simple-wizard/configuration/use-qualifying-catalog.ts",
+      "src/pages/promotions/simple-wizard/configuration/use-qualifying-filter-data.test.ts",
+      "src/pages/promotions/simple-wizard/configuration/use-qualifying-filter-data.ts",
+      "src/pages/promotions/simple-wizard/state/filters.ts",
+      "src/pages/promotions/simple-wizard/summary/configuration-card.tsx"
+    ],
+    "fetchedAt": "2026-12-16T20:05:22.927Z"
+  },
+  "GetDutchie/brands-portal#1629": {
+    "title": "fix(settings): keep vertical-only table steady while app access is dirty BRAND-4469",
+    "qualityComments": [
+      {
+        "path": "src/pages/settings/brands/edit/use-vertical-only-relationships.ts",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "src/pages/settings/brands/edit/use-vertical-only-relationships.test.tsx",
+      "src/pages/settings/brands/edit/use-vertical-only-relationships.ts",
+      "src/pages/settings/brands/edit/vertical-only-relationships.test.tsx",
+      "src/pages/settings/brands/edit/vertical-only-relationships.tsx"
+    ],
+    "fetchedAt": "2026-12-16T20:05:23.759Z"
+  },
+  "GetDutchie/brands-portal#1625": {
+    "title": "eng: remove the suppliers-hub page rollout flag BRAND-4469",
+    "qualityComments": [
+      {
+        "path": "src/nexus/nexus-page-guard.test.tsx",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "__mocks__/launchdarkly-react-client-sdk.js",
+      "e2e/COVERAGE-GAPS.md",
+      "e2e/fixtures/index.ts",
+      "jest/README.md",
+      "src/nexus/host-flags.test.ts",
+      "src/nexus/host-flags.ts",
+      "src/nexus/nexus-alpha-shell.test.tsx",
+      "src/nexus/nexus-alpha-shell.tsx",
+      "src/nexus/nexus-nav.test.ts",
+      "src/nexus/nexus-nav.ts",
+      "src/nexus/nexus-page-guard.test.tsx",
+      "src/nexus/nexus-page-guard.tsx",
+      "src/nexus/use-nexus-host-context.test.ts",
+      "src/nexus/use-nexus-host-context.ts",
+      "src/pages/advertising/campaign-insights/index.test.tsx",
+      "src/pages/advertising/campaign-insights/index.tsx",
+      "src/pages/deterministic-landing-page.test.tsx",
+      "src/pages/deterministic-landing-page.tsx",
+      "src/pages/insights/index.tsx",
+      "src/pages/orders/list/index.tsx",
+      "src/pages/overview/index.test.tsx",
+      "src/pages/overview/index.tsx",
+      "src/pages/promotions/index.test.tsx",
+      "src/pages/promotions/index.tsx",
+      "src/pages/promotions/no-access-dialog/index.test.tsx",
+      "src/pages/promotions/no-access-dialog/index.tsx",
+      "src/pages/promotions/no-access-dialog/styled.ts",
+      "src/pages/promotions/promotions-locked-skeleton/index.tsx",
+      "src/pages/promotions/promotions-locked-skeleton/styled.ts",
+      "src/pages/promotions/promotions-locked.test.tsx",
+      "src/pages/promotions/promotions-unlocked.test.tsx",
+      "src/pages/promotions/styled.ts",
+      "src/pages/settings/index.test.tsx",
+      "src/pages/settings/index.tsx",
+      "src/routes/app-access-route-prefixes.test.ts",
+      "src/routes/app-access-route-prefixes.ts",
+      "src/routes/links.test.ts",
+      "src/routes/links.ts",
+      "src/services/launch-darkly/use-app-access-cutover.ts",
+      "src/services/launch-darkly/use-bfd-analytics-enabled.ts",
+      "src/services/launch-darkly/use-darkly-launched-pages.test.ts",
+      "src/services/launch-darkly/use-darkly-launched-pages.ts",
+      "src/services/launch-darkly/use-dex-enabled.ts",
+      "src/services/launch-darkly/with-bfd-analytics-flag.tsx",
+      "src/services/launch-darkly/with-darkly-launched-page.test.tsx",
+      "src/services/launch-darkly/with-darkly-launched-page.tsx",
+      "src/shell/index.test.tsx",
+      "src/shell/index.tsx"
+    ],
+    "fetchedAt": "2026-12-16T20:05:24.551Z"
+  },
+  "GetDutchie/brands-portal#1407": {
+    "title": "eng: migrate global brand directory reads to REST proxy",
+    "qualityComments": [
+      {
+        "path": "src/hooks/use-all-brands.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/hooks/use-all-brands.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/hooks/use-all-brands.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/contexts/brands-context.rest.test.tsx",
+        "category": "Best practice"
+      }
+    ],
+    "changedPaths": [
+      "src/contexts/brands-context.rest.test.tsx",
+      "src/hooks/use-all-brands.test.ts",
+      "src/hooks/use-all-brands.ts",
+      "src/hooks/use-reporting-brands.test.tsx",
+      "src/hooks/use-reporting-brands.ts",
+      "src/pages/advertising/campaign-insights/campaign-header/campaign-header.test.tsx",
+      "src/pages/advertising/campaign-insights/index.test.tsx",
+      "src/pages/advertising/campaign-insights/test-utils.tsx",
+      "src/pages/insights/inventory-tabs/inventory-tabs.test.tsx",
+      "src/pages/link-desk/brand-connect/index.test.tsx",
+      "src/pages/link-desk/bucket-detail/bucket-products-section.test.tsx",
+      "src/pages/link-desk/bucket-detail/index.test.tsx",
+      "src/pages/link-desk/bucket-product-detail/index.test.tsx",
+      "src/pages/link-desk/create-brand-bucket/index.test.tsx",
+      "src/pages/link-desk/create-bucket/index.test.tsx",
+      "src/pages/link-desk/index.test.tsx",
+      "src/pages/link-desk/product-connect/index.hydration.test.tsx",
+      "src/pages/link-desk/product-connect/index.test.tsx",
+      "src/pages/orders/list/index.test.tsx",
+      "src/pages/promotions/campaigns-list/index.test.tsx",
+      "src/pages/promotions/campaigns-list/use-campaign-columns.test.tsx",
+      "src/pages/promotions/campaigns-list/use-campaigns-filters.test.ts",
+      "src/pages/promotions/hooks/use-reporting-brands.ts",
+      "src/pages/promotions/promotions-tab/index.test.tsx",
+      "src/pages/promotions/ribfd-inbox/index.test.tsx",
+      "src/pages/promotions/simple-wizard/configuration/use-qualifying-filter-data.test.ts",
+      "src/pages/promotions/simple-wizard/configuration/use-qualifying-filter-data.ts",
+      "src/pages/promotions/wizard/requirements/use-requirements-filter-data.test.ts",
+      "src/pages/promotions/wizard/requirements/use-requirements-filter-data.ts",
+      "src/utils/test-utils.tsx"
+    ],
+    "fetchedAt": "2026-12-16T20:05:25.553Z"
+  },
+  "GetDutchie/alchemy-implementation#966": {
+    "title": "eng: complete an open Legacy project when its product is already live at the store",
+    "qualityComments": [
+      {
+        "path": "src/workers/temporal/legacy-opportunity-reconciliation.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/workers/temporal/legacy-opportunity-reconciliation.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/workers/temporal/legacy-opportunity-reconciliation.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/lib/legacy-product-golive.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/__tests__/workers/temporal/legacy-opportunity-reconciliation.integration.test.ts",
+        "category": "Best practice"
+      }
+    ],
+    "changedPaths": [
+      "docs/source-project-closure.md",
+      "src/__tests__/lib/legacy-product-golive.unit.test.ts",
+      "src/__tests__/workers/temporal/legacy-opportunity-reconciliation.integration.test.ts",
+      "src/__tests__/workers/temporal/legacy-opportunity-reconciliation.unit.test.ts",
+      "src/api/implementation-repository.ts",
+      "src/db/implementation-repository-pg.ts",
+      "src/lib/legacy-product-golive.ts",
+      "src/workers/temporal/legacy-intake-run.ts",
+      "src/workers/temporal/legacy-opportunity-reconciliation.ts"
+    ],
+    "fetchedAt": "2026-12-16T20:05:26.391Z"
+  },
+  "GetDutchie/alchemy-implementation#854": {
+    "title": "feat(activation): enforce store-status activation holds for Pending Deactivation",
+    "qualityComments": [
+      {
+        "path": "src/__tests__/api/routes/store-status-activation-hold.integration.test.ts",
+        "category": "Test convention"
+      },
+      {
+        "path": "src/__tests__/api/routes/store-status-activation-hold.integration.test.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/api/routes/store-status-activation-hold.integration.test.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/lib/store-status.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/api/live-license-validation.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/ui/features/reports/reports/bottlenecks/BottlenecksView.unit.test.tsx",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/__tests__/api/routes/store-status-activation-hold.integration.test.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/salesforce-handoff-repository-pg.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/db/salesforce-handoff-repository-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/helpers/api/handoff-seed.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/db/salesforce-handoff-repository-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/lib/store-status.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/api/routes/store-status-activation-hold.integration.test.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/lib/store-status.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/api/routes/store-status-activation-hold.integration.test.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/implementation-repository-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/implementation-repository-pg.ts",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "docs/source-project-closure.md",
+      "src/__tests__/api/live-license-validation.unit.test.ts",
+      "src/__tests__/api/routes/implementation-job-routes.authorization.integration.test.ts",
+      "src/__tests__/api/routes/store-status-activation-hold.integration.test.ts",
+      "src/__tests__/db/exempt-go-live-concurrency.integration.test.ts",
+      "src/__tests__/helpers/api/handoff-doubles.ts",
+      "src/__tests__/helpers/api/handoff-seed.ts",
+      "src/__tests__/helpers/api/route-doubles.ts",
+      "src/__tests__/lib/store-status.unit.test.ts",
+      "src/__tests__/ui/data-access/readiness-presentation.unit.test.ts",
+      "src/__tests__/ui/features/reports/reports/bottlenecks/BottlenecksView.unit.test.tsx",
+      "src/api/implementation-repository.ts",
+      "src/api/live-license-validation.ts",
+      "src/api/routes.ts",
+      "src/api/routes/implementation-job-lifecycle-routes.ts",
+      "src/api/routes/implementation-route-context.ts",
+      "src/api/routes/salesforce-handoff-routes.ts",
+      "src/api/salesforce-handoff-ports.ts",
+      "src/api/salesforce-handoff-service.ts",
+      "src/db/exempt-go-live-pg.ts",
+      "src/db/implementation-repository-pg.ts",
+      "src/db/salesforce-handoff-repository-pg.ts",
+      "src/lib/store-status.ts",
+      "src/ui/data-access/readiness-presentation.ts"
+    ],
+    "fetchedAt": "2026-12-16T20:05:27.251Z"
+  },
+  "GetDutchie/alchemy-implementation#962": {
+    "title": "fix(agent): clarify FAD (Forecast Activation Date) and FUD (Follow-Up Date) in agent prompt and tool summaries (FLUX-WP-6906)",
+    "qualityComments": [
+      {
+        "path": "src/__tests__/api/agent/agent-surface.integration.test.ts",
+        "category": "Best practice"
+      }
+    ],
+    "changedPaths": [
+      "src/__tests__/api/agent/agent-surface.integration.test.ts",
+      "src/api/agent/actions.ts",
+      "src/api/agent/agent.ts",
+      "src/api/agent/write-actions.ts"
+    ],
+    "fetchedAt": "2026-12-16T20:05:28.022Z"
+  },
+  "GetDutchie/alchemy-implementation#963": {
+    "title": "fix(ui): prevent Account Projects clipping when 400px agent panel is open (FLUX-WP-6906)",
+    "qualityComments": [
+      {
+        "path": "src/ui/features/implementation-views/AccountProjectHierarchy.tsx",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "src/__tests__/ui/features/implementation-views/AccountDetail.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/AccountProjectHierarchy.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/UnifiedAccountsView.unit.test.tsx",
+      "src/ui/features/implementation-views/AccountDetail.tsx",
+      "src/ui/features/implementation-views/AccountProjectHierarchy.tsx"
+    ],
+    "fetchedAt": "2026-12-16T20:05:28.763Z"
   }
 }
