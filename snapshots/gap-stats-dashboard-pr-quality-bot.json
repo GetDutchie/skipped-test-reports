@@ -11885,5 +11885,93 @@
       "src/ui/features/implementation-views/AccountProjectHierarchy.tsx"
     ],
     "fetchedAt": "2026-12-16T20:05:28.763Z"
+  },
+  "GetDutchie/alchemy-implementation#967": {
+    "title": "eng: complete the bundle project that stands for another bundle line of the same sale",
+    "qualityComments": [
+      {
+        "path": "src/workers/temporal/legacy-opportunity-reconciliation.ts",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "docs/source-project-closure.md",
+      "src/__tests__/workers/temporal/legacy-opportunity-reconciliation.integration.test.ts",
+      "src/workers/temporal/legacy-opportunity-reconciliation.ts"
+    ],
+    "fetchedAt": "2026-12-17T20:05:05.089Z"
+  },
+  "GetDutchie/alchemy-implementation#968": {
+    "title": "eng: count a Legacy project that Mission Control completed through its tie as a Complete Mission Control project at the store",
+    "qualityComments": [
+      {
+        "path": "src/db/implementation-repository-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/implementation-repository-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/workers/temporal/legacy-opportunity-reconciliation.integration.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/db/implementation-repository-pg.ts",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "docs/source-project-closure.md",
+      "src/__tests__/api/agent/agent-kinds.integration.test.ts",
+      "src/__tests__/workers/temporal/legacy-opportunity-reconciliation.integration.test.ts",
+      "src/api/implementation-repository.ts",
+      "src/db/implementation-repository-pg.ts"
+    ],
+    "fetchedAt": "2026-12-17T20:05:05.837Z"
+  },
+  "GetDutchie/alchemy-implementation#975": {
+    "title": "eng: list each job the Mission Control backfill leaves in place and why",
+    "qualityComments": [
+      {
+        "path": "src/db/mission-control-native-backfill.ts",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "docs/implementation/mission-control-native-backfill.md",
+      "src/__tests__/db/mission-control-native-backfill.integration.test.ts",
+      "src/db/mission-control-native-backfill.ts"
+    ],
+    "fetchedAt": "2026-12-17T20:05:06.630Z"
+  },
+  "GetDutchie/alchemy-implementation#976": {
+    "title": "eng: name Implementation group entries on the full activity page",
+    "qualityComments": [
+      {
+        "path": "src/ui/features/implementation-views/UnifiedAccountsView.tsx",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "src/__tests__/ui/features/implementation-views/AccountHistoryPage.unit.test.tsx",
+      "src/ui/features/implementation-views/AccountHistoryPage.tsx",
+      "src/ui/features/implementation-views/UnifiedAccountsView.tsx"
+    ],
+    "fetchedAt": "2026-12-17T20:05:07.350Z"
+  },
+  "GetDutchie/alchemy-implementation#964": {
+    "title": "fix(ui): show updating indicator while Accounts filters refetch placeholder data (FLUX-WP-6905)",
+    "qualityComments": [
+      {
+        "path": "src/__tests__/ui/features/implementation-views/UnifiedAccountsView.unit.test.tsx",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "src/__tests__/ui/features/implementation-views/UnifiedAccountsView.unit.test.tsx",
+      "src/ui/features/implementation-views/UnifiedAccountsView.tsx"
+    ],
+    "fetchedAt": "2026-12-17T20:05:08.139Z"
   }
 }
