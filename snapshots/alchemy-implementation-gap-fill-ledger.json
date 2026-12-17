@@ -290,7 +290,11 @@
       "gap_keys": [
         "976-UnifiedAccountsView.tsx"
       ],
-      "pr_state": "open"
+      "pr_state": "open",
+      "merge_intent": {
+        "head": "ee260afdac6ea49a9b061485a387bcaf238503d2",
+        "at": "2026-12-17 14:46Z"
+      }
     },
     {
       "kind": "test",
@@ -316,7 +320,11 @@
       "gap_keys": [
         "968-implementation-repository-pg.ts"
       ],
-      "pr_state": "open"
+      "pr_state": "open",
+      "merge_intent": {
+        "head": "96d2a4dcd0ce1a32b91dbe510bb616add94ebbe0",
+        "at": "2026-12-17 14:46Z"
+      }
     }
   ]
 }
