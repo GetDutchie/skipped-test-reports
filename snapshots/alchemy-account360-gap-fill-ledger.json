@@ -998,7 +998,11 @@
       "gap_keys": [
         "543-api/src/temporal/activities.ts::release-call-site"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "b5aa97d838290f55ea2f0f24d551286280d6b4c0",
+        "at": "2026-12-17 14:50Z"
+      }
     },
     {
       "kind": "test",
