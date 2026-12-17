@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": 1797427200.0,
+  "last_processed_ts": 1797513600.0,
   "entries": {
     "876-package.json": {
       "classification": "unclear",
@@ -66,6 +66,14 @@
       "last_seen": "2026-12-14",
       "times_seen": 1,
       "last_notified": "2026-12-14"
+    },
+    "967-src/workers/temporal/legacy-opportunity-reconciliation.ts": {
+      "classification": "unclear",
+      "reason": "Fallback held by another sale needs two-sale survivor setup; entry.row fallback looks unreachable",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "times_seen": 1,
+      "last_notified": "2026-12-17"
     }
   },
   "generated_prs": [
@@ -290,11 +298,13 @@
       "gap_keys": [
         "976-UnifiedAccountsView.tsx"
       ],
-      "pr_state": "open",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "ee260afdac6ea49a9b061485a387bcaf238503d2",
         "at": "2026-12-17 14:46Z"
-      }
+      },
+      "pr_merged_at": "2026-12-17 14:46Z",
+      "pr_merge_sha": "3f3eac019a4712745dd4314cb61f9caf821a4301"
     },
     {
       "kind": "test",
@@ -320,11 +330,13 @@
       "gap_keys": [
         "968-implementation-repository-pg.ts"
       ],
-      "pr_state": "open",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "96d2a4dcd0ce1a32b91dbe510bb616add94ebbe0",
         "at": "2026-12-17 14:46Z"
-      }
+      },
+      "pr_merged_at": "2026-12-17 14:46Z",
+      "pr_merge_sha": "dd5aa7a14b2696e5bc7681a5c6e48526a865328a"
     }
   ]
 }
