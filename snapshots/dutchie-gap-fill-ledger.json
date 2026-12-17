@@ -1,296 +1,391 @@
 {
-  "schema_version": 1,
-  "last_processed_ts": "1797333487.455809",
-  "entries": {
-    "26458-apps/armageddon/app/services/purchase_limits/rollout.rb": {
-      "classification": "deferred-for-volume",
-      "description": "rollout disabled-integration filter not asserted (stale, RSpec now runnable)",
-      "blocker": null,
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-16",
-      "times_seen": 2,
-      "last_notified": "2026-12-16",
-      "likelySeverity": "P3",
-      "severityReasoning": "rollout config lookup; single location"
-    },
-    "26931-apps/marketplace/src/components/product-card-v2/views/card-view.tsx": {
-      "classification": "deferred-for-volume",
-      "description": "card-view no co-located test (refactor)",
-      "blocker": null,
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-16",
-      "times_seen": 2,
-      "last_notified": "2026-12-16",
-      "likelySeverity": "P3",
-      "severityReasoning": "display refactor, preview tested"
-    },
-    "26911-apps/armageddon/app/services/public_context_sessions/operations/claim_by_phone.rb": {
-      "classification": "deferred-for-volume",
-      "description": "claim_by_phone op spec (RSpec now runnable here)",
-      "blocker": null,
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-16",
-      "times_seen": 2,
-      "last_notified": "2026-12-16",
-      "likelySeverity": "P3",
-      "severityReasoning": "refactor, collaborators have specs"
-    },
-    "26846-apps/marketplace/src/cms/components/*.tsx": {
-      "classification": "deferred-for-volume",
-      "description": "styling only empty-state boxes",
-      "blocker": null,
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-16",
-      "times_seen": 2,
-      "last_notified": "2026-12-16",
-      "likelySeverity": "P3",
-      "severityReasoning": "cosmetic"
-    },
-    "26877-apps/marketplace/src/cms/components/flex-layout.tsx": {
-      "classification": "deferred-for-volume",
-      "description": "AI instruction copy; stale copy assertions may drift",
-      "blocker": null,
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-16",
-      "times_seen": 2,
-      "last_notified": "2026-12-16",
-      "likelySeverity": "P3",
-      "severityReasoning": "copy only"
-    },
-    "26458-apps/armageddon/app/services/concepts/integrations/operations/load_integration.rb": {
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "times_seen": 1,
-      "classification": "deferred-for-volume",
-      "description": "load_integration spec does not check disabled skip (stale)",
-      "blocker": null,
-      "likelySeverity": "P2",
-      "severityReasoning": "shared lookup used by POS flows; reasoning from report",
-      "last_notified": "2026-12-16"
-    },
-    "26458-apps/armageddon/app/workers/(fetch_user_segments|get_bulk_statuses|finds_integration|integration_helpers|dpos_location_mapping_worker|batch_location_update).rb": {
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "times_seen": 1,
-      "classification": "deferred-for-volume",
-      "description": "~8 more files with disabled filter and no spec assertion (PR cap)",
-      "blocker": null,
-      "likelySeverity": "P3",
-      "severityReasoning": "same filter, individually low blast radius",
-      "last_notified": "2026-12-16"
-    },
-    "26913-apps/armageddon/app/serializable/serializable_purchase_order.rb": {
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "times_seen": 1,
-      "classification": "deferred-for-volume",
-      "description": "version_vendor_field branching covered via show_spec, not serializer spec",
-      "blocker": null,
-      "likelySeverity": "P3",
-      "severityReasoning": "PO display of historical vendor",
-      "last_notified": "2026-12-16"
-    },
-    "26936-apps/marketplace/src/components/modals/kiosk-checkout/v3/medical-verification/kiosk-medical-verification-view.tsx": {
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "times_seen": 1,
-      "classification": "deferred-for-volume",
-      "description": "view-level DOB case could be added (stale)",
-      "blocker": null,
-      "likelySeverity": "P3",
-      "severityReasoning": "normalizer has own tests",
-      "last_notified": "2026-12-16"
-    },
-    "26890-apps/marketplace/src/utils/analytics/trackers/sift-tracker.ts": {
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "times_seen": 1,
-      "classification": "deferred-for-volume",
-      "description": "no-op handler added only; low risk",
-      "blocker": null,
-      "likelySeverity": "P3",
-      "severityReasoning": "telemetry no-op",
-      "last_notified": "2026-12-16"
-    }
+ "schema_version": 1,
+ "last_processed_ts": "1797419660.549589",
+ "entries": {
+  "26931-apps/marketplace/src/components/product-card-v2/views/card-view.tsx": {
+   "classification": "deferred-for-volume",
+   "description": "card-view no co-located test (refactor)",
+   "blocker": null,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
+   "times_seen": 3,
+   "last_notified": "2026-12-16",
+   "likelySeverity": "P3",
+   "severityReasoning": "display refactor, preview tested"
   },
-  "generated_prs": [
-    {
-      "kind": "test",
-      "repo": "GetDutchie/Dutchie",
-      "number": 26946,
-      "node_id": "PR_kwDOB_ZXY88AAAABW7RWCw",
-      "base": "develop",
-      "created_head_sha": "0ea39326504c0370c3125069c877c0ac277d1f33",
-      "run_id": "dutchie-20261215T002803Z",
-      "gap_keys": [
-        "26819-apps/marketplace/src/payments/instore-cart/instore-cart-controller/hooks/use-instore-cart-data-sync.ts"
-      ],
-      "pr_state": "merged",
-      "pr_merged_at": "2026-12-15 21:34Z",
-      "pr_merge_sha": "9c7bef14fa66440e66ff673231b4c1b270d18ca5",
-      "merged_by": "human (not this agent)"
-    },
-    {
-      "kind": "test",
-      "repo": "GetDutchie/Dutchie",
-      "number": 26948,
-      "node_id": "PR_kwDOB_ZXY88AAAABW7SkAw",
-      "base": "develop",
-      "created_head_sha": "a67f9e474710bbc6757d33bbd5e502856e4fc1c3",
-      "run_id": "dutchie-20261215T002803Z",
-      "gap_keys": [
-        "25619-apps/api/src/calculations/calculate-product-discounts/ecomm.ts"
-      ],
-      "pr_state": "merged",
-      "pr_merged_at": "2026-12-15 21:35Z",
-      "pr_merge_sha": "093ff7a645b71610a6c3a5825a0fbda49267a6a1",
-      "merged_by": "human (not this agent)"
-    },
-    {
-      "kind": "test",
-      "repo": "GetDutchie/Dutchie",
-      "number": 26949,
-      "node_id": "PR_kwDOB_ZXY88AAAABW7TJPg",
-      "base": "develop",
-      "created_head_sha": "d31e81d404eafb3ebcdba7497caba02b03931967",
-      "run_id": "dutchie-20261215T002803Z",
-      "gap_keys": [
-        "25670-apps/api/src/plus/shared/transforms/product-transform.js"
-      ],
-      "pr_state": "merged",
-      "pr_merged_at": "2026-12-15 21:35Z",
-      "pr_merge_sha": "dfb45e8929a9b3bf5b89764d840c7bfc7697ec9f",
-      "merged_by": "human (not this agent)"
-    },
-    {
-      "kind": "test",
-      "repo": "GetDutchie/Dutchie",
-      "number": 26951,
-      "node_id": "PR_kwDOB_ZXY88AAAABW7Tnsg",
-      "base": "develop",
-      "created_head_sha": "9222652aeb74244c2a853c9c7851a077b5125bdc",
-      "run_id": "dutchie-20261215T002803Z",
-      "gap_keys": [
-        "25854-packages/shared/core/constants/product.ts"
-      ],
-      "pr_state": "merged",
-      "pr_merged_at": "2026-12-15 21:36Z",
-      "pr_merge_sha": "a35915b2fe6d59a78a8c45b8c1e29a0e072be62f",
-      "merged_by": "human (not this agent)"
-    },
-    {
-      "kind": "test",
-      "repo": "GetDutchie/Dutchie",
-      "number": 27039,
-      "node_id": "PR_kwDOB_ZXY88AAAABXPqRkQ",
-      "base": "develop",
-      "created_head_sha": "ec40c457bec8f0cfe19db0f063c097dcac99d178",
-      "run_id": "dutchie-20261215T235814Z",
-      "gap_keys": [
-        "26458-apps/armageddon/app/services/loyalty_passes/operations/create_shared.rb"
-      ],
-      "pr_state": "merged",
-      "merge_intent": {
-        "head": "b0465571bea5d5780dea7030c0e6b7b7abfc0e61",
-        "at": "2026-12-16 01:39Z"
-      },
-      "pr_merged_at": "2026-12-16 01:39Z",
-      "pr_merge_sha": "f39a15baf5d522c650caae6b9d5474e07c1b7ddf"
-    },
-    {
-      "kind": "test",
-      "repo": "GetDutchie/Dutchie",
-      "number": 27040,
-      "node_id": "PR_kwDOB_ZXY88AAAABXPw34A",
-      "base": "develop",
-      "created_head_sha": "336cc5de09b95d5eeea626a2b66945c9dac61c5b",
-      "run_id": "dutchie-20261215T235814Z",
-      "gap_keys": [
-        "26458-apps/armageddon/app/workers/concerns/retriable_order_status_update_worker.rb"
-      ],
-      "pr_state": "merged",
-      "merge_intent": {
-        "head": "f305623fc2b652528188af02f693c6edb4157d5d",
-        "at": "2026-12-16 01:10Z"
-      },
-      "pr_merged_at": "2026-12-16 01:10Z",
-      "pr_merge_sha": "c70dfb64bd8319b41ec20c93469de7e75f2e7cff"
-    },
-    {
-      "kind": "test",
-      "repo": "GetDutchie/Dutchie",
-      "number": 27041,
-      "node_id": "PR_kwDOB_ZXY88AAAABXPzSTA",
-      "base": "develop",
-      "created_head_sha": "065dd727ce29e6e3b34cb316a70a7c2e36f1e110",
-      "run_id": "dutchie-20261215T235814Z",
-      "gap_keys": [
-        "26944-apps/armageddon/lib/tasks/brand_portal/vertical_settings_recovery.rake"
-      ],
-      "pr_state": "merged",
-      "merge_intent": {
-        "head": "bbfd3b773563216d69a4ef1ea5a814ee5fc71e3f",
-        "at": "2026-12-16 01:24Z"
-      },
-      "pr_merged_at": "2026-12-16 01:24Z",
-      "pr_merge_sha": "399f44433367f6abeac43615e7d439626d6fbf71"
-    },
-    {
-      "kind": "test",
-      "repo": "GetDutchie/Dutchie",
-      "number": 27042,
-      "node_id": "PR_kwDOB_ZXY88AAAABXP0y1w",
-      "base": "develop",
-      "created_head_sha": "8685f02d31752f49154998df81ed0454f9e672f4",
-      "run_id": "dutchie-20261215T235814Z",
-      "gap_keys": [
-        "26458-apps/armageddon/app/workers/order_messaging/order_pickup_reminder_worker.rb"
-      ],
-      "pr_state": "merged",
-      "merge_intent": {
-        "head": "57231efde3da0f2b353c7e38c576befe9bac4cf8",
-        "at": "2026-12-16 01:40Z"
-      },
-      "pr_merged_at": "2026-12-16 01:40Z",
-      "pr_merge_sha": "94149c81464a2cd1425b8382bb1381fb3331c50f"
-    },
-    {
-      "kind": "test",
-      "repo": "GetDutchie/Dutchie",
-      "number": 27043,
-      "node_id": "PR_kwDOB_ZXY88AAAABXP2OFA",
-      "base": "develop",
-      "created_head_sha": "06d71f66a4003c7cc31f4e5f55bab30bf1aa7840",
-      "run_id": "dutchie-20261215T235814Z",
-      "gap_keys": [
-        "26458-apps/armageddon/app/services/messaging/push_notification.rb"
-      ],
-      "pr_state": "merged",
-      "merge_intent": {
-        "head": "c6524f66895a05266d3b51e1fe8e09c85aae2c2e",
-        "at": "2026-12-16 01:13Z"
-      },
-      "pr_merged_at": "2026-12-16 01:13Z",
-      "pr_merge_sha": "14d2c55b7888465e04649bfd4c31e21245af5944"
-    },
-    {
-      "kind": "test",
-      "repo": "GetDutchie/Dutchie",
-      "number": 27044,
-      "node_id": "PR_kwDOB_ZXY88AAAABXP4RNQ",
-      "base": "develop",
-      "created_head_sha": "4459dd2ad27f73e22aa67c4099ac485ed79cd971",
-      "run_id": "dutchie-20261215T235814Z",
-      "gap_keys": [
-        "26458-apps/armageddon/app/services/loyalty/save_points_boost.rb"
-      ],
-      "pr_state": "merged",
-      "merge_intent": {
-        "head": "cc0f5ac0a2b0543c20932234b0d4bb611b7f7293",
-        "at": "2026-12-16 01:30Z"
-      },
-      "pr_merged_at": "2026-12-16 01:30Z",
-      "pr_merge_sha": "1b4870b7fd48bbc0832e0bbbb28638a1f16bbae9"
-    }
-  ]
+  "26911-apps/armageddon/app/services/public_context_sessions/operations/claim_by_phone.rb": {
+   "classification": "deferred-for-volume",
+   "description": "claim_by_phone op spec (RSpec now runnable here)",
+   "blocker": null,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
+   "times_seen": 3,
+   "last_notified": "2026-12-16",
+   "likelySeverity": "P3",
+   "severityReasoning": "refactor, collaborators have specs"
+  },
+  "26846-apps/marketplace/src/cms/components/*.tsx": {
+   "classification": "deferred-for-volume",
+   "description": "styling only empty-state boxes",
+   "blocker": null,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
+   "times_seen": 3,
+   "last_notified": "2026-12-16",
+   "likelySeverity": "P3",
+   "severityReasoning": "cosmetic"
+  },
+  "26877-apps/marketplace/src/cms/components/flex-layout.tsx": {
+   "classification": "deferred-for-volume",
+   "description": "AI instruction copy; stale copy assertions may drift",
+   "blocker": null,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
+   "times_seen": 3,
+   "last_notified": "2026-12-16",
+   "likelySeverity": "P3",
+   "severityReasoning": "copy only"
+  },
+  "26458-apps/armageddon/app/workers/(fetch_user_segments|get_bulk_statuses|finds_integration|integration_helpers|dpos_location_mapping_worker|batch_location_update).rb": {
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 2,
+   "classification": "deferred-for-volume",
+   "description": "~8 more files with disabled filter and no spec assertion (PR cap)",
+   "blocker": null,
+   "likelySeverity": "P3",
+   "severityReasoning": "same filter, individually low blast radius",
+   "last_notified": "2026-12-16"
+  },
+  "26913-apps/armageddon/app/serializable/serializable_purchase_order.rb": {
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 2,
+   "classification": "deferred-for-volume",
+   "description": "version_vendor_field branching covered via show_spec, not serializer spec",
+   "blocker": null,
+   "likelySeverity": "P3",
+   "severityReasoning": "PO display of historical vendor",
+   "last_notified": "2026-12-16"
+  },
+  "26936-apps/marketplace/src/components/modals/kiosk-checkout/v3/medical-verification/kiosk-medical-verification-view.tsx": {
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 2,
+   "classification": "deferred-for-volume",
+   "description": "view-level DOB case could be added (stale)",
+   "blocker": null,
+   "likelySeverity": "P3",
+   "severityReasoning": "normalizer has own tests",
+   "last_notified": "2026-12-16"
+  },
+  "26890-apps/marketplace/src/utils/analytics/trackers/sift-tracker.ts": {
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 2,
+   "classification": "deferred-for-volume",
+   "description": "no-op handler added only; low risk",
+   "blocker": null,
+   "likelySeverity": "P3",
+   "severityReasoning": "telemetry no-op",
+   "last_notified": "2026-12-16"
+  },
+  "27004-apps/armageddon/config/initializers/strong_migrations.rb": {
+   "classification": "unclear",
+   "description": "initializer shim forwarding Rails 8 migrate keywords has no spec",
+   "blocker": "unclear: needs booting a second Rails app/rake migrate to observe; no existing initializer-spec seam",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "last_notified": "2026-12-16",
+   "likelySeverity": "P3",
+   "severityReasoning": "dev/deploy tooling only, no customer data path"
+  },
+  "26953-apps/marketplace/src/cms/components/page-root-render.tsx": {
+   "classification": "unclear",
+   "description": "new CSS margin rules for aligned fit-width blocks (styling only)",
+   "blocker": "unclear: pure CSS rules, jsdom cannot assert layout meaningfully",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "last_notified": "2026-12-16",
+   "likelySeverity": "P3",
+   "severityReasoning": "cosmetic spacing on CMS pages"
+  }
+ },
+ "generated_prs": [
+  {
+   "kind": "test",
+   "repo": "GetDutchie/Dutchie",
+   "number": 26946,
+   "node_id": "PR_kwDOB_ZXY88AAAABW7RWCw",
+   "base": "develop",
+   "created_head_sha": "0ea39326504c0370c3125069c877c0ac277d1f33",
+   "run_id": "dutchie-20261215T002803Z",
+   "gap_keys": [
+    "26819-apps/marketplace/src/payments/instore-cart/instore-cart-controller/hooks/use-instore-cart-data-sync.ts"
+   ],
+   "pr_state": "merged",
+   "pr_merged_at": "2026-12-15 21:34Z",
+   "pr_merge_sha": "9c7bef14fa66440e66ff673231b4c1b270d18ca5",
+   "merged_by": "human (not this agent)"
+  },
+  {
+   "kind": "test",
+   "repo": "GetDutchie/Dutchie",
+   "number": 26948,
+   "node_id": "PR_kwDOB_ZXY88AAAABW7SkAw",
+   "base": "develop",
+   "created_head_sha": "a67f9e474710bbc6757d33bbd5e502856e4fc1c3",
+   "run_id": "dutchie-20261215T002803Z",
+   "gap_keys": [
+    "25619-apps/api/src/calculations/calculate-product-discounts/ecomm.ts"
+   ],
+   "pr_state": "merged",
+   "pr_merged_at": "2026-12-15 21:35Z",
+   "pr_merge_sha": "093ff7a645b71610a6c3a5825a0fbda49267a6a1",
+   "merged_by": "human (not this agent)"
+  },
+  {
+   "kind": "test",
+   "repo": "GetDutchie/Dutchie",
+   "number": 26949,
+   "node_id": "PR_kwDOB_ZXY88AAAABW7TJPg",
+   "base": "develop",
+   "created_head_sha": "d31e81d404eafb3ebcdba7497caba02b03931967",
+   "run_id": "dutchie-20261215T002803Z",
+   "gap_keys": [
+    "25670-apps/api/src/plus/shared/transforms/product-transform.js"
+   ],
+   "pr_state": "merged",
+   "pr_merged_at": "2026-12-15 21:35Z",
+   "pr_merge_sha": "dfb45e8929a9b3bf5b89764d840c7bfc7697ec9f",
+   "merged_by": "human (not this agent)"
+  },
+  {
+   "kind": "test",
+   "repo": "GetDutchie/Dutchie",
+   "number": 26951,
+   "node_id": "PR_kwDOB_ZXY88AAAABW7Tnsg",
+   "base": "develop",
+   "created_head_sha": "9222652aeb74244c2a853c9c7851a077b5125bdc",
+   "run_id": "dutchie-20261215T002803Z",
+   "gap_keys": [
+    "25854-packages/shared/core/constants/product.ts"
+   ],
+   "pr_state": "merged",
+   "pr_merged_at": "2026-12-15 21:36Z",
+   "pr_merge_sha": "a35915b2fe6d59a78a8c45b8c1e29a0e072be62f",
+   "merged_by": "human (not this agent)"
+  },
+  {
+   "kind": "test",
+   "repo": "GetDutchie/Dutchie",
+   "number": 27039,
+   "node_id": "PR_kwDOB_ZXY88AAAABXPqRkQ",
+   "base": "develop",
+   "created_head_sha": "ec40c457bec8f0cfe19db0f063c097dcac99d178",
+   "run_id": "dutchie-20261215T235814Z",
+   "gap_keys": [
+    "26458-apps/armageddon/app/services/loyalty_passes/operations/create_shared.rb"
+   ],
+   "pr_state": "merged",
+   "merge_intent": {
+    "head": "b0465571bea5d5780dea7030c0e6b7b7abfc0e61",
+    "at": "2026-12-16 01:39Z"
+   },
+   "pr_merged_at": "2026-12-16 01:39Z",
+   "pr_merge_sha": "f39a15baf5d522c650caae6b9d5474e07c1b7ddf"
+  },
+  {
+   "kind": "test",
+   "repo": "GetDutchie/Dutchie",
+   "number": 27040,
+   "node_id": "PR_kwDOB_ZXY88AAAABXPw34A",
+   "base": "develop",
+   "created_head_sha": "336cc5de09b95d5eeea626a2b66945c9dac61c5b",
+   "run_id": "dutchie-20261215T235814Z",
+   "gap_keys": [
+    "26458-apps/armageddon/app/workers/concerns/retriable_order_status_update_worker.rb"
+   ],
+   "pr_state": "merged",
+   "merge_intent": {
+    "head": "f305623fc2b652528188af02f693c6edb4157d5d",
+    "at": "2026-12-16 01:10Z"
+   },
+   "pr_merged_at": "2026-12-16 01:10Z",
+   "pr_merge_sha": "c70dfb64bd8319b41ec20c93469de7e75f2e7cff"
+  },
+  {
+   "kind": "test",
+   "repo": "GetDutchie/Dutchie",
+   "number": 27041,
+   "node_id": "PR_kwDOB_ZXY88AAAABXPzSTA",
+   "base": "develop",
+   "created_head_sha": "065dd727ce29e6e3b34cb316a70a7c2e36f1e110",
+   "run_id": "dutchie-20261215T235814Z",
+   "gap_keys": [
+    "26944-apps/armageddon/lib/tasks/brand_portal/vertical_settings_recovery.rake"
+   ],
+   "pr_state": "merged",
+   "merge_intent": {
+    "head": "bbfd3b773563216d69a4ef1ea5a814ee5fc71e3f",
+    "at": "2026-12-16 01:24Z"
+   },
+   "pr_merged_at": "2026-12-16 01:24Z",
+   "pr_merge_sha": "399f44433367f6abeac43615e7d439626d6fbf71"
+  },
+  {
+   "kind": "test",
+   "repo": "GetDutchie/Dutchie",
+   "number": 27042,
+   "node_id": "PR_kwDOB_ZXY88AAAABXP0y1w",
+   "base": "develop",
+   "created_head_sha": "8685f02d31752f49154998df81ed0454f9e672f4",
+   "run_id": "dutchie-20261215T235814Z",
+   "gap_keys": [
+    "26458-apps/armageddon/app/workers/order_messaging/order_pickup_reminder_worker.rb"
+   ],
+   "pr_state": "merged",
+   "merge_intent": {
+    "head": "57231efde3da0f2b353c7e38c576befe9bac4cf8",
+    "at": "2026-12-16 01:40Z"
+   },
+   "pr_merged_at": "2026-12-16 01:40Z",
+   "pr_merge_sha": "94149c81464a2cd1425b8382bb1381fb3331c50f"
+  },
+  {
+   "kind": "test",
+   "repo": "GetDutchie/Dutchie",
+   "number": 27043,
+   "node_id": "PR_kwDOB_ZXY88AAAABXP2OFA",
+   "base": "develop",
+   "created_head_sha": "06d71f66a4003c7cc31f4e5f55bab30bf1aa7840",
+   "run_id": "dutchie-20261215T235814Z",
+   "gap_keys": [
+    "26458-apps/armageddon/app/services/messaging/push_notification.rb"
+   ],
+   "pr_state": "merged",
+   "merge_intent": {
+    "head": "c6524f66895a05266d3b51e1fe8e09c85aae2c2e",
+    "at": "2026-12-16 01:13Z"
+   },
+   "pr_merged_at": "2026-12-16 01:13Z",
+   "pr_merge_sha": "14d2c55b7888465e04649bfd4c31e21245af5944"
+  },
+  {
+   "kind": "test",
+   "repo": "GetDutchie/Dutchie",
+   "number": 27044,
+   "node_id": "PR_kwDOB_ZXY88AAAABXP4RNQ",
+   "base": "develop",
+   "created_head_sha": "4459dd2ad27f73e22aa67c4099ac485ed79cd971",
+   "run_id": "dutchie-20261215T235814Z",
+   "gap_keys": [
+    "26458-apps/armageddon/app/services/loyalty/save_points_boost.rb"
+   ],
+   "pr_state": "merged",
+   "merge_intent": {
+    "head": "cc0f5ac0a2b0543c20932234b0d4bb611b7f7293",
+    "at": "2026-12-16 01:30Z"
+   },
+   "pr_merged_at": "2026-12-16 01:30Z",
+   "pr_merge_sha": "1b4870b7fd48bbc0832e0bbbb28638a1f16bbae9"
+  },
+  {
+   "kind": "test",
+   "repo": "GetDutchie/Dutchie",
+   "number": 27075,
+   "node_id": "PR_kwDOB_ZXY88AAAABXcBU-A",
+   "base": "develop",
+   "created_head_sha": "f7e6844f120e7f84940d6c39b1e5c9633afcddea",
+   "run_id": "dutchie-20261216T150322Z",
+   "gap_keys": [
+    "26996-apps/api/src/utils/apollo-data-cache.ts"
+   ],
+   "pr_state": "merged",
+   "merge_intent": {
+    "head": "f7e6844f120e7f84940d6c39b1e5c9633afcddea",
+    "at": "2026-12-16 15:35Z"
+   },
+   "pr_merged_at": "2026-12-16T15:35:51Z",
+   "pr_merge_sha": "899b3af3537d839dd7e3f0ea0983b90c92930e80"
+  },
+  {
+   "kind": "test",
+   "repo": "GetDutchie/Dutchie",
+   "number": 27076,
+   "node_id": "PR_kwDOB_ZXY88AAAABXcFNNw",
+   "base": "develop",
+   "created_head_sha": "41cbc738d3e98c92fd548ceede184b9cdfe7baea",
+   "run_id": "dutchie-20261216T150322Z",
+   "gap_keys": [
+    "26965-apps/marketplace/src/components/core/embedded-external-link.jsx"
+   ],
+   "pr_state": "merged",
+   "merge_intent": {
+    "head": "41cbc738d3e98c92fd548ceede184b9cdfe7baea",
+    "at": "2026-12-16 16:47Z"
+   },
+   "pr_merged_at": "2026-12-16T16:47:05Z",
+   "pr_merge_sha": "baf21fe11cdb35908ca8daae17fb9a84b9113fe8"
+  },
+  {
+   "kind": "test",
+   "repo": "GetDutchie/Dutchie",
+   "number": 27077,
+   "node_id": "PR_kwDOB_ZXY88AAAABXcFY6w",
+   "base": "develop",
+   "created_head_sha": "deb56bb97ecb199c31036a6dbf3579473e81de22",
+   "run_id": "dutchie-20261216T150322Z",
+   "gap_keys": [
+    "26754-apps/marketplace/src/payments/layout/signup/layout.tsx"
+   ],
+   "pr_state": "merged",
+   "merge_intent": {
+    "head": "deb56bb97ecb199c31036a6dbf3579473e81de22",
+    "at": "2026-12-16 16:32Z"
+   },
+   "pr_merged_at": "2026-12-16T16:32:17Z",
+   "pr_merge_sha": "33da79ef274dee038bc0f38af640598b59a2e224"
+  },
+  {
+   "kind": "test",
+   "repo": "GetDutchie/Dutchie",
+   "number": 27078,
+   "node_id": "PR_kwDOB_ZXY88AAAABXcFiWQ",
+   "base": "develop",
+   "created_head_sha": "8cae25211aea1ded70a1e22d3bc6a3472ae25b03",
+   "run_id": "dutchie-20261216T150322Z",
+   "gap_keys": [
+    "26754-apps/marketplace/src/checkout/components/sections/payment/selection/selection.tsx"
+   ],
+   "pr_state": "merged",
+   "merge_intent": {
+    "head": "0e927fffa317ba67a327a34d80da84804fde62e4",
+    "at": "2026-12-16 17:15Z"
+   },
+   "pr_merged_at": "2026-12-16T17:15:59Z",
+   "pr_merge_sha": "40d58928f6ca2638cdfe0ab150bb4c8bbfe86e83"
+  },
+  {
+   "kind": "test",
+   "repo": "GetDutchie/Dutchie",
+   "number": 27080,
+   "node_id": "PR_kwDOB_ZXY88AAAABXcg3ZA",
+   "base": "develop",
+   "created_head_sha": "7060350988733f884fd0c923a19279a34ccd7f9d",
+   "run_id": "dutchie-20261216T150322Z",
+   "gap_keys": [
+    "26458-apps/armageddon/app/services/purchase_limits/rollout.rb"
+   ],
+   "pr_state": "merged",
+   "merge_intent": {
+    "head": "3cd5cb9e0cdfb0325a11e7b8741a8eb29c8170c6",
+    "at": "2026-12-16 17:44Z"
+   },
+   "pr_merged_at": "2026-12-16T17:44:55Z",
+   "pr_merge_sha": "81999ced9be374b4ae12be41ca6a66d571b00b74"
+  }
+ ]
 }

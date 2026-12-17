@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": "1797344915.648389",
+  "last_processed_ts": "1797431233.536879",
   "entries": {
     "1646-apps/nexus/src/pages/inventory/audits/audit-form-sheet.tsx": {
       "classification": "e2e-out-of-scope",
@@ -1576,6 +1576,66 @@
     "4877-mobile-handoff-qr-value": {
       "classification": "already-covered",
       "note": "copy-link and QR share handoffUrl; dialog test covers nexus + embedded values"
+    },
+    "4769-web-cms-editor-turn": {
+      "classification": "deferred-for-volume",
+      "description": "Gap: screenshot to CMS draft no scenario test",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "times_seen": 1,
+      "last_notified": "2026-12-16",
+      "likelySeverity": "P2",
+      "severityReasoning": "not inspected this run"
+    },
+    "5148-nexus-agent-server/src/tools/products/update-products.ts": {
+      "classification": "deferred-for-volume",
+      "description": "HIGH stale: SURO live check missing in batch product update",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "times_seen": 1,
+      "last_notified": "2026-12-16",
+      "likelySeverity": "P1",
+      "severityReasoning": "not inspected this run"
+    },
+    "5074-superuser-data-wipe/page.tsx": {
+      "classification": "deferred-for-volume",
+      "description": "HIGH stale: Purge/Abort use rendered isReadOnly, no live check",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "times_seen": 1,
+      "last_notified": "2026-12-16",
+      "likelySeverity": "P1",
+      "severityReasoning": "not inspected this run"
+    },
+    "4835-reports-configure-scheduler-writes": {
+      "classification": "deferred-for-volume",
+      "description": "HIGH stale: six scheduler writes use rendered isReadOnly",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "times_seen": 1,
+      "last_notified": "2026-12-16",
+      "likelySeverity": "P2",
+      "severityReasoning": "not inspected this run"
+    },
+    "4983-vccb-manifests": {
+      "classification": "deferred-for-volume",
+      "description": "HIGH stale: VCCB writes lack live permission check",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "times_seen": 1,
+      "last_notified": "2026-12-16",
+      "likelySeverity": "P2",
+      "severityReasoning": "not inspected this run"
+    },
+    "4641-audit-form-sheet-schedules": {
+      "classification": "deferred-for-volume",
+      "description": "HIGH stale: audit create/schedule gated on captured permissions",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "times_seen": 1,
+      "last_notified": "2026-12-16",
+      "likelySeverity": "P2",
+      "severityReasoning": "not inspected this run"
     }
   },
   "generated_prs": [
@@ -1963,6 +2023,36 @@
       },
       "enqueue_attempts": 0,
       "pr_merged_at": "2026-12-15 15:50Z"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/dutchie-nexus",
+      "number": 5277,
+      "node_id": "PR_kwDOR_PUbs8AAAABXbq3RA",
+      "base": "develop",
+      "created_head_sha": "fb4bc502294ece398ed7691fa65a6f867f74c5c2",
+      "run_id": "run-20261216-1440",
+      "gap_keys": [
+        "4975-campaigns-table-save-as-template"
+      ],
+      "pr_state": "merged",
+      "pr_merged_at": "2026-12-16 15:43Z",
+      "pr_merge_sha": "ceb6b7a10f"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/dutchie-nexus",
+      "number": 5278,
+      "node_id": "PR_kwDOR_PUbs8AAAABXbrH6Q",
+      "base": "develop",
+      "created_head_sha": "f2037c2d337127f34550404a04b92ef12577c912",
+      "run_id": "run-20261216-1440",
+      "gap_keys": [
+        "5194-plant-group-history-dialog"
+      ],
+      "pr_state": "merged",
+      "pr_merged_at": "2026-12-16 15:43Z",
+      "pr_merge_sha": "5be222cda9"
     }
   ]
 }

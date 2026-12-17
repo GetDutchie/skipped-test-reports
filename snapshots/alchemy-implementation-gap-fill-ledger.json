@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": 1797334800.0,
+  "last_processed_ts": 1797427200.0,
   "entries": {
     "876-package.json": {
       "classification": "unclear",
@@ -21,7 +21,7 @@
       "reason": "stale-risk: shareableUpstream wrapping/joins only observable via heavy reporting integration harness; indirectly covered by reporting-result-cache integration test",
       "last_seen": "2026-12-09",
       "times_seen": 1,
-      "last_notified": "2026-12-09"
+      "last_notified": "2026-12-16"
     },
     "862-scripts/audit-worked-abandonment-cancellations.mts": {
       "classification": "unclear",
@@ -259,6 +259,25 @@
       },
       "pr_merged_at": "2026-12-15 14:52Z",
       "pr_merge_sha": "b9b5416f6aa1ebd67a2cdc2059f4a3cd7245dcee"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/alchemy-implementation",
+      "number": 974,
+      "node_id": "PR_kwDOU9Z4R88AAAABXbOXzA",
+      "base": "main",
+      "created_head_sha": "32c3cb9f1df281a20f59aa24e4ae60c98587d85d",
+      "run_id": "run-20261216-1014",
+      "gap_keys": [
+        "854-src/db/salesforce-handoff-repository-pg.ts"
+      ],
+      "pr_state": "merged",
+      "merge_intent": {
+        "head": "c12865fb3cff16e8a736109b942131e03ab11e11",
+        "at": "2026-12-16 14:50Z"
+      },
+      "pr_merged_at": "2026-12-16 14:56Z",
+      "pr_merge_sha": "f9aae504943501d307d319c70095d65f698d061b"
     }
   ]
 }
