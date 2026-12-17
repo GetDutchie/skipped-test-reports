@@ -998,11 +998,14 @@
       "gap_keys": [
         "543-api/src/temporal/activities.ts::release-call-site"
       ],
-      "pr_state": "pending_automerge",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "b5aa97d838290f55ea2f0f24d551286280d6b4c0",
         "at": "2026-12-17 14:50Z"
-      }
+      },
+      "pr_merged_at": "2026-12-17 14:53Z",
+      "pr_merge_sha": "b063f939ad5e4013202ab44bf446d875c864f3b7",
+      "enqueue_attempts": 1
     },
     {
       "kind": "test",
@@ -1015,7 +1018,11 @@
       "gap_keys": [
         "543-api/src/lib/implementation-project-upsert.ts::chunk-boundary"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "a34f41337392d33a0e723a3c42cd1f5be6bf9912",
+        "at": "2026-12-17 14:56Z"
+      }
     }
   ]
 }
