@@ -1018,11 +1018,10 @@
       "gap_keys": [
         "543-api/src/lib/implementation-project-upsert.ts::chunk-boundary"
       ],
-      "pr_state": "pending_automerge",
-      "merge_intent": {
-        "head": "a34f41337392d33a0e723a3c42cd1f5be6bf9912",
-        "at": "2026-12-17 14:56Z"
-      }
+      "pr_state": "closed",
+      "pr_blocker": "superseded: #550 covers chunk boundary",
+      "last_dequeue_reason": "MERGE_CONFLICT",
+      "enqueue_attempts": 1
     }
   ]
 }
