@@ -317,7 +317,11 @@
       "gap_keys": [
         "975-mission-control-native-backfill.ts"
       ],
-      "pr_state": "open"
+      "pr_state": "open",
+      "merge_intent": {
+        "head": "a2ce6b841906f91b7597d3f3043b7de004e17ac6",
+        "at": "2026-12-17 15:10Z"
+      }
     },
     {
       "kind": "test",
