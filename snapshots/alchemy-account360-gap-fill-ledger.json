@@ -1022,6 +1022,19 @@
       "pr_blocker": "superseded: #550 covers chunk boundary",
       "last_dequeue_reason": "MERGE_CONFLICT",
       "enqueue_attempts": 1
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/alchemy-account-360",
+      "number": 555,
+      "node_id": "PR_kwDOUqgyVs8AAAABYC0JaQ",
+      "base": "main",
+      "created_head_sha": "ea7febb762d97a921141c079ebc89d2ac2e4a87e",
+      "run_id": "alchemy-a360-run-20261218T140130Z-1442",
+      "gap_keys": [
+        "545-api/src/lib/sfdc.ts"
+      ],
+      "pr_state": "open"
     }
   ]
 }
