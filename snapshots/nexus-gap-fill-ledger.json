@@ -2222,6 +2222,40 @@
         "head": "1b8c34a683306b31c361a320cb4e286f1046c856",
         "at": "2026-12-17 15:24Z"
       }
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/dutchie-nexus",
+      "number": 5541,
+      "node_id": "PR_kwDOR_PUbs8AAAABYDi-ZA",
+      "base": "develop",
+      "created_head_sha": "3b93a5162bf62134d04d097114ec94756fff74b0",
+      "run_id": "run-20261218T144112",
+      "gap_keys": [
+        "5156-looker-rows-per-table"
+      ],
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "3b93a5162bf62134d04d097114ec94756fff74b0",
+        "at": "2026-12-18 14:58Z"
+      }
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/dutchie-nexus",
+      "number": 5542,
+      "node_id": "PR_kwDOR_PUbs8AAAABYDjCZQ",
+      "base": "develop",
+      "created_head_sha": "374743446c006b144238bf43f0249c34b19fbeca",
+      "run_id": "run-20261218T144112",
+      "gap_keys": [
+        "5220-campaign-host-loyalty-optin"
+      ],
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "374743446c006b144238bf43f0249c34b19fbeca",
+        "at": "2026-12-18 14:58Z"
+      }
     }
   ]
 }
