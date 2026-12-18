@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": 1797513600.0,
+  "last_processed_ts": 1797593700.0,
   "entries": {
     "876-package.json": {
       "classification": "unclear",
@@ -42,14 +42,14 @@
       "reason": "worker principal-directory now uncached; no seam to observe extra Identity reads without a real Identity",
       "last_seen": "2026-12-11",
       "times_seen": 1,
-      "last_notified": "2026-12-11"
+      "last_notified": "2026-12-18"
     },
     "923-WorkDatesEditor.tsx+ProjectWorkScope.tsx": {
       "classification": "unclear",
       "reason": "copy/className-only change; asserting would pin copy/classes (low value)",
       "last_seen": "2026-12-11",
       "times_seen": 1,
-      "last_notified": "2026-12-11"
+      "last_notified": "2026-12-18"
     },
     "932-src/ui/features/implementation-home/HomeWorkTable.tsx": {
       "classification": "unclear",
@@ -74,6 +74,14 @@
       "last_seen": "2026-12-17",
       "times_seen": 1,
       "last_notified": "2026-12-17"
+    },
+    "987-package.json+alchemy-ci.yml": {
+      "classification": "unclear",
+      "reason": "dependency/contract-pin bump only; no unit-testable seam",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "times_seen": 1,
+      "last_notified": "2026-12-18"
     }
   },
   "generated_prs": [
@@ -355,7 +363,8 @@
       "gap_keys": [
         "996-AccountDetail.tsx+activity-label.ts"
       ],
-      "pr_state": "open"
+      "pr_state": "open",
+      "pr_blocker": "dutchie-reviewer COMMENTED only, label ask: manual merge required"
     }
   ]
 }
