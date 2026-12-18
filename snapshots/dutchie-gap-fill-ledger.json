@@ -398,7 +398,11 @@
    "gap_keys": [
     "27178-tabs-logo-wall"
    ],
-   "pr_state": "open"
+   "pr_state": "open",
+   "merge_intent": {
+    "head": "9eb981cad3515c970a7614fb32343e4a4148af1c",
+    "at": "2026-12-18 16:11Z"
+   }
   },
   {
    "kind": "test",
