@@ -436,11 +436,13 @@
    "gap_keys": [
     "26790-voice-basin-read"
    ],
-   "pr_state": "open",
+   "pr_state": "merged",
    "merge_intent": {
     "head": "2182a83fabf543da8b8f7a64f3d926c59657e1ec",
     "at": "2026-12-18 16:12Z"
-   }
+   },
+   "pr_merged_at": "2026-12-18T16:12:57Z",
+   "pr_merge_sha": "0179c0c7ad62ae383d1e1e6fef69379dd961011a"
   },
   {
    "kind": "test",
