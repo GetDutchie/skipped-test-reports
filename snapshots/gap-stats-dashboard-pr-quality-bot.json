@@ -11973,5 +11973,111 @@
       "src/ui/features/implementation-views/UnifiedAccountsView.tsx"
     ],
     "fetchedAt": "2026-12-17T20:05:08.139Z"
+  },
+  "GetDutchie/alchemy-implementation#979": {
+    "title": "chore(deps): SDK train 2026-12-16 + pin the section rail to the left wall",
+    "qualityComments": [],
+    "changedPaths": [
+      ".github/workflows/alchemy-ci.yml",
+      "package-lock.json",
+      "package.json",
+      "src/__tests__/ui/main.unit.test.tsx",
+      "src/ui/main.tsx"
+    ],
+    "fetchedAt": "2026-12-18T20:05:21.086Z"
+  },
+  "GetDutchie/alchemy-implementation#987": {
+    "title": "chore(deps): SDK train 2026-12-17 (run 50072249633)",
+    "qualityComments": [],
+    "changedPaths": [
+      ".github/workflows/alchemy-ci.yml",
+      "package-lock.json",
+      "package.json"
+    ],
+    "fetchedAt": "2026-12-18T20:05:21.814Z"
+  },
+  "GetDutchie/alchemy-implementation#997": {
+    "title": "eng: show the Salesforce contact of a store's customer account or ownership group in Customer Contacts and Send Email",
+    "qualityComments": [
+      {
+        "path": "src/api/routes/email-template-routes.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/api/routes/email-template-routes.integration.test.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/api/routes/brand-contacts-routes.integration.test.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/lib/brand-contacts.unit.test.ts",
+        "category": "Best practice"
+      }
+    ],
+    "changedPaths": [
+      "docs/cross-app-reads.md",
+      "docs/implementation/salesforce-contact-reference-rca.md",
+      "src/__tests__/api/routes/brand-contacts-routes.integration.test.ts",
+      "src/__tests__/api/routes/email-template-routes.integration.test.ts",
+      "src/__tests__/integrations/account-360/account-360-family-roots.unit.test.ts",
+      "src/__tests__/lib/brand-contacts.unit.test.ts",
+      "src/api/implementation-repository.ts",
+      "src/api/routes/brand-contacts-routes.ts",
+      "src/api/routes/email-template-routes.ts",
+      "src/integrations/account-360/account-360-reader.ts",
+      "src/lib/brand-contacts.ts"
+    ],
+    "fetchedAt": "2026-12-18T20:05:22.678Z"
+  },
+  "GetDutchie/alchemy-implementation#994": {
+    "title": "fix(implementation): match Legacy order product codes case-insensitively",
+    "qualityComments": [
+      {
+        "path": "src/__tests__/integrations/account-360/legacy-implementation-intake-reader.unit.test.ts",
+        "category": "Best practice"
+      }
+    ],
+    "changedPaths": [
+      "src/__tests__/integrations/account-360/legacy-implementation-intake-reader.unit.test.ts",
+      "src/integrations/account-360/account-360-reader.ts"
+    ],
+    "fetchedAt": "2026-12-18T20:05:23.370Z"
+  },
+  "GetDutchie/alchemy-implementation#996": {
+    "title": "eng: refresh Latest Activity after Go-Live and tech task changes, label every activity entry and widen the category filters",
+    "qualityComments": [
+      {
+        "path": "src/ui/features/implementation-views/AccountDetail.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/ui/features/implementation-workspace/activity-label.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/implementation-repository-pg.ts",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "docs/implementation/latest-activity-coverage-audit.md",
+      "src/__tests__/db/implementation-family-history.integration.test.ts",
+      "src/__tests__/db/job-activity-read-parity.integration.test.ts",
+      "src/__tests__/ui/data-access/implementation-activity-refresh.network.unit.test.tsx",
+      "src/__tests__/ui/data-access/implementation-salesforce.go-live-invalidation.network.unit.test.tsx",
+      "src/__tests__/ui/data-access/mutation-feedback.network.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/AccountDetail.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-workspace/latest-activity-coverage.unit.test.ts",
+      "src/db/implementation-repository-pg.ts",
+      "src/ui/data-access/implementation-csat.ts",
+      "src/ui/data-access/implementation-invalidation.ts",
+      "src/ui/data-access/implementation-salesforce.ts",
+      "src/ui/data-access/implementation-tech-tasks.ts",
+      "src/ui/features/implementation-views/AccountDetail.tsx",
+      "src/ui/features/implementation-workspace/activity-label.ts"
+    ],
+    "fetchedAt": "2026-12-18T20:05:24.140Z"
   }
 }
