@@ -1034,7 +1034,11 @@
       "gap_keys": [
         "545-api/src/lib/sfdc.ts"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "465e808eefcb5a2e731386b3fb65cd519ff7259e",
+        "at": "2026-12-18 14:45Z"
+      }
     }
   ]
 }
