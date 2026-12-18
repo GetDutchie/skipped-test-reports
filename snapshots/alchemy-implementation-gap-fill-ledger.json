@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": 1797427200.0,
+  "last_processed_ts": 1797513600.0,
   "entries": {
     "876-package.json": {
       "classification": "unclear",
@@ -28,14 +28,14 @@
       "reason": "CLI apply path mutates shared live DB; read paths need heavy abandonment seed; deferred",
       "last_seen": "2026-12-10",
       "times_seen": 1,
-      "last_notified": "2026-12-10"
+      "last_notified": "2026-12-17"
     },
     "859-scripts/resolve-account-drift-collisions.mts": {
       "classification": "unclear",
       "reason": "CLI apply path mutates shared live DB; deferred, candidate: database_unavailable/--help paths",
       "last_seen": "2026-12-10",
       "times_seen": 1,
-      "last_notified": "2026-12-10"
+      "last_notified": "2026-12-17"
     },
     "927-src/workers/temporal/activities.ts": {
       "classification": "unclear",
@@ -66,6 +66,14 @@
       "last_seen": "2026-12-14",
       "times_seen": 1,
       "last_notified": "2026-12-14"
+    },
+    "967-src/workers/temporal/legacy-opportunity-reconciliation.ts": {
+      "classification": "unclear",
+      "reason": "Fallback held by another sale needs two-sale survivor setup; entry.row fallback looks unreachable",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "times_seen": 1,
+      "last_notified": "2026-12-17"
     }
   },
   "generated_prs": [
@@ -278,6 +286,63 @@
       },
       "pr_merged_at": "2026-12-16 14:56Z",
       "pr_merge_sha": "f9aae504943501d307d319c70095d65f698d061b"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/alchemy-implementation",
+      "number": 988,
+      "node_id": "PR_kwDOU9Z4R88AAAABXv0aSQ",
+      "base": "main",
+      "created_head_sha": "ee260afdac6ea49a9b061485a387bcaf238503d2",
+      "run_id": "impl-202612171421",
+      "gap_keys": [
+        "976-UnifiedAccountsView.tsx"
+      ],
+      "pr_state": "merged",
+      "merge_intent": {
+        "head": "ee260afdac6ea49a9b061485a387bcaf238503d2",
+        "at": "2026-12-17 14:46Z"
+      },
+      "pr_merged_at": "2026-12-17 14:46Z",
+      "pr_merge_sha": "3f3eac019a4712745dd4314cb61f9caf821a4301"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/alchemy-implementation",
+      "number": 989,
+      "node_id": "PR_kwDOU9Z4R88AAAABXv0gnA",
+      "base": "main",
+      "created_head_sha": "fefb5e7cb3a16e3fe76bd5a48171aeece54ec570",
+      "run_id": "impl-202612171421",
+      "gap_keys": [
+        "975-mission-control-native-backfill.ts"
+      ],
+      "pr_state": "merged",
+      "merge_intent": {
+        "head": "a2ce6b841906f91b7597d3f3043b7de004e17ac6",
+        "at": "2026-12-17 15:10Z"
+      },
+      "pr_merged_at": "2026-12-17 15:11Z",
+      "pr_merge_sha": "2c950d5e6a9978ee8757850e36c28dd897ad3299"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/alchemy-implementation",
+      "number": 990,
+      "node_id": "PR_kwDOU9Z4R88AAAABXv4IPQ",
+      "base": "main",
+      "created_head_sha": "96d2a4dcd0ce1a32b91dbe510bb616add94ebbe0",
+      "run_id": "impl-202612171421",
+      "gap_keys": [
+        "968-implementation-repository-pg.ts"
+      ],
+      "pr_state": "merged",
+      "merge_intent": {
+        "head": "96d2a4dcd0ce1a32b91dbe510bb616add94ebbe0",
+        "at": "2026-12-17 14:46Z"
+      },
+      "pr_merged_at": "2026-12-17 14:46Z",
+      "pr_merge_sha": "dd5aa7a14b2696e5bc7681a5c6e48526a865328a"
     }
   ]
 }

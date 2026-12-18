@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": "1797419066.678479",
+  "last_processed_ts": "1797505418.337389",
   "entries": {
     "1095-apps/gtm/pipeline/api/src/routes/pipeline/deals-reads.ts": {
       "classification": "unclear",
@@ -986,6 +986,42 @@
         "at": "2026-12-16 14:43Z"
       },
       "pr_merged_at": "2026-12-16 14:53Z"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/alchemy-account-360",
+      "number": 552,
+      "node_id": "PR_kwDOUqgyVs8AAAABXvbgow",
+      "base": "main",
+      "created_head_sha": "5abf71ed9a827a6901c7e42c9514ef1843004eb7",
+      "run_id": "alchemy-a360-run-20261217T1401Z-1581",
+      "gap_keys": [
+        "543-api/src/temporal/activities.ts::release-call-site"
+      ],
+      "pr_state": "merged",
+      "merge_intent": {
+        "head": "b5aa97d838290f55ea2f0f24d551286280d6b4c0",
+        "at": "2026-12-17 14:50Z"
+      },
+      "pr_merged_at": "2026-12-17 14:53Z",
+      "pr_merge_sha": "b063f939ad5e4013202ab44bf446d875c864f3b7",
+      "enqueue_attempts": 1
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/alchemy-account-360",
+      "number": 553,
+      "node_id": "PR_kwDOUqgyVs8AAAABXvbi7A",
+      "base": "main",
+      "created_head_sha": "57d9f8fc9ecf29db1fec74e2e63594b91ecc72f1",
+      "run_id": "alchemy-a360-run-20261217T1401Z-1581",
+      "gap_keys": [
+        "543-api/src/lib/implementation-project-upsert.ts::chunk-boundary"
+      ],
+      "pr_state": "closed",
+      "pr_blocker": "superseded: #550 covers chunk boundary",
+      "last_dequeue_reason": "MERGE_CONFLICT",
+      "enqueue_attempts": 1
     }
   ]
 }

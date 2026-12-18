@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": "1797419359.216909",
+  "last_processed_ts": "1797505639.864579",
   "entries": {
     "862-src/auth/use-assume-role-exit.ts": {
       "classification": "e2e-out-of-scope",
@@ -652,7 +652,7 @@
         "1584/1602/1605 report 1796987443.836659"
       ],
       "pr_state": "open",
-      "pr_blocker": "mergeStateStatus UNKNOWN/behind after base moved; DutchieBot Releases not reported"
+      "pr_blocker": "mergeStateStatus UNSTABLE (2026-12-17); approved + ship-show"
     },
     {
       "kind": "test",

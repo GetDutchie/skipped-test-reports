@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": "1797431233.536879",
+  "last_processed_ts": "1797517213.602869",
   "entries": {
     "1646-apps/nexus/src/pages/inventory/audits/audit-form-sheet.tsx": {
       "classification": "e2e-out-of-scope",
@@ -1636,6 +1636,141 @@
       "last_notified": "2026-12-16",
       "likelySeverity": "P2",
       "severityReasoning": "not inspected this run"
+    },
+    "5256-5199-3773-5201-suro-live-recheck-H1": {
+      "classification": "needs-production-change",
+      "description": "H1: write handlers (stale-draft banner, smart-tags, customer archive, State Packs) lack live SuperUser read-only recheck; test would need prod guard",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "times_seen": 1,
+      "last_notified": "2026-12-17",
+      "likelySeverity": "P1"
+    },
+    "5201-state-packs-routes-fail-open-H2": {
+      "classification": "needs-production-change",
+      "description": "H2: State Packs routes omit failClosed on permission-read error",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "times_seen": 1,
+      "last_notified": "2026-12-17",
+      "likelySeverity": "P1"
+    },
+    "5326-routes-permission-error-composition-M1": {
+      "classification": "deferred-for-volume",
+      "description": "M1 route permission-read-error composition (not inspected 2026-12-17)",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "times_seen": 1,
+      "last_notified": null,
+      "likelySeverity": "unknown"
+    },
+    "5201-state-packs-commit-wiring-M2": {
+      "classification": "deferred-for-volume",
+      "description": "M2 (not inspected 2026-12-17)",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "times_seen": 1,
+      "last_notified": null,
+      "likelySeverity": "unknown"
+    },
+    "5256-draft-mutual-exclusion-M3": {
+      "classification": "deferred-for-volume",
+      "description": "M3 (not inspected 2026-12-17)",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "times_seen": 1,
+      "last_notified": null,
+      "likelySeverity": "unknown"
+    },
+    "5230-suggestion-to-po-title-M4": {
+      "classification": "deferred-for-volume",
+      "description": "M4 (not inspected 2026-12-17)",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "times_seen": 1,
+      "last_notified": null,
+      "likelySeverity": "unknown"
+    },
+    "4640-monthly-targets-deselect-dirty-M5": {
+      "classification": "deferred-for-volume",
+      "description": "M5 (not inspected 2026-12-17)",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "times_seen": 1,
+      "last_notified": null,
+      "likelySeverity": "unknown"
+    },
+    "5304-copy-tool-results-dialog-M7": {
+      "classification": "deferred-for-volume",
+      "description": "M7 (not inspected 2026-12-17)",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "times_seen": 1,
+      "last_notified": null,
+      "likelySeverity": "unknown"
+    },
+    "5359-discounts-rollout-redirect-M8": {
+      "classification": "deferred-for-volume",
+      "description": "M8 (not inspected 2026-12-17)",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "times_seen": 1,
+      "last_notified": null,
+      "likelySeverity": "unknown"
+    },
+    "5205-loyalty-cfd-widget-M9": {
+      "classification": "deferred-for-volume",
+      "description": "M9 (not inspected 2026-12-17)",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "times_seen": 1,
+      "last_notified": null,
+      "likelySeverity": "unknown"
+    },
+    "5356-billing-availability-flip-M10": {
+      "classification": "deferred-for-volume",
+      "description": "M10 (not inspected 2026-12-17)",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "times_seen": 1,
+      "last_notified": null,
+      "likelySeverity": "unknown"
+    },
+    "5347-retail-id-base64-refusal-M11": {
+      "classification": "deferred-for-volume",
+      "description": "M11 (not inspected 2026-12-17)",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "times_seen": 1,
+      "last_notified": null,
+      "likelySeverity": "unknown"
+    },
+    "5032-package-status-live-flip-M12": {
+      "classification": "deferred-for-volume",
+      "description": "M12 (not inspected 2026-12-17)",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "times_seen": 1,
+      "last_notified": null,
+      "likelySeverity": "unknown"
+    },
+    "5251-location-manager-refresh-org-L1": {
+      "classification": "deferred-for-volume",
+      "description": "L1 (not inspected 2026-12-17)",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "times_seen": 1,
+      "last_notified": null,
+      "likelySeverity": "unknown"
+    },
+    "5293-cms-domains-cname-L3": {
+      "classification": "deferred-for-volume",
+      "description": "L3 (not inspected 2026-12-17)",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "times_seen": 1,
+      "last_notified": null,
+      "likelySeverity": "unknown"
     }
   },
   "generated_prs": [
@@ -2053,6 +2188,40 @@
       "pr_state": "merged",
       "pr_merged_at": "2026-12-16 15:43Z",
       "pr_merge_sha": "5be222cda9"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/dutchie-nexus",
+      "number": 5396,
+      "node_id": "PR_kwDOR_PUbs8AAAABXwG3aA",
+      "base": "develop",
+      "created_head_sha": "f6ac69a73c6be4bf6e7d2418c5311d7e896aa43d",
+      "run_id": "nexus-1797518399",
+      "gap_keys": [
+        "5329-patient-push-upload-clears-file"
+      ],
+      "pr_state": "merged",
+      "merge_intent": {
+        "head": "f6ac69a73c6be4bf6e7d2418c5311d7e896aa43d",
+        "at": "2026-12-17 15:24Z"
+      }
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/dutchie-nexus",
+      "number": 5397,
+      "node_id": "PR_kwDOR_PUbs8AAAABXwG9Pg",
+      "base": "develop",
+      "created_head_sha": "1b8c34a683306b31c361a320cb4e286f1046c856",
+      "run_id": "nexus-1797518399",
+      "gap_keys": [
+        "5266-integration-audit-grid-pager-sort"
+      ],
+      "pr_state": "merged",
+      "merge_intent": {
+        "head": "1b8c34a683306b31c361a320cb4e286f1046c856",
+        "at": "2026-12-17 15:24Z"
+      }
     }
   ]
 }
