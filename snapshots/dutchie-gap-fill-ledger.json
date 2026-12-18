@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "last_processed_ts": "1797419660.549589",
+ "last_processed_ts": "1797592383.754679",
  "entries": {
   "26931-apps/marketplace/src/components/product-card-v2/views/card-view.tsx": {
    "classification": "deferred-for-volume",
@@ -111,6 +111,54 @@
    "last_notified": "2026-12-16",
    "likelySeverity": "P3",
    "severityReasoning": "cosmetic spacing on CMS pages"
+  },
+  "27109-apps/armageddon/app/services/purchase_orders/operations/add_vendor.rb": {
+   "first_seen": "2026-12-18",
+   "times_seen": 1,
+   "last_notified": "2026-12-18",
+   "classification": "deferred-for-volume",
+   "description": "Dec17 report: no unit spec of its own (Low)",
+   "last_seen": "2026-12-18"
+  },
+  "27052-apps/armageddon/lib/tasks/backfill_purchase_order_retailer_edited_at.rake": {
+   "first_seen": "2026-12-18",
+   "times_seen": 1,
+   "last_notified": "2026-12-18",
+   "classification": "deferred-for-volume",
+   "description": "Dec17 report: rake wrapper, no spec (Low)",
+   "last_seen": "2026-12-18"
+  },
+  "27046-apps/marketplace/src/cms/components/{tile,video,location-list}.tsx + header/{mobile-menu,announcement-bar}.tsx": {
+   "first_seen": "2026-12-18",
+   "times_seen": 1,
+   "last_notified": "2026-12-18",
+   "classification": "deferred-for-volume",
+   "description": "Dec17 report: Corners radius tokens, per-component tests not updated (Low)",
+   "last_seen": "2026-12-18"
+  },
+  "26954-apps/marketplace/src/components/{categories-dropdown,menu-type-dropdown}/*.jsx + core-menu-header/nav-links.jsx": {
+   "first_seen": "2026-12-18",
+   "times_seen": 1,
+   "last_notified": "2026-12-18",
+   "classification": "deferred-for-volume",
+   "description": "Dec17 report: navBar theme wiring untested (Low)",
+   "last_seen": "2026-12-18"
+  },
+  "27017-kiosk-medical-verification-modal.tsx": {
+   "first_seen": "2026-12-18",
+   "times_seen": 1,
+   "last_notified": "2026-12-18",
+   "classification": "deferred-for-volume",
+   "description": "Dec17 report: modal changed w/o test; #27129 updated later (Low)",
+   "last_seen": "2026-12-18"
+  },
+  "27139-apps/admin voice-agent-detail.tsx + use-voice-agent.ts": {
+   "first_seen": "2026-12-18",
+   "times_seen": 1,
+   "last_notified": "2026-12-18",
+   "classification": "deferred-for-volume",
+   "description": "Dec17 stale risk: new update inputs untested (Admin Jest)",
+   "last_seen": "2026-12-18"
   }
  },
  "generated_prs": [
@@ -474,7 +522,8 @@
    "gap_keys": [
     "27139-voice-phone-routing-authz"
    ],
-   "pr_state": "open"
+   "pr_state": "closed",
+   "pr_blocker": "gap already covered; closed by agent"
   }
  ]
 }
