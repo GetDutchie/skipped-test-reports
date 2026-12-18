@@ -455,11 +455,13 @@
    "gap_keys": [
     "27198-persist-snapshot-cap"
    ],
-   "pr_state": "open",
+   "pr_state": "merged",
    "merge_intent": {
     "head": "7589cf25d136ccb2691f15beb6cb579a13f8b70e",
     "at": "2026-12-18 16:13Z"
-   }
+   },
+   "pr_merged_at": "2026-12-18T16:14:04Z",
+   "pr_merge_sha": "0a3893225c6426256cfb72c55b1dbcef461050f0"
   }
  ]
 }
