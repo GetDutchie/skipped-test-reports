@@ -417,7 +417,11 @@
    "gap_keys": [
     "27093-bfd-targeting-status"
    ],
-   "pr_state": "open"
+   "pr_state": "open",
+   "merge_intent": {
+    "head": "0e9ef64e36ee38d02f441977d704c9ba0e8657c2",
+    "at": "2026-12-18 16:11Z"
+   }
   },
   {
    "kind": "test",
