@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": "1797517213.602869",
+  "last_processed_ts": "1797604030.940339",
   "entries": {
     "1646-apps/nexus/src/pages/inventory/audits/audit-form-sheet.tsx": {
       "classification": "e2e-out-of-scope",
@@ -1771,6 +1771,54 @@
       "times_seen": 1,
       "last_notified": null,
       "likelySeverity": "unknown"
+    },
+    "5443-suro-dispatch-live-check-group": {
+      "classification": "needs-production-change",
+      "description": "HIGH: dispatch-time isReadOnlyNow missing in Grow Settings/API Queue bulk/Package Convert/Discount Save/Apex/Data Import/Pricing tiers (#5443,#5449,#5415,#5403,#4947,#5055,#5338)",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "times_seen": 1,
+      "last_notified": "2026-12-18",
+      "likelySeverity": "P2",
+      "severityReasoning": "revenue-adjacent writes during expired grant; scope single-location",
+      "blocker": "Production code lacks the live SURO check; a test asserting zero writes after grant expiry would fail",
+      "surfaced_bug": true,
+      "bugEvidence": "suspected"
+    },
+    "5316-build-scope-guide-analyst-edges": {
+      "classification": "needs-production-change",
+      "description": "CI build-scope.mjs ignores globals.css @source edges Analyst/Guide->Nexus; build-scope.test.ts expects only 3 edges",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "times_seen": 1,
+      "last_notified": "2026-12-18",
+      "likelySeverity": "P3",
+      "severityReasoning": "Guide/Analyst-only PR may skip host build; CI only",
+      "blocker": "A test asserting the edges would fail against build-scope.mjs; needs script change",
+      "surfaced_bug": true,
+      "bugEvidence": "suspected"
+    },
+    "5108-wurk-needsreview-empty-reason": {
+      "classification": "unclear",
+      "description": "WURK pairing: needsReview:true with empty reviewReason shows Confirmed",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "times_seen": 1,
+      "last_notified": "2026-12-18",
+      "likelySeverity": "P3",
+      "severityReasoning": "cosmetic status in single settings page",
+      "blocker": "Intended behavior undecided (policy)"
+    },
+    "5530-deferred-medium-low-2026-12-18": {
+      "classification": "deferred-for-volume",
+      "description": "Not inspected 2026-12-18: #5390 driver third-party revalidation, #5432 CSV virtualization, #5430 Create PO flow, #5362/#5458 Billing CTA chain, #5426 EditorChat recovery, #5498/#5502 Guide, #5403 test cart deep link, #5465/#5466 Studio, #5400 etc SURO submit group, fail-open PermissionRoute list, #5441/#5468/#5484/#5449 cultivation/audits",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "times_seen": 1,
+      "last_notified": "2026-12-18",
+      "likelySeverity": "unknown",
+      "severityReasoning": "not inspected",
+      "blocker": "Volume/time: only 2 PRs this run"
     }
   },
   "generated_prs": [
@@ -2234,11 +2282,13 @@
       "gap_keys": [
         "5156-looker-rows-per-table"
       ],
-      "pr_state": "pending_automerge",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "3b93a5162bf62134d04d097114ec94756fff74b0",
         "at": "2026-12-18 14:58Z"
-      }
+      },
+      "pr_merged_at": "2026-12-18 15:18Z",
+      "pr_merge_sha": "00b5e930cd"
     },
     {
       "kind": "test",
@@ -2251,11 +2301,13 @@
       "gap_keys": [
         "5220-campaign-host-loyalty-optin"
       ],
-      "pr_state": "pending_automerge",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "374743446c006b144238bf43f0249c34b19fbeca",
         "at": "2026-12-18 14:58Z"
-      }
+      },
+      "pr_merged_at": "2026-12-18 15:18Z",
+      "pr_merge_sha": "870c29718f"
     }
   ]
 }
