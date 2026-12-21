@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": "1797591836.250549",
+  "last_processed_ts": "1797851042.335709",
   "entries": {
     "1095-apps/gtm/pipeline/api/src/routes/pipeline/deals-reads.ts": {
       "classification": "unclear",
@@ -606,6 +606,22 @@
       "last_seen": "2026-12-15",
       "times_seen": 1,
       "last_notified": "2026-12-15T14:45:00Z"
+    },
+    "532-Dockerfile": {
+      "classification": "unclear",
+      "reason": "NODE_EXTRA_CA_CERTS (RDS CA bundle) added to image; runtime config, only a deploy catches it; no test seam",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "times_seen": 1,
+      "last_notified": "2026-12-21T14:40:00Z"
+    },
+    "532-alchemy/datadog/monitors.json": {
+      "classification": "unclear",
+      "reason": "Monitor config edit; AGENTS.md says no test asserts manifest/monitor values",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "times_seen": 1,
+      "last_notified": "2026-12-21T14:40:00Z"
     }
   },
   "generated_prs": [
@@ -1053,11 +1069,14 @@
       "gap_keys": [
         "554-api/src/cache.ts"
       ],
-      "pr_state": "pending_automerge",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "0a3170885bf6f374b5bb125f3eaeab79eac84d09",
         "at": "2026-12-21 14:19Z"
-      }
+      },
+      "pr_merged_at": "2026-12-21 14:33Z",
+      "pr_merge_sha": "3a89f25b15e1b28b8c580f946e2b134095b89ea6",
+      "enqueue_attempts": 1
     }
   ]
 }
