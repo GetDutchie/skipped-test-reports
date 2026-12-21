@@ -744,6 +744,32 @@
       "pr_state": "merged",
       "pr_merged_at": "2026-12-16T16:11:56Z",
       "pr_merge_sha": "adc1b12b20495b205252b85f0f41ca425f63f122"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/brands-portal",
+      "number": 1640,
+      "node_id": "PR_kwDOOW0iBc8AAAABYvVTGA",
+      "base": "main",
+      "created_head_sha": "1031d3abded2d41acd4bc3c34dc8d965d10955a0",
+      "run_id": "connect-gf-20261221T1532Z",
+      "gap_keys": [
+        "1637-use-select-entire-region.ts"
+      ],
+      "pr_state": "open"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/brands-portal",
+      "number": 1641,
+      "node_id": "PR_kwDOOW0iBc8AAAABYvVWTg",
+      "base": "main",
+      "created_head_sha": "523fe098e5007b47f5a615ec5b2df247dc145074",
+      "run_id": "connect-gf-20261221T1532Z",
+      "gap_keys": [
+        "1637-use-not-carried-retailer-preview.ts"
+      ],
+      "pr_state": "open"
     }
   ]
 }
