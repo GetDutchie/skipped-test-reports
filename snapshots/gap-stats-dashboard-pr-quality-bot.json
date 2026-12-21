@@ -12079,5 +12079,187 @@
       "src/ui/features/implementation-workspace/activity-label.ts"
     ],
     "fetchedAt": "2026-12-18T20:05:24.140Z"
+  },
+  "GetDutchie/brands-portal#1637": {
+    "title": "fix(promotions): allow child admins to create child-owned campaigns BRAND-4748",
+    "qualityComments": [
+      {
+        "path": "src/pages/promotions/hooks/use-campaign-brand-scope.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/promotions/hooks/use-campaign-brand-scope.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/promotions/wizard/index.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/promotions/wizard/retailers/use-lsp-filter-options.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/promotions/wizard/retailers/use-lsp-filter-options.test.tsx",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/pages/promotions/simple-wizard/api/build-create-discount-campaign-input.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/pages/promotions/campaign-brand-required-dialog.tsx",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "src/pages/promotions/campaign-brand-required-dialog.test.tsx",
+      "src/pages/promotions/campaign-brand-required-dialog.tsx",
+      "src/pages/promotions/hooks/use-campaign-brand-scope.test.ts",
+      "src/pages/promotions/hooks/use-campaign-brand-scope.ts",
+      "src/pages/promotions/simple-wizard/api/build-create-discount-campaign-input.test.ts",
+      "src/pages/promotions/simple-wizard/api/build-create-discount-campaign-input.ts",
+      "src/pages/promotions/simple-wizard/index.test.tsx",
+      "src/pages/promotions/simple-wizard/index.tsx",
+      "src/pages/promotions/simple-wizard/retailers/use-lsp-filter-options.test.tsx",
+      "src/pages/promotions/simple-wizard/retailers/use-lsp-filter-options.ts",
+      "src/pages/promotions/simple-wizard/retailers/use-not-carried-retailer-preview.ts",
+      "src/pages/promotions/simple-wizard/retailers/use-select-entire-region.ts",
+      "src/pages/promotions/wizard/build-create-discount-input.test.ts",
+      "src/pages/promotions/wizard/build-create-discount-input.ts",
+      "src/pages/promotions/wizard/index.test.tsx",
+      "src/pages/promotions/wizard/index.tsx",
+      "src/pages/promotions/wizard/retailers/use-lsp-filter-options.test.tsx",
+      "src/pages/promotions/wizard/retailers/use-lsp-filter-options.ts",
+      "src/pages/promotions/wizard/state/index.tsx"
+    ],
+    "fetchedAt": "2026-12-21T20:05:17.533Z"
+  },
+  "GetDutchie/alchemy-implementation#1008": {
+    "title": "eng: merge a stale-account project into the store's project during the nightly heal",
+    "qualityComments": [
+      {
+        "path": "src/workers/temporal/legacy-opportunity-reconciliation.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/account-drift-collision-resolution-pg.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/implementation-repository-pg.ts",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "docs/implementation/account-rekey-collision-resolution.md",
+      "src/__tests__/db/account-drift-collision-resolution.integration.test.ts",
+      "src/api/implementation-repository.ts",
+      "src/db/account-drift-collision-resolution-pg.ts",
+      "src/db/implementation-repository-pg.ts",
+      "src/workers/temporal/legacy-intake-run.ts",
+      "src/workers/temporal/legacy-opportunity-reconciliation.ts"
+    ],
+    "fetchedAt": "2026-12-21T20:05:19.928Z"
+  },
+  "GetDutchie/alchemy-implementation#1021": {
+    "title": "test: add reconciliation run test for account drift merge",
+    "qualityComments": [
+      {
+        "path": "src/__tests__/db/account-drift-rekey.integration.test.ts",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "src/__tests__/db/account-drift-rekey.integration.test.ts"
+    ],
+    "fetchedAt": "2026-12-21T20:05:20.807Z"
+  },
+  "GetDutchie/alchemy-implementation#1009": {
+    "title": "eng: place a store-level Mission Control project at the customer's one store with work",
+    "qualityComments": [
+      {
+        "path": "src/db/mission-control-native-backfill.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/mission-control-native-backfill.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/db/mission-control-native-backfill.integration.test.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/db/mission-control-native-backfill.ts",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "docs/implementation/mission-control-native-backfill.md",
+      "src/__tests__/db/mission-control-native-backfill.integration.test.ts",
+      "src/db/mission-control-native-backfill.ts",
+      "src/lib/mission-control-source-domain.ts"
+    ],
+    "fetchedAt": "2026-12-21T20:05:21.613Z"
+  },
+  "GetDutchie/alchemy-implementation#983": {
+    "title": "fix(ui): clean up Products row actions, tooltips, and single-product scope controls (FLUX-WP-7281)",
+    "qualityComments": [
+      {
+        "path": "src/ui/features/implementation-views/AccountProjectHierarchy.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/ui/features/implementation-views/ProjectWorkScope.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/ui/features/implementation-views/ProjectWorkScope.unit.test.tsx",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/__tests__/ui/features/implementation-views/AccountProjectHierarchy.unit.test.tsx",
+        "category": "Best practice"
+      }
+    ],
+    "changedPaths": [
+      "src/__tests__/ui/features/implementation-views/AccountDetail.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/AccountProjectHierarchy.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/ProjectWorkScope.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/UnifiedAccountsView.unit.test.tsx",
+      "src/ui/features/implementation-tour/tour-copy.ts",
+      "src/ui/features/implementation-views/AccountDetail.tsx",
+      "src/ui/features/implementation-views/AccountProjectHierarchy.tsx",
+      "src/ui/features/implementation-views/ProjectWorkScope.tsx"
+    ],
+    "fetchedAt": "2026-12-21T20:05:22.499Z"
+  },
+  "GetDutchie/alchemy-implementation#1022": {
+    "title": "eng: count intake store holds by cause and log each held line",
+    "qualityComments": [
+      {
+        "path": "src/__tests__/workers/temporal/legacy-opportunity-reconciliation.integration.test.ts",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "docs/temporal-schedules.md",
+      "src/__tests__/workers/temporal/legacy-intake-run.unit.test.ts",
+      "src/__tests__/workers/temporal/legacy-opportunity-reconciliation.integration.test.ts",
+      "src/workers/temporal/legacy-intake-run.ts",
+      "src/workers/temporal/legacy-opportunity-reconciliation.ts"
+    ],
+    "fetchedAt": "2026-12-21T20:05:23.238Z"
+  },
+  "GetDutchie/alchemy-implementation#1024": {
+    "title": "eng: recognise the Digital Signage milestone name from Mission Control",
+    "qualityComments": [],
+    "changedPaths": [
+      "src/__tests__/db/mission-control-native-backfill.integration.test.ts",
+      "src/__tests__/lib/mission-control-source-domain.unit.test.ts",
+      "src/lib/mission-control-source-domain.ts"
+    ],
+    "fetchedAt": "2026-12-21T20:05:23.921Z"
   }
 }
