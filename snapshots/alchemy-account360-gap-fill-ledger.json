@@ -1053,7 +1053,11 @@
       "gap_keys": [
         "554-api/src/cache.ts"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "0a3170885bf6f374b5bb125f3eaeab79eac84d09",
+        "at": "2026-12-21 14:19Z"
+      }
     }
   ]
 }
