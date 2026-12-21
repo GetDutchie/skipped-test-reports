@@ -563,7 +563,11 @@
         "27214-apps/armageddon/app/services/brand_assets/deactivate_others.rb",
         "27215-apps/armageddon/app/services/brand_assets/deactivate_others.rb"
       ],
-      "pr_state": "open"
+      "pr_state": "open",
+      "merge_intent": {
+        "head": "0a059e2f5990d3468cc2db29e634365abd6f6fdb",
+        "at": "2026-12-21 16:25Z"
+      }
     },
     {
       "kind": "test",
