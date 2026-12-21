@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": "1797592383.754679",
+  "last_processed_ts": "1797851664.320349",
   "entries": {
     "26931-apps/marketplace/src/components/product-card-v2/views/card-view.tsx": {
       "classification": "deferred-for-volume",
@@ -159,6 +159,17 @@
       "classification": "deferred-for-volume",
       "description": "Dec17 stale risk: new update inputs untested (Admin Jest)",
       "last_seen": "2026-12-18"
+    },
+    "27135-apps/marketplace/pages/kiosks/[cName]/pages/[...slug].tsx": {
+      "classification": "unclear",
+      "description": "new Next route file that only wraps KioskPagesLoader in a layout",
+      "blocker": "a test file under pages/ would become a route; wiring only, loader already tested",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "times_seen": 1,
+      "last_notified": "2026-12-21",
+      "likelySeverity": "P3",
+      "severityReasoning": "thin route wiring, flag-gated kiosk pages"
     }
   },
   "generated_prs": [
@@ -536,7 +547,8 @@
       "gap_keys": [
         "27240-apps/api/src/graphql/resolvers/brand-portal-v2/discount-campaigns/type.js"
       ],
-      "pr_state": "open"
+      "pr_state": "open",
+      "pr_blocker": "unrelated admin delivery-schedule Jest test (A7 special-hours) timing out in shard 3/6 after one rerun"
     },
     {
       "kind": "test",
@@ -549,7 +561,8 @@
       "gap_keys": [
         "27284-apps/marketplace/src/payments/components/cash-back-details/cash-back-details.tsx"
       ],
-      "pr_state": "open"
+      "pr_state": "open",
+      "pr_blocker": "unrelated admin delivery-schedule Jest test (A7 special-hours) timing out in shard 3/6 after one rerun"
     },
     {
       "kind": "test",
@@ -563,11 +576,13 @@
         "27214-apps/armageddon/app/services/brand_assets/deactivate_others.rb",
         "27215-apps/armageddon/app/services/brand_assets/deactivate_others.rb"
       ],
-      "pr_state": "open",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "0a059e2f5990d3468cc2db29e634365abd6f6fdb",
         "at": "2026-12-21 16:25Z"
-      }
+      },
+      "pr_merged_at": "2026-12-21 16:23Z",
+      "pr_merge_sha": "94edeaa97e08b6d1e9a3ac79eae899e77e5773f8"
     },
     {
       "kind": "test",
@@ -580,7 +595,8 @@
       "gap_keys": [
         "27013-apps/api/src/graphql/resolvers/collections/type.js"
       ],
-      "pr_state": "open"
+      "pr_state": "open",
+      "pr_blocker": "unrelated admin delivery-schedule Jest test (A7 special-hours) timing out in shard 3/6 after one rerun"
     }
   ]
 }
