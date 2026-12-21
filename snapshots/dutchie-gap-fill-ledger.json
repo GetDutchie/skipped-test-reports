@@ -537,6 +537,46 @@
         "27240-apps/api/src/graphql/resolvers/brand-portal-v2/discount-campaigns/type.js"
       ],
       "pr_state": "open"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/Dutchie",
+      "number": 27366,
+      "node_id": "PR_kwDOB_ZXY88AAAABYvFcgA",
+      "base": "develop",
+      "created_head_sha": "589b8b36c537d3e52126ef53daf3baa82cf3a386",
+      "run_id": "pida-20261221-1505",
+      "gap_keys": [
+        "27284-apps/marketplace/src/payments/components/cash-back-details/cash-back-details.tsx"
+      ],
+      "pr_state": "open"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/Dutchie",
+      "number": 27367,
+      "node_id": "PR_kwDOB_ZXY88AAAABYvFt5A",
+      "base": "develop",
+      "created_head_sha": "7d48ee7e7c34a4b41bcf3437d57ef015d7dd9e9a",
+      "run_id": "pida-20261221-1505",
+      "gap_keys": [
+        "27214-apps/armageddon/app/services/brand_assets/deactivate_others.rb",
+        "27215-apps/armageddon/app/services/brand_assets/deactivate_others.rb"
+      ],
+      "pr_state": "open"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/Dutchie",
+      "number": 27368,
+      "node_id": "PR_kwDOB_ZXY88AAAABYvF9DQ",
+      "base": "develop",
+      "created_head_sha": "7c8d74a6411a94aed0d280033936e900c24ba557",
+      "run_id": "pida-20261221-1505",
+      "gap_keys": [
+        "27013-apps/api/src/graphql/resolvers/collections/type.js"
+      ],
+      "pr_state": "open"
     }
   ]
 }
