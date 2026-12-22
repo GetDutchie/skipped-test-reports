@@ -547,8 +547,14 @@
       "gap_keys": [
         "27240-apps/api/src/graphql/resolvers/brand-portal-v2/discount-campaigns/type.js"
       ],
-      "pr_state": "open",
-      "pr_blocker": "unrelated admin delivery-schedule Jest test (A7 special-hours) timing out in shard 3/6 after one rerun"
+      "pr_state": "merged",
+      "pr_blocker": "unrelated admin delivery-schedule Jest test (A7 special-hours) timing out in shard 3/6 after one rerun",
+      "merge_intent": {
+        "head": "2c4b40b94e0ebef88457b477804892ef4c188e97",
+        "at": "2026-12-22T16:47Z"
+      },
+      "pr_merged_at": "2026-12-22T16:48Z",
+      "pr_merge_sha": "11abceaf6685aa4f409a2b77a83440ab2e09679c"
     },
     {
       "kind": "test",
@@ -561,8 +567,14 @@
       "gap_keys": [
         "27284-apps/marketplace/src/payments/components/cash-back-details/cash-back-details.tsx"
       ],
-      "pr_state": "open",
-      "pr_blocker": "unrelated admin delivery-schedule Jest test (A7 special-hours) timing out in shard 3/6 after one rerun"
+      "pr_state": "merged",
+      "pr_blocker": "unrelated admin delivery-schedule Jest test (A7 special-hours) timing out in shard 3/6 after one rerun",
+      "merge_intent": {
+        "head": "c81016da1356ab744f21636b568ae3316edaa2bc",
+        "at": "2026-12-22T16:47Z"
+      },
+      "pr_merged_at": "2026-12-22T16:48Z",
+      "pr_merge_sha": "938eee6a60d4b02dc56c5356a9ae4211ba22ce37"
     },
     {
       "kind": "test",
@@ -595,8 +607,14 @@
       "gap_keys": [
         "27013-apps/api/src/graphql/resolvers/collections/type.js"
       ],
-      "pr_state": "open",
-      "pr_blocker": "unrelated admin delivery-schedule Jest test (A7 special-hours) timing out in shard 3/6 after one rerun"
+      "pr_state": "merged",
+      "pr_blocker": "unrelated admin delivery-schedule Jest test (A7 special-hours) timing out in shard 3/6 after one rerun",
+      "merge_intent": {
+        "head": "592f03d18387b80b7f77c97677bcad2189d15369",
+        "at": "2026-12-22T16:48Z"
+      },
+      "pr_merged_at": "2026-12-22T16:48Z",
+      "pr_merge_sha": "09d6bfc9a4b732a383fdb496068ca22132e21339"
     },
     {
       "kind": "test",
