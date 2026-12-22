@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": "1797604030.940339",
+  "last_processed_ts": "1797948377.623579",
   "entries": {
     "1646-apps/nexus/src/pages/inventory/audits/audit-form-sheet.tsx": {
       "classification": "e2e-out-of-scope",
@@ -1819,6 +1819,26 @@
       "likelySeverity": "unknown",
       "severityReasoning": "not inspected",
       "blocker": "Volume/time: only 2 PRs this run"
+    },
+    "5702-record-editor-kits/audience/audience-form.tsx": {
+      "classification": "deferred-for-volume",
+      "description": "audience-form prop-thread showFieldDefinitions; heavy form harness, deferred",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "times_seen": 1,
+      "last_notified": "2026-12-22",
+      "likelySeverity": "P3",
+      "severityReasoning": "UI wiring; not inspected deeply"
+    },
+    "5588-api/inventory/serialized-id-reads.ts+use-id-entry.ts": {
+      "classification": "deferred-for-volume",
+      "description": "serialized-ID LD/query-gating hooks; complex, deferred uninspected for direct test",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "times_seen": 1,
+      "last_notified": "2026-12-22",
+      "likelySeverity": "P3",
+      "severityReasoning": "UI wiring; not inspected deeply"
     }
   },
   "generated_prs": [
@@ -2320,7 +2340,8 @@
       "gap_keys": [
         "5599-vccb-submit-transfer-modal"
       ],
-      "pr_state": "open"
+      "pr_state": "merged",
+      "pr_merged_at": "2026-12-22 15:18Z"
     },
     {
       "kind": "test",
@@ -2333,7 +2354,8 @@
       "gap_keys": [
         "5587-apex-trading-links"
       ],
-      "pr_state": "open"
+      "pr_state": "merged",
+      "pr_merged_at": "2026-12-22 15:18Z"
     }
   ]
 }
