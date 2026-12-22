@@ -1089,7 +1089,11 @@
       "gap_keys": [
         "560-delivery-source-persistence.ts"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "42064ad56f525aa213508955d2e0f1556dae92ce",
+        "at": "2026-12-22 14:47Z"
+      }
     },
     {
       "kind": "test",
@@ -1102,7 +1106,11 @@
       "gap_keys": [
         "561-renewal-query-access.ts"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "094ed17f94df776456430ac6864467ca5b7a9973",
+        "at": "2026-12-22 14:47Z"
+      }
     }
   ]
 }
