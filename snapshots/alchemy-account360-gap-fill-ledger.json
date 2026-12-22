@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": "1797851042.335709",
+  "last_processed_ts": "1797937456.205769",
   "entries": {
     "1095-apps/gtm/pipeline/api/src/routes/pipeline/deals-reads.ts": {
       "classification": "unclear",
@@ -622,6 +622,17 @@
       "last_seen": "2026-12-21",
       "times_seen": 1,
       "last_notified": "2026-12-21T14:40:00Z"
+    },
+    "565-package.json": {
+      "classification": "unclear",
+      "reason": "Platform kit deps bump (alchemy-core 7->8 etc.); no behavior to test, covered by existing suites + singleton gate",
+      "severity": "Low",
+      "entry_type": "gap",
+      "source_pr": 565,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "times_seen": 1,
+      "last_notified": "2026-12-22T15:00:00Z"
     }
   },
   "generated_prs": [
@@ -1089,11 +1100,14 @@
       "gap_keys": [
         "560-delivery-source-persistence.ts"
       ],
-      "pr_state": "pending_automerge",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "42064ad56f525aa213508955d2e0f1556dae92ce",
         "at": "2026-12-22 14:47Z"
-      }
+      },
+      "pr_merged_at": "2026-12-22 14:57Z",
+      "pr_merge_sha": "9f4152d",
+      "enqueue_attempts": 1
     },
     {
       "kind": "test",
@@ -1106,11 +1120,14 @@
       "gap_keys": [
         "561-renewal-query-access.ts"
       ],
-      "pr_state": "pending_automerge",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "094ed17f94df776456430ac6864467ca5b7a9973",
         "at": "2026-12-22 14:47Z"
-      }
+      },
+      "pr_merged_at": "2026-12-22 14:57Z",
+      "pr_merge_sha": "c80d928",
+      "enqueue_attempts": 1
     }
   ]
 }
