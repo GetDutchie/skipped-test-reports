@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": 1797593700.0,
+  "last_processed_ts": 1797852915.0,
   "entries": {
     "876-package.json": {
       "classification": "unclear",
@@ -55,17 +55,17 @@
       "classification": "unclear",
       "reason": "covered only via HomePresentation; no direct seam",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-21",
       "times_seen": 1,
-      "last_notified": "2026-12-14"
+      "last_notified": "2026-12-21"
     },
     "930-src/api/routes/milestone-progress-routes.ts": {
       "classification": "unclear",
       "reason": "authorizer extraction; route integration test covers it",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-21",
       "times_seen": 1,
-      "last_notified": "2026-12-14"
+      "last_notified": "2026-12-21"
     },
     "967-src/workers/temporal/legacy-opportunity-reconciliation.ts": {
       "classification": "unclear",
@@ -82,6 +82,13 @@
       "last_seen": "2026-12-18",
       "times_seen": 1,
       "last_notified": "2026-12-18"
+    },
+    "983-src/ui/features/implementation-tour/tour-copy.ts": {
+      "classification": "unclear",
+      "reason": "Tour sync test would pin copy text; brittle, and touching the tour sync test is out of scope",
+      "last_seen": "2026-12-21",
+      "times_seen": 1,
+      "last_notified": "2026-12-21"
     }
   },
   "generated_prs": [
@@ -365,6 +372,25 @@
       ],
       "pr_state": "open",
       "pr_blocker": "dutchie-reviewer COMMENTED only, label ask: manual merge required"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/alchemy-implementation",
+      "number": 1034,
+      "node_id": "PR_kwDOU9Z4R88AAAABYuGa3w",
+      "base": "main",
+      "created_head_sha": "be7e3764a0d81eebb9f68c4947ee3b45c439bea5",
+      "run_id": "impl-202612211421",
+      "gap_keys": [
+        "1008-src/workers/temporal/legacy-intake-run.ts"
+      ],
+      "pr_state": "merged",
+      "pr_merged_at": "2026-12-21 14:50Z",
+      "pr_merge_sha": "b9cc6fda11554814705feee57da4fcef07506d11",
+      "merge_intent": {
+        "head": "43014e1868f1f099ddada79b83e86e3df641a1c1",
+        "at": "2026-12-21 14:50Z"
+      }
     }
   ]
 }
