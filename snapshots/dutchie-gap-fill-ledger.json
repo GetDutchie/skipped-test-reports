@@ -597,6 +597,19 @@
       ],
       "pr_state": "open",
       "pr_blocker": "unrelated admin delivery-schedule Jest test (A7 special-hours) timing out in shard 3/6 after one rerun"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/Dutchie",
+      "number": 27461,
+      "node_id": "PR_kwDOB_ZXY88AAAABZGRWpA",
+      "base": "develop",
+      "created_head_sha": "225b1c6eea7777a0addcca24b073d4d37536010b",
+      "run_id": "run-20261222T150619-1792",
+      "gap_keys": [
+        "27385-apps/api/src/directives/rpc-directive/index.ts"
+      ],
+      "pr_state": "open"
     }
   ]
 }
