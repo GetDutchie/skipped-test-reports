@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": "1797851664.320349",
+  "last_processed_ts": "1797937948.085759",
   "entries": {
     "26931-apps/marketplace/src/components/product-card-v2/views/card-view.tsx": {
       "classification": "deferred-for-volume",
@@ -170,6 +170,17 @@
       "last_notified": "2026-12-21",
       "likelySeverity": "P3",
       "severityReasoning": "thin route wiring, flag-gated kiosk pages"
+    },
+    "27396-packages/graphql-schema/schema.graphql": {
+      "classification": "needs-production-change",
+      "description": "#27396 deletes searchPurchaseOrderVendors/createPurchaseOrderVendor GraphQL + their contract tests, 30 min after deprecation in #27395; no Approve Breaking Change label",
+      "blocker": "contract/rollout decision (breaking-change approval, Connect drain), not a test gap",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "times_seen": 1,
+      "last_notified": "2026-12-22",
+      "likelySeverity": "P1",
+      "severityReasoning": "removing live GraphQL fields before Connect drains would break vendor catalog flows with no workaround"
     }
   },
   "generated_prs": [
@@ -646,7 +657,8 @@
       "gap_keys": [
         "27393-apps/armageddon/app/models/purchase_order.rb"
       ],
-      "pr_state": "open"
+      "pr_state": "open",
+      "pr_blocker": "Armageddon Ruby CI RSpec 19/25 fails twice on unrelated spec/lib/data_migrators/unset_overrides_last_tracked_products_spec.rb (also fails locally on develop tip)"
     }
   ]
 }
