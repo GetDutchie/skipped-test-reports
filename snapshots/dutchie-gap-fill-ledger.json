@@ -609,7 +609,13 @@
       "gap_keys": [
         "27385-apps/api/src/directives/rpc-directive/index.ts"
       ],
-      "pr_state": "open"
+      "pr_state": "merged",
+      "merge_intent": {
+        "head": "225b1c6eea7777a0addcca24b073d4d37536010b",
+        "at": "2026-12-22T15:45Z"
+      },
+      "pr_merged_at": "2026-12-22T15:45Z",
+      "pr_merge_sha": "3824053cf5995c6bcce3d6e2148ddf4084258f9c"
     },
     {
       "kind": "test",
