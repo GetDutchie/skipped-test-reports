@@ -12842,5 +12842,85 @@
       "api/src/lib/mission-control-f3-tech-tasks-hydration.test.ts"
     ],
     "fetchedAt": "2026-12-22T20:05:38.932Z"
+  },
+  "GetDutchie/brands-portal#1649": {
+    "title": "feat(link desk): apply canonical subcategory and retailer description defaults BRAND-3943",
+    "qualityComments": [],
+    "changedPaths": [
+      "src/pages/link-desk/product-connect/add-to-catalog-workspace/index.test.tsx",
+      "src/pages/link-desk/product-connect/add-to-catalog-workspace/utils.test.ts",
+      "src/pages/link-desk/product-connect/add-to-catalog-workspace/utils.ts",
+      "src/pages/link-desk/product-connect/index.test.tsx",
+      "src/pages/link-desk/product-connect/utils.test.ts",
+      "src/pages/link-desk/product-connect/utils.ts",
+      "src/pages/link-desk/types.ts"
+    ],
+    "fetchedAt": "2026-12-23T20:06:11.851Z"
+  },
+  "GetDutchie/alchemy-implementation#1051": {
+    "title": "fix(intake): map Consumer Pulse onboarding SKU and ignore non-completing Legacy software SKUs (FLUX-WP-8018)",
+    "qualityComments": [],
+    "changedPaths": [
+      "src/__tests__/lib/human-product-names.unit.test.ts",
+      "src/__tests__/lib/legacy-product-golive.unit.test.ts",
+      "src/__tests__/lib/milestones/legacy-onboarding-classification.unit.test.ts",
+      "src/__tests__/lib/milestones/original15-supplied-playbooks-parity.unit.test.ts",
+      "src/__tests__/workers/temporal/legacy-opportunity-reconciliation.integration.test.ts",
+      "src/__tests__/workers/temporal/mint-project-wiring.integration.test.ts",
+      "src/lib/human-product-names.ts",
+      "src/lib/legacy-product-golive.ts",
+      "src/lib/milestones/milestone-library.ts",
+      "src/ui/features/implementation-workspace/human-product-names.ts"
+    ],
+    "fetchedAt": "2026-12-23T20:06:12.661Z"
+  },
+  "GetDutchie/alchemy-implementation#1063": {
+    "title": "fix(activity): accept UUIDv8 audit cursors and keep Previous enabled on error (FLUX-WP-8290)",
+    "qualityComments": [],
+    "changedPaths": [
+      "src/__tests__/api/routes/note-cursor.unit.test.ts",
+      "src/__tests__/ui/features/implementation-views/AccountDetail.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/AccountHistoryPage.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/AccountHistoryPager.unit.test.tsx",
+      "src/api/routes/implementation-route-context.ts",
+      "src/ui/features/account-preview/AccountNotesEditor.tsx",
+      "src/ui/features/implementation-views/AccountDetail.tsx",
+      "src/ui/features/implementation-views/AccountHistoryNavigation.tsx",
+      "src/ui/features/implementation-views/AccountHistoryPage.tsx"
+    ],
+    "fetchedAt": "2026-12-23T20:06:13.392Z"
+  },
+  "GetDutchie/alchemy-implementation#1066": {
+    "title": "fix(accounts): derive job transaction date from completed_at on completed jobs (HC-25 / FLUX-WP-8092)",
+    "qualityComments": [],
+    "changedPaths": [
+      "src/__tests__/api/routes/implementation-accounts-index.integration.test.ts",
+      "src/api/accounts-index-cache.ts",
+      "src/api/routes/implementation-account-routes.ts",
+      "src/ui/features/implementation-views/account-list-columns.ts"
+    ],
+    "fetchedAt": "2026-12-23T20:06:14.143Z"
+  },
+  "GetDutchie/alchemy-implementation#1049": {
+    "title": "feat(accounts): add most recent job transaction date column to account list view",
+    "qualityComments": [],
+    "changedPaths": [
+      "src/__tests__/api/accounts-index-cache.unit.test.ts",
+      "src/__tests__/api/routes/implementation-accounts-index.integration.test.ts",
+      "src/__tests__/helpers/ui/features/implementation-views/accounts-index-emulator.ts",
+      "src/__tests__/lib/implementation/account-index-query.unit.test.ts",
+      "src/__tests__/ui/features/implementation-views/AccountList.customizable-columns.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/UnifiedAccountsView.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/account-index-adapter.unit.test.ts",
+      "src/api/accounts-index-cache.ts",
+      "src/api/routes/implementation-account-routes.ts",
+      "src/lib/implementation/account-index-query.ts",
+      "src/ui/data-access/wire.gen.ts",
+      "src/ui/features/implementation-views/AccountList-model.ts",
+      "src/ui/features/implementation-views/AccountList.tsx",
+      "src/ui/features/implementation-views/account-index-adapter.ts",
+      "src/ui/features/implementation-views/account-list-columns.ts"
+    ],
+    "fetchedAt": "2026-12-23T20:06:14.887Z"
   }
 }
