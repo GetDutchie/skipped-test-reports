@@ -661,7 +661,7 @@
       "pr_blocker": "Armageddon Ruby CI RSpec 19/25 fails twice on unrelated spec/lib/data_migrators/unset_overrides_last_tracked_products_spec.rb (also fails locally on develop tip)",
       "merge_intent": {
         "head": "4c86313e3c8a127dd0ee635b4465dad48074014f",
-        "at": "2026-12-23 15:50Z"
+        "at": "2026-12-23 15:51Z"
       }
     }
   ]
