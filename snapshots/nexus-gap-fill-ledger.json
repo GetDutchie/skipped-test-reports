@@ -2443,7 +2443,11 @@
       "gap_keys": [
         "5760-po-preparing-pdf"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "d2dd150d819040534d8c880ce4bbb646610c706a",
+        "at": "2026-12-23 16:12Z"
+      }
     },
     {
       "kind": "test",
