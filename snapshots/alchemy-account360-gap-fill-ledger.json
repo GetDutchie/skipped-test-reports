@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": "1797937456.205769",
+  "last_processed_ts": "1798023821.158379",
   "entries": {
     "1095-apps/gtm/pipeline/api/src/routes/pipeline/deals-reads.ts": {
       "classification": "unclear",
@@ -309,7 +309,9 @@
       "first_seen": "2026-11-09",
       "last_seen": "2026-11-09",
       "times_seen": 1,
-      "last_notified": "2026-12-18T15:00:00Z"
+      "last_notified": "2026-12-18T15:00:00Z",
+      "resolved_at": "2026-12-23",
+      "resolution": "Fixed on main by #500 (1386c33): requestedAccountSfIds is now .max(20). Scratch probe on 5060f8b: a 2-id array parses."
     },
     "238-api/src/temporal/mission-control-ownership-worker.ts+hydration-worker.ts": {
       "classification": "unclear",
@@ -572,7 +574,7 @@
     },
     "433-api/src/routes/preferences.ts+playbook-contributions.ts+data/sf-users.ts+data/playbook.ts+lib/playbook-acting-user.ts": {
       "classification": "unclear",
-      "justification": "deferred: preferences, playbook-contributions, sf-users spans done (#478, #479); remaining: data/playbook.ts traceSql wrappers and lib/playbook-acting-user.ts principal-by-subject span",
+      "justification": "preferences, playbook-contributions, sf-users spans done (#478, #479); playbook-acting-user span was already covered by lib/outbound-client-spans.test.ts (#433 itself). Remaining: data/playbook.ts traceSql span names only, low value, same kind as the 412 entry.",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-08",
       "times_seen": 1,
@@ -589,7 +591,10 @@
       "last_notified": "2026-12-15T14:45:00Z",
       "surfaced_bug": true,
       "bugEvidence": "suspected",
-      "likely_severity": "N/A (forced-analogy: P3)"
+      "likely_severity": "N/A (forced-analogy: P3)",
+      "ticket_state": "obsolete",
+      "resolved_at": "2026-12-23",
+      "resolution": "Re-evaluated by reading 5060f8b: intelligence inputHash is only written, never compared, so a missing prompt version cannot cause stale serving. Cache age (24h/72h) drives regeneration; old rows are served past 72h only if regeneration is skipped or fails."
     },
     "477-package.json": {
       "classification": "unclear",
