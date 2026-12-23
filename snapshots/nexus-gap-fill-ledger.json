@@ -2390,7 +2390,7 @@
       "gap_keys": [
         "5490-recurring-schedule-save"
       ],
-      "pr_state": "queued",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "dcc3bd472cbfc22f5c92dc5689b8d79b13802f06",
         "at": "2026-12-23 16:12Z"
@@ -2398,7 +2398,9 @@
       "enqueue_attempts": 1,
       "last_added_event_id": "ATMQE_lADOR_PUbs8AAAABrmksPM8AAAAJaymNkA",
       "last_enqueued_at": "2026-12-23 16:12Z",
-      "queue_group_sha": "95988ed2365e2d878dade321cc9e8b81f9dbaa95"
+      "queue_group_sha": "95988ed2365e2d878dade321cc9e8b81f9dbaa95",
+      "pr_merged_at": "2026-12-23 16:24Z",
+      "pr_merge_sha": "95988ed2365e2d878dade321cc9e8b81f9dbaa95"
     },
     {
       "kind": "test",
