@@ -2418,7 +2418,8 @@
       },
       "enqueue_attempts": 1,
       "last_added_event_id": "ATMQE_lADOR_PUbs8AAAABrmk4es8AAAAJaynzkA",
-      "last_enqueued_at": "2026-12-23 16:12Z"
+      "last_enqueued_at": "2026-12-23 16:12Z",
+      "queue_group_sha": "0cccdf0d35b04af9edb5542b3281e81e4d968f5c"
     },
     {
       "kind": "test",
