@@ -2390,7 +2390,11 @@
       "gap_keys": [
         "5490-recurring-schedule-save"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "dcc3bd472cbfc22f5c92dc5689b8d79b13802f06",
+        "at": "2026-12-23 16:12Z"
+      }
     },
     {
       "kind": "test",
