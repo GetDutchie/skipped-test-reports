@@ -2443,11 +2443,14 @@
       "gap_keys": [
         "5760-po-preparing-pdf"
       ],
-      "pr_state": "pending_automerge",
+      "pr_state": "queued",
       "merge_intent": {
         "head": "d2dd150d819040534d8c880ce4bbb646610c706a",
         "at": "2026-12-23 16:12Z"
-      }
+      },
+      "enqueue_attempts": 1,
+      "last_added_event_id": "ATMQE_lADOR_PUbs8AAAABrmlXLs8AAAAJaypk7A",
+      "last_enqueued_at": "2026-12-23 16:12Z"
     },
     {
       "kind": "test",
