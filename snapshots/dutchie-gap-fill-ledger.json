@@ -704,6 +704,19 @@
         "26458-apps/armageddon/app/workers/(fetch_user_segments|get_bulk_statuses|finds_integration|integration_helpers|dpos_location_mapping_worker|batch_location_update).rb"
       ],
       "pr_state": "open"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/Dutchie",
+      "number": 27527,
+      "node_id": "PR_kwDOB_ZXY88AAAABZgGzGg",
+      "base": "develop",
+      "created_head_sha": "3ddaf1918958918c6f1314c86b69d0ba7951f1fd",
+      "run_id": "dutchie-gf-20261223-1506",
+      "gap_keys": [
+        "26458-apps/armageddon/app/workers/(fetch_user_segments|get_bulk_statuses|finds_integration|integration_helpers|dpos_location_mapping_worker|batch_location_update).rb"
+      ],
+      "pr_state": "open"
     }
   ]
 }
