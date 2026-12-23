@@ -2413,7 +2413,7 @@
       "gap_keys": [
         "5652-package-detail-cultivation-transfer"
       ],
-      "pr_state": "queued",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "59e1fb738f27f53240037ef14b9e3fc45d319352",
         "at": "2026-12-23 16:12Z"
@@ -2421,7 +2421,9 @@
       "enqueue_attempts": 1,
       "last_added_event_id": "ATMQE_lADOR_PUbs8AAAABrmk4es8AAAAJaynzkA",
       "last_enqueued_at": "2026-12-23 16:12Z",
-      "queue_group_sha": "0cccdf0d35b04af9edb5542b3281e81e4d968f5c"
+      "queue_group_sha": "0cccdf0d35b04af9edb5542b3281e81e4d968f5c",
+      "pr_merged_at": "2026-12-23 16:25Z",
+      "pr_merge_sha": "0cccdf0d35b04af9edb5542b3281e81e4d968f5c"
     },
     {
       "kind": "test",
