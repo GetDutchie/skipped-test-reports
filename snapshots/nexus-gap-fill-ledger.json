@@ -2410,7 +2410,11 @@
       "gap_keys": [
         "5652-package-detail-cultivation-transfer"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "59e1fb738f27f53240037ef14b9e3fc45d319352",
+        "at": "2026-12-23 16:12Z"
+      }
     },
     {
       "kind": "test",
