@@ -2410,11 +2410,14 @@
       "gap_keys": [
         "5652-package-detail-cultivation-transfer"
       ],
-      "pr_state": "pending_automerge",
+      "pr_state": "queued",
       "merge_intent": {
         "head": "59e1fb738f27f53240037ef14b9e3fc45d319352",
         "at": "2026-12-23 16:12Z"
-      }
+      },
+      "enqueue_attempts": 1,
+      "last_added_event_id": "ATMQE_lADOR_PUbs8AAAABrmk4es8AAAAJaynzkA",
+      "last_enqueued_at": "2026-12-23 16:12Z"
     },
     {
       "kind": "test",
