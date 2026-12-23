@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": "1797938100.0",
+  "last_processed_ts": "1798025810.0",
   "entries": {
     "876-package.json": {
       "classification": "unclear",
@@ -430,7 +430,8 @@
       "gap_keys": [
         "1063-src/ui/features/account-preview/AccountNotesEditor.tsx"
       ],
-      "pr_state": "open"
+      "pr_state": "open",
+      "pr_blocker": "approved by dutchie-reviewer-agent[bot]; Part 5 trusts dutchie-reviewer[bot] for this repo: manual merge required"
     }
   ]
 }
