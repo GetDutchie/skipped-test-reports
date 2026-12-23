@@ -1839,6 +1839,28 @@
       "last_notified": "2026-12-22",
       "likelySeverity": "P3",
       "severityReasoning": "UI wiring; not inspected deeply"
+    },
+    "5490-apps/nexus/src/pages/marketing/workflows/builder/node-config-sidebar.tsx": {
+      "classification": "needs-production-change",
+      "description": "Workflow email 'Save design' button has no read-only super user check",
+      "blocker": "node-config-sidebar.tsx never reads useSuperUserReadOnly; the control and handler need a production guard",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "times_seen": 1,
+      "last_notified": null,
+      "likelySeverity": "P3",
+      "severityReasoning": "Only internal read-only super users are affected and no critical function breaks (bordering P2, since a customer's email template can be changed)",
+      "surfaced_bug": true,
+      "bugEvidence": "confirmed",
+      "ticket_state": "filed",
+      "jira_key": "NEXUS-1622",
+      "jira_url": "https://dutchie.atlassian.net/browse/NEXUS-1622",
+      "ticket_filed_at": "2026-12-23",
+      "repro_sha": "ff5ffcdedd916d3928f7eb6c1135e2257257a8d3",
+      "repro_test": "scratch test beside node-config-sidebar.test.tsx \u203a blocks Save design for a read-only super user (not committed)",
+      "repro_output": "AssertionError: expected \"vi.fn()\" to not be called at all, but actually been called 1 times",
+      "ticket_fingerprint": "nexus-5490-4a666222bf",
+      "wp_state": "creating"
     }
   },
   "generated_prs": [
