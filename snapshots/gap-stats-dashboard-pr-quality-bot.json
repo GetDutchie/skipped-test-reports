@@ -12261,5 +12261,586 @@
       "src/lib/mission-control-source-domain.ts"
     ],
     "fetchedAt": "2026-12-21T20:05:23.921Z"
+  },
+  "GetDutchie/brands-portal#1606": {
+    "title": "feat(naming): pack size & category formats, subcategory dedupe, complete real-strain examples, and Dosage label BRAND-4277",
+    "qualityComments": [
+      {
+        "path": "src/pages/catalog/naming/use-brand-naming-rules.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/catalog/naming/category-rule-editor.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/catalog/naming/category-rule-editor.test.tsx",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/pages/catalog/naming/category-rule-editor.test.tsx",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/pages/catalog/naming/engine/engine.test.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/catalog/naming/engine/engine.test.ts",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/pages/catalog/naming/engine/blocks.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/catalog/naming/engine/render-name.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/catalog/naming/category-rule-editor.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/catalog/naming/engine/engine.test.ts",
+        "category": "Best practice"
+      }
+    ],
+    "changedPaths": [
+      "src/api/operations/mutations/brand-naming-rules.gql",
+      "src/api/operations/queries/brand-naming-rules.gql",
+      "src/pages/catalog/naming/block-editor.test.tsx",
+      "src/pages/catalog/naming/category-rule-editor.test.tsx",
+      "src/pages/catalog/naming/category-rule-editor.tsx",
+      "src/pages/catalog/naming/engine/blocks.ts",
+      "src/pages/catalog/naming/engine/engine.test.ts",
+      "src/pages/catalog/naming/engine/naming-fixtures.json",
+      "src/pages/catalog/naming/engine/render-name.ts",
+      "src/pages/catalog/naming/engine/samples.ts",
+      "src/pages/catalog/naming/engine/validate-rule.ts",
+      "src/pages/catalog/naming/manage-naming-page.test.tsx",
+      "src/pages/catalog/naming/naming-guidance.ts",
+      "src/pages/catalog/naming/sortable-block-chip.tsx",
+      "src/pages/catalog/naming/styled.ts",
+      "src/pages/catalog/naming/use-brand-naming-rules.ts"
+    ],
+    "fetchedAt": "2026-12-22T20:05:28.246Z"
+  },
+  "GetDutchie/brands-portal#1554": {
+    "title": "feat: Manage Naming page, block editor, and product Dutchie name BRAND-4279",
+    "qualityComments": [
+      {
+        "path": "src/pages/catalog/naming/use-brand-naming-rules.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/catalog/naming/category-rule-editor.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/catalog/naming/manage-naming-page.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/services/launch-darkly/use-is-product-naming-rules-enabled.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/routes/links.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/catalog/naming/block-editor.test.tsx",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/pages/catalog/naming/manage-naming-page.test.tsx",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/pages/catalog/product-details/components/fields/dutchie-name-row.test.tsx",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/pages/catalog/product-details/components/fields/dutchie-name-row.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/catalog/naming/use-naming-navigation-guard.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/catalog/naming/category-rule-editor.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/pages/catalog/naming/manage-naming-page.tsx",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "src/App.tsx",
+      "src/api/operations/mutations/brand-naming-rules.gql",
+      "src/api/operations/queries/brand-naming-rules.gql",
+      "src/components/brand-picker.test.tsx",
+      "src/components/brand-picker.tsx",
+      "src/pages/catalog/naming/block-editor.test.tsx",
+      "src/pages/catalog/naming/block-editor.tsx",
+      "src/pages/catalog/naming/catalog-naming-route-guard.test.tsx",
+      "src/pages/catalog/naming/catalog-naming-route-guard.tsx",
+      "src/pages/catalog/naming/category-rule-editor.test.tsx",
+      "src/pages/catalog/naming/category-rule-editor.tsx",
+      "src/pages/catalog/naming/manage-naming-page.test.tsx",
+      "src/pages/catalog/naming/manage-naming-page.tsx",
+      "src/pages/catalog/naming/naming-guidance-tooltip.tsx",
+      "src/pages/catalog/naming/naming-guidance.ts",
+      "src/pages/catalog/naming/sortable-block-chip.tsx",
+      "src/pages/catalog/naming/styled.ts",
+      "src/pages/catalog/naming/use-brand-naming-rules.test.ts",
+      "src/pages/catalog/naming/use-brand-naming-rules.ts",
+      "src/pages/catalog/naming/use-naming-navigation-guard.test.ts",
+      "src/pages/catalog/naming/use-naming-navigation-guard.ts",
+      "src/pages/catalog/product-details/components/fields/dutchie-name-row.test.tsx",
+      "src/pages/catalog/product-details/components/fields/dutchie-name-row.tsx",
+      "src/pages/catalog/product-details/components/fields/name-field.tsx",
+      "src/pages/catalog/product-details/components/fields/strain-name-field.tsx",
+      "src/pages/catalog/product-details/components/fields/styled.ts",
+      "src/routes/index.ts",
+      "src/routes/links.test.ts",
+      "src/routes/links.ts",
+      "src/services/launch-darkly/use-is-product-naming-rules-enabled.test.ts",
+      "src/services/launch-darkly/use-is-product-naming-rules-enabled.ts",
+      "src/shell/index.tsx"
+    ],
+    "fetchedAt": "2026-12-22T20:05:29.075Z"
+  },
+  "GetDutchie/alchemy-account-360#565": {
+    "title": "chore(deps): move the platform kit to the template's scaffold versions",
+    "qualityComments": [],
+    "changedPaths": [
+      ".github/workflows/ci.yml",
+      "api/src/index.ts",
+      "api/src/routes/competitors.test.ts",
+      "api/src/routes/competitors.ts",
+      "package-lock.json",
+      "package.json"
+    ],
+    "fetchedAt": "2026-12-22T20:05:29.862Z"
+  },
+  "GetDutchie/alchemy-account-360#574": {
+    "title": "Admit Alchemist to stable callers",
+    "qualityComments": [],
+    "changedPaths": [
+      "alchemy/stable.yaml"
+    ],
+    "fetchedAt": "2026-12-22T20:05:30.478Z"
+  },
+  "GetDutchie/alchemy-account-360#562": {
+    "title": "chore(operations): realign alerting to gtm-platform-alerts in sandbox",
+    "qualityComments": [],
+    "changedPaths": [
+      "alchemy/sandbox.yaml"
+    ],
+    "fetchedAt": "2026-12-22T20:05:31.233Z"
+  },
+  "GetDutchie/alchemy-account-360#566": {
+    "title": "perf(pipeline): bound opportunity stats fetching with call-wide budget",
+    "qualityComments": [],
+    "changedPaths": [
+      "api/src/lib/pipeline-client-outcomes.spans.test.ts",
+      "api/src/lib/pipeline-opportunities-client.test.ts",
+      "api/src/lib/pipeline-opportunities-client.ts",
+      "api/src/routes/accounts.ts",
+      "docs/observability.md"
+    ],
+    "fetchedAt": "2026-12-22T20:05:32.295Z"
+  },
+  "GetDutchie/alchemy-account-360#560": {
+    "title": "fix(delivery): capture Legacy CPQ order links and refresh unchanged rows FLUX-WP-7800",
+    "qualityComments": [
+      {
+        "path": "api/src/sfdc/legacy-intake-projection-backfill.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "api/src/lib/delivery-source-cpq.test.ts",
+        "category": "Best practice"
+      }
+    ],
+    "changedPaths": [
+      "api/src/data/implementation-intake.physical-owner.live.test.ts",
+      "api/src/lib/delivery-source-cpq.test.ts",
+      "api/src/lib/delivery-source-reader.ts",
+      "api/src/sfdc/delivery-source-cpq.live.test.ts",
+      "api/src/sfdc/delivery-source-persistence.ts",
+      "api/src/sfdc/legacy-intake-projection-backfill.test.ts",
+      "api/src/sfdc/legacy-intake-projection-backfill.ts",
+      "docs/for-consumers.md",
+      "docs/temporal-worker.md"
+    ],
+    "fetchedAt": "2026-12-22T20:05:33.054Z"
+  },
+  "GetDutchie/alchemy-account-360#546": {
+    "title": "fix(account-360): stop querying the Precursive board type",
+    "qualityComments": [],
+    "changedPaths": [
+      "api/src/data/implementation-intake.test.ts",
+      "api/src/data/implementation-intake.ts",
+      "api/src/lib/delivery-source-reader.test.ts",
+      "api/src/lib/delivery-source-reader.ts",
+      "api/src/sfdc/delivery-source-persistence.test.ts",
+      "api/src/sfdc/delivery-source-persistence.ts",
+      "api/src/sfdc/legacy-intake-hydration.test.ts",
+      "docs/for-consumers.md",
+      "tools/testing/run-mint-producer-contract.mts"
+    ],
+    "fetchedAt": "2026-12-22T20:05:33.663Z"
+  },
+  "GetDutchie/alchemy-implementation#1004": {
+    "title": "feat(ui): add product-level Client Urgency controls, filters, sorting, and activity display (FLUX-WP-6899)",
+    "qualityComments": [
+      {
+        "path": "src/ui/features/implementation-workspace/ClientUrgencyControl.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/ui/features/implementation-views/AccountProjectHierarchy.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/ui/features/implementation-views/AccountDetail.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/ui/features/implementation-workspace/ClientUrgencyControl.unit.test.tsx",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/__tests__/ui/features/implementation-views/ClientUrgencyViews.unit.test.tsx",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/__tests__/ui/features/implementation-views/ClientUrgencyViews.unit.test.tsx",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/ui/data-access/implementation-workspace.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/__tests__/ui/features/implementation-views/ClientUrgencyViews.unit.test.tsx",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/ui/features/implementation-workspace/ClientUrgencyControl.unit.test.tsx",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/ui/features/implementation-views/AccountProjectHierarchy.tsx",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "src/__tests__/ui/features/implementation-views/AccountDetail.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/ClientUrgencyViews.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/UnifiedAccountWork.action-safety.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/account-project-table-model.unit.test.ts",
+      "src/__tests__/ui/features/implementation-workspace/ClientUrgencyControl.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-workspace/latest-activity-coverage.unit.test.ts",
+      "src/lib/business-activity-search.ts",
+      "src/ui/features/implementation-tour/tour-copy.ts",
+      "src/ui/features/implementation-tour/tour-engine.ts",
+      "src/ui/features/implementation-views/AccountDetail.tsx",
+      "src/ui/features/implementation-views/AccountProjectHierarchy.tsx",
+      "src/ui/features/implementation-views/ProjectWorkScope.tsx",
+      "src/ui/features/implementation-views/UnifiedAccountWork.tsx",
+      "src/ui/features/implementation-views/account-project-table-model.ts",
+      "src/ui/features/implementation-workspace/ClientUrgencyControl.tsx",
+      "src/ui/features/implementation-workspace/activity-label.ts",
+      "src/ui/features/implementation-workspace/tooltip-copy.ts",
+      "src/ui/features/implementation-workspace/types.ts",
+      "src/ui/features/sample-test/sampleTestDataset.ts",
+      "src/ui/features/semantic-badges/badge-colors.ts",
+      "src/ui/implementation-preview-adapter.ts",
+      "src/ui/index.css"
+    ],
+    "fetchedAt": "2026-12-22T20:05:34.408Z"
+  },
+  "GetDutchie/alchemy-implementation#1052": {
+    "title": "Admit Alchemist to stable callers",
+    "qualityComments": [],
+    "changedPaths": [
+      "alchemy/stable.yaml",
+      "docs/pay-by-bank-coo.md"
+    ],
+    "fetchedAt": "2026-12-22T20:05:35.116Z"
+  },
+  "GetDutchie/alchemy-implementation#926": {
+    "title": "Add Account Detail platform links and copyable Ecomm UUIDs",
+    "qualityComments": [
+      {
+        "path": "src/ui/features/implementation-views/AccountList-model.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/ui/features/implementation-views/account-overview-model.ts",
+        "category": "Pyramid"
+      },
+      {
+        "path": "src/ui/implementation-preview-adapter.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/ui/features/implementation-views/CopyableIdentifier.unit.test.tsx",
+        "category": "Best practice"
+      },
+      {
+        "path": "src/ui/features/implementation-views/location-platform-links.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/ui/features/implementation-views/AccountList-model.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/__tests__/ui/features/implementation-views/account-overview-model.unit.test.ts",
+        "category": "Best practice"
+      }
+    ],
+    "changedPaths": [
+      "src/__tests__/api/routes/implementation-routes.jobs-inventory.integration.test.ts",
+      "src/__tests__/api/routes/intake-raw-pos.integration.test.ts",
+      "src/__tests__/integrations/account-360/account-360-raw-pos.unit.test.ts",
+      "src/__tests__/ui/features/implementation-tour/tour-app-sync.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/AccountDetail.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/AccountList-model.unit.test.ts",
+      "src/__tests__/ui/features/implementation-views/CopyableIdentifier.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/UnifiedAccountsView.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/account-geography.unit.test.ts",
+      "src/__tests__/ui/features/implementation-views/account-overview-model.unit.test.ts",
+      "src/__tests__/ui/features/implementation-views/location-platform-links.unit.test.ts",
+      "src/__tests__/ui/features/implementation-views/location-source-facts.unit.test.ts",
+      "src/__tests__/ui/implementation-preview-adapter.unit.test.ts",
+      "src/api/implementation-domain.ts",
+      "src/api/routes/implementation-route-context.ts",
+      "src/api/routes/intake-coverage-routes.ts",
+      "src/integrations/account-360/account-360-reader.ts",
+      "src/integrations/account-360/internal-clients.ts",
+      "src/ui/data-access/wire.gen.ts",
+      "src/ui/features/implementation-tour/tour-copy.ts",
+      "src/ui/features/implementation-views/AccountDetail.tsx",
+      "src/ui/features/implementation-views/AccountList-model.ts",
+      "src/ui/features/implementation-views/AccountList.tsx",
+      "src/ui/features/implementation-views/AccountProjectHierarchy.tsx",
+      "src/ui/features/implementation-views/CopyableIdentifier.tsx",
+      "src/ui/features/implementation-views/LocationPlatformAccess.tsx",
+      "src/ui/features/implementation-views/account-geography.ts",
+      "src/ui/features/implementation-views/account-overview-model.ts",
+      "src/ui/features/implementation-views/location-platform-links.ts",
+      "src/ui/features/implementation-views/location-source-facts.ts",
+      "src/ui/features/sample-test/sampleTestDataset.ts",
+      "src/ui/implementation-preview-adapter.ts",
+      "src/ui/index.css"
+    ],
+    "fetchedAt": "2026-12-22T20:05:35.933Z"
+  },
+  "GetDutchie/alchemy-implementation#1027": {
+    "title": "feat(ui): expanded Hold & Unresponsive display, badges, filters & activity labels (FLUX-WP-6898)",
+    "qualityComments": [],
+    "changedPaths": [
+      "src/__tests__/ui/features/account-preview/scoped-bulk-controls.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-home/HomeWorkTable.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-home/home-model.unit.test.ts",
+      "src/__tests__/ui/features/implementation-views/AccountDetail.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/AccountList.customizable-columns.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/AccountProjectHierarchy.hold-actions.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/ProjectWorkScope.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/WorkspaceListRows.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/hold-display-filters.unit.test.ts",
+      "src/__tests__/ui/features/implementation-views/project-status-filter.unit.test.ts",
+      "src/__tests__/ui/features/implementation-views/selected-project-breakdowns.unit.test.ts",
+      "src/__tests__/ui/features/implementation-views/selected-project-state.unit.test.ts",
+      "src/__tests__/ui/features/implementation-views/workspace-list-facts.unit.test.ts",
+      "src/__tests__/ui/features/implementation-workspace/latest-activity-coverage.unit.test.ts",
+      "src/ui/features/account-preview/AccountActions.tsx",
+      "src/ui/features/account-preview/hold-reasons.ts",
+      "src/ui/features/account-preview/sampleAdapter.ts",
+      "src/ui/features/implementation-home/HomeWorkTable.tsx",
+      "src/ui/features/implementation-home/home-model.ts",
+      "src/ui/features/implementation-views/AccountDetail.tsx",
+      "src/ui/features/implementation-views/AccountList.tsx",
+      "src/ui/features/implementation-views/AccountProjectHierarchy.tsx",
+      "src/ui/features/implementation-views/ProjectWorkScope.tsx",
+      "src/ui/features/implementation-views/WorkspaceListRows.tsx",
+      "src/ui/features/implementation-views/project-status-filter.ts",
+      "src/ui/features/implementation-views/project-table-presentation.ts",
+      "src/ui/features/implementation-views/selected-project-breakdowns.ts",
+      "src/ui/features/implementation-views/selected-project-state.ts",
+      "src/ui/features/implementation-views/workspace-list-facts.ts",
+      "src/ui/features/implementation-workspace/activity-label.ts",
+      "src/ui/features/implementation-workspace/types.ts",
+      "src/ui/features/sample-test/sampleTestDataset.ts",
+      "src/ui/features/semantic-badges/badge-colors.ts"
+    ],
+    "fetchedAt": "2026-12-22T20:05:36.746Z"
+  },
+  "GetDutchie/alchemy-implementation#1028": {
+    "title": "feat(ui): expanded Hold & Unresponsive write pickers, receipt checks & Guided Tour (FLUX-WP-6898)",
+    "qualityComments": [],
+    "changedPaths": [
+      "src/__tests__/ui/ImplementationShowcase.real.unit.test.tsx",
+      "src/__tests__/ui/ImplementationShowcase.unit.test.tsx",
+      "src/__tests__/ui/data-access/mutation-feedback.network.unit.test.tsx",
+      "src/__tests__/ui/data-access/notes-mutations.network.unit.test.tsx",
+      "src/__tests__/ui/features/account-preview/responsive-context.unit.test.tsx",
+      "src/__tests__/ui/features/account-preview/scoped-bulk-controls.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-home/HomeView.ManagerAssignmentEntry.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-home/HomeView.network.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-tour/ImplementationTour.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-tour/TourScopePractice.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-tour/tour-app-sync.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/AccountInlineEdit.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/AccountProjectHierarchy.hold-actions.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/AccountProjectHierarchy.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/UnifiedAccountWork.action-safety.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/UnifiedAccountWork.family.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/UnifiedAccountWork.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/hold-receipts-ui.unit.test.ts",
+      "src/__tests__/ui/features/implementation-workspace/RunwayPanel.unit.test.tsx",
+      "src/__tests__/ui/features/mutation-feedback-surfaces.unit.test.tsx",
+      "src/ui/ImplementationShowcase.tsx",
+      "src/ui/data-access/implementation-workspace.ts",
+      "src/ui/data-access/mutation-summaries.ts",
+      "src/ui/features/account-preview/AccountActions.tsx",
+      "src/ui/features/account-preview/AccountPreviewPanel.tsx",
+      "src/ui/features/account-preview/HoldReasonSelect.tsx",
+      "src/ui/features/implementation-tour/ImplementationTourController.tsx",
+      "src/ui/features/implementation-tour/TourScopePractice.tsx",
+      "src/ui/features/implementation-tour/tour-copy.ts",
+      "src/ui/features/implementation-tour/tour-engine.ts",
+      "src/ui/features/implementation-tour/tour-types.ts",
+      "src/ui/features/implementation-views/AccountInlineEdit.tsx",
+      "src/ui/features/implementation-views/AccountProjectHierarchy.tsx",
+      "src/ui/features/implementation-views/UnifiedAccountWork.tsx",
+      "src/ui/features/implementation-views/account-work-outcomes.ts",
+      "src/ui/features/implementation-workspace/RunwayPanel.tsx"
+    ],
+    "fetchedAt": "2026-12-22T20:05:37.452Z"
+  },
+  "GetDutchie/alchemy-implementation#518": {
+    "title": "refactor: move sources into the template layout",
+    "qualityComments": [
+      {
+        "path": "vitest.live.config.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "scripts/private-playbook-client-guard.ts",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "AGENTS.md",
+      "Dockerfile",
+      "README.md",
+      "api/src/app.test.ts",
+      "api/src/auth-surface.test.ts",
+      "api/src/authz/canonical-grants.test.ts",
+      "api/src/authz/catalog.test.ts",
+      "api/src/authz/identity-resolve.test.ts",
+      "api/src/authz/shadow-compare.test.ts",
+      "api/src/bootstrap-authorization.test.ts",
+      "api/src/bootstrap-real-policy-fga.test.ts",
+      "api/src/bootstrap.test.ts",
+      "api/src/internal-surface.test.ts",
+      "api/src/lib/account-360-account-owner.test.ts",
+      "api/src/lib/account-360-account-website.test.ts",
+      "api/src/lib/account-360-exact-references.test.ts",
+      "api/src/lib/account-360-insight-projection.sdk-regression.test.ts",
+      "api/src/lib/account-360-insight-projection.validation.test.ts",
+      "api/src/lib/account-360-linked-dates.test.ts",
+      "api/src/lib/account-360-location-context.test.ts",
+      "api/src/lib/account-360-location-contract.test.ts",
+      "api/src/lib/account-360-opportunity-owner.test.ts",
+      "api/src/lib/account-360-query-budget.test.ts",
+      "api/src/lib/account-360-query-integrity.test.ts",
+      "api/src/lib/account-360-raw-pos.test.ts",
+      "api/src/lib/account-360-reader-policy.test.ts",
+      "api/src/lib/account-360-reader.test.ts",
+      "api/src/lib/account-360-source-address.test.ts",
+      "api/src/lib/approved-playbook-content/index.ts",
+      "api/src/lib/assignment-parent-capability.live.test.ts",
+      "api/src/lib/assignment-persistence.live.test.ts",
+      "api/src/lib/assignment-principal-names.test.ts",
+      "api/src/lib/assignment-replacement-contract.test.ts",
+      "api/src/lib/assignment-replacement-repository-pg.live.test.ts",
+      "api/src/lib/assignment-replacement-repository-pg.test.ts",
+      "api/src/lib/authorization-policy.test.ts",
+      "api/src/lib/confluence-import/types.ts",
+      "api/src/lib/confluence-reprocess/manifest.test.ts",
+      "api/src/lib/confluence-reprocess/plan.test.ts",
+      "api/src/lib/csat-go-live-requirements.test.ts",
+      "api/src/lib/csat-send-attempt-safety.live.test.ts",
+      "api/src/lib/email-template-repository-pg.live.test.ts",
+      "api/src/lib/email-templates.test.ts",
+      "api/src/lib/fresh-playbook-data-migration.live.test.ts",
+      "api/src/lib/greenpath-f3-account-catalog.test.ts",
+      "api/src/lib/human-product-names.test.ts",
+      "api/src/lib/implementation-batch-dates.live.test.ts",
+      "api/src/lib/implementation-batch-fad.live.test.ts",
+      "api/src/lib/implementation-bulk-contract.test.ts",
+      "api/src/lib/implementation-capabilities.test.ts",
+      "api/src/lib/implementation-domain.test.ts",
+      "api/src/lib/implementation-fad-confidence.live.test.ts",
+      "api/src/lib/implementation-instance-projection-identity.test.ts",
+      "api/src/lib/implementation-instance-repository-pg.live.test.ts",
+      "api/src/lib/implementation-instance-repository-pg.test.ts",
+      "api/src/lib/implementation-notes-scopes.live.test.ts",
+      "api/src/lib/implementation-progress-repository-pg.activity.live.test.ts",
+      "api/src/lib/implementation-progress-repository-pg.bulk.live.test.ts",
+      "api/src/lib/implementation-progress-repository-pg.runtime-role.live.test.ts",
+      "api/src/lib/implementation-progress-repository-pg.same-project.live.test.ts",
+      "api/src/lib/implementation-progress-repository-pg.test.ts",
+      "api/src/lib/implementation-repository-pg.live.test.ts",
+      "api/src/lib/implementation-repository-pg.test.ts",
+      "api/src/lib/implementation-repository-pg.unknown-ids.live.test.ts",
+      "api/src/lib/implementation-single-fad.live.test.ts",
+      "api/src/lib/implementation-tech-tasks-bulk-pg.live.test.ts",
+      "api/src/lib/implementation-tech-tasks-pg.live.test.ts",
+      "api/src/lib/insights-refresh-throttle.live.test.ts",
+      "api/src/lib/insights/fence-untrusted.test.ts",
+      "api/src/lib/insights/providers/account360-facts.live.test.ts",
+      "api/src/lib/insights/providers/account360-facts.test.ts",
+      "api/src/lib/insights/providers/account360-intelligence.test.ts",
+      "api/src/lib/insights/providers/implementation-brief-cache.live.test.ts",
+      "api/src/lib/insights/providers/implementation-brief-corpus-proof.test.ts",
+      "api/src/lib/insights/providers/implementation-brief.claims.live.test.ts",
+      "api/src/lib/insights/providers/implementation-brief.corpus-caps.live.test.ts",
+      "api/src/lib/insights/providers/implementation-brief.fact-field-caps.live.test.ts",
+      "api/src/lib/insights/providers/implementation-brief.generation.live.test.ts",
+      "api/src/lib/insights/providers/implementation-brief.test.ts",
+      "api/src/lib/insights/registry.diagnostics.test.ts",
+      "api/src/lib/insights/registry.test.ts",
+      "api/src/lib/insights/registry.ts",
+      "api/src/lib/insights/relevance-matcher.test.ts",
+      "api/src/lib/insights/types.ts",
+      "api/src/lib/intake-diagnostics.test.ts",
+      "api/src/lib/job-workspace-url.ts",
+      "api/src/lib/json-collection-stream.test.ts",
+      "api/src/lib/legacy-implementation-intake-reader.test.ts",
+      "api/src/lib/legacy-onboarding-classification.test.ts",
+      "api/src/lib/license-validation-source.test.ts",
+      "api/src/lib/live-license-validation.test.ts",
+      "api/src/lib/milestone-instruction-context.test.ts",
+      "api/src/lib/milestone-instruction-context.ts",
+      "api/src/lib/milestone-library-defaults.test.ts",
+      "api/src/lib/milestone-library-repository-pg.live.test.ts",
+      "api/src/lib/milestone-repair-canonical-codes.live.test.ts",
+      "api/src/lib/milestone-source-reference-resolver.test.ts",
+      "api/src/lib/mint-source-defaults.live.test.ts",
+      "api/src/lib/mission-control-f3-tech-tasks-hydration.live.test.ts",
+      "api/src/lib/mission-control-f3-tech-tasks-hydration.test.ts"
+    ],
+    "fetchedAt": "2026-12-22T20:05:38.932Z"
   }
 }

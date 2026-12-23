@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "last_processed_ts": 1797852915.0,
+  "last_processed_ts": "1797938100.0",
   "entries": {
     "876-package.json": {
       "classification": "unclear",
       "reason": "dependency bumps, no unit-testable seam",
       "last_seen": "2026-12-08",
       "times_seen": 1,
-      "last_notified": "2026-12-15"
+      "last_notified": "2026-12-22"
     },
     "851-src/workers/temporal/activities.ts": {
       "classification": "unclear",
       "reason": "default Account 360 discovery path has no injection seam; needs real network",
       "last_seen": "2026-12-08",
       "times_seen": 1,
-      "last_notified": "2026-12-15"
+      "last_notified": "2026-12-22"
     },
     "886-src/db/reporting/reports/speed.ts+overview.ts": {
       "classification": "unclear",
@@ -89,6 +89,14 @@
       "last_seen": "2026-12-21",
       "times_seen": 1,
       "last_notified": "2026-12-21"
+    },
+    "1004-src/ui/features/implementation-tour/tour-copy.ts+tour-engine.ts": {
+      "classification": "unclear",
+      "reason": "tour sync test would pin copy; touching tour sync test out of scope",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "times_seen": 1,
+      "last_notified": "2026-12-22"
     }
   },
   "generated_prs": [
@@ -391,6 +399,25 @@
         "head": "43014e1868f1f099ddada79b83e86e3df641a1c1",
         "at": "2026-12-21 14:50Z"
       }
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/alchemy-implementation",
+      "number": 1056,
+      "node_id": "PR_kwDOU9Z4R88AAAABZFa5gw",
+      "base": "main",
+      "created_head_sha": "1f583cded0d5e981d45db9c45dd64c7ce6067492",
+      "run_id": "impl-20261222",
+      "gap_keys": [
+        "1004-src/ui/implementation-preview-adapter.ts"
+      ],
+      "pr_state": "merged",
+      "merge_intent": {
+        "head": "1f583cded0d5e981d45db9c45dd64c7ce6067492",
+        "at": "2026-12-22 14:44Z"
+      },
+      "pr_merged_at": "2026-12-22 14:44Z",
+      "pr_merge_sha": "de4c505ac73fe3a6d5aa9468ca589e7959a184c8"
     }
   ]
 }
