@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": "1797948377.623579",
+  "last_processed_ts": "1798034850.509519",
   "entries": {
     "1646-apps/nexus/src/pages/inventory/audits/audit-form-sheet.tsx": {
       "classification": "e2e-out-of-scope",
@@ -156,7 +156,7 @@
       "first_seen": "2026-11-09",
       "last_seen": "2026-11-09",
       "times_seen": 1,
-      "last_notified": "2026-12-15",
+      "last_notified": "2026-12-23",
       "likelySeverity": "P1",
       "severityReasoning": "Stale identity after transfer = data shown to wrong user; limited to users transferring while assuming a role; bordering P0/P1"
     },
@@ -224,7 +224,8 @@
       "times_seen": 1,
       "last_notified": "2026-11-27",
       "likelySeverity": "P2",
-      "severityReasoning": "Duplicate catalog imports / silent failure for brand users; workaround exists, bordering P3."
+      "severityReasoning": "Duplicate catalog imports / silent failure for brand users; workaround exists, bordering P3.",
+      "recheck_note": "2026-12-23: looks fixed in source on develop a08fcc74b6 (file.text() is inside try, with a single-flight guard); read only, not tested"
     },
     "3106-apps/connect-brands/src/hooks/use-server-table.ts": {
       "classification": "needs-production-change",
@@ -259,7 +260,8 @@
       "severityReasoning": "Customer promotion silently targets only part of a region (>1000 retailers); no workaround visible in UI; multi-account scope",
       "blocker": "Production hook needs a completeness check (paginate or show explicit partial/error state) before any test can assert it",
       "surfaced_bug": true,
-      "bugEvidence": "confirmed"
+      "bugEvidence": "confirmed",
+      "recheck_note": "2026-12-23: looks fixed in source on develop a08fcc74b6 (throws when totalCount exceeds the fetched rows); read only, not tested"
     },
     "3560-e2e-discounts-spec-stale": {
       "classification": "e2e-out-of-scope",
@@ -411,7 +413,8 @@
       "likelySeverity": "P1",
       "severityReasoning": "Draft authored under company A stays open and could be saved under company B (cross-company write); workaround: reload.",
       "surfaced_bug": true,
-      "bugEvidence": "confirmed"
+      "bugEvidence": "confirmed",
+      "recheck_note": "2026-12-23: looks fixed in source on develop a08fcc74b6 (EventsWorkspace is now keyed by store); read only, not tested"
     },
     "3700-apps/connect-brands/src/pages/orders/detail/catalog-select-dialog.tsx (lookup failure)": {
       "classification": "needs-production-change",
@@ -424,7 +427,8 @@
       "likelySeverity": "P2",
       "severityReasoning": "Brand sees empty catalog instead of an error when lookup fails; can't add items, retry by reopening.",
       "surfaced_bug": true,
-      "bugEvidence": "confirmed"
+      "bugEvidence": "confirmed",
+      "recheck_note": "2026-12-23: looks fixed in source on develop a08fcc74b6 (renders a separate state for catalog.error); read only, not tested"
     },
     "3700-apps/nexus/src/_migrated/back-office/strains/components/strain-list.tsx (revoked permission at confirm)": {
       "classification": "needs-production-change",
@@ -518,7 +522,8 @@
       "first_seen": "2026-11-23",
       "last_seen": "2026-11-23",
       "times_seen": 1,
-      "last_notified": "2026-11-30"
+      "last_notified": "2026-11-30",
+      "recheck_note": "2026-12-23: looks fixed in source on develop a08fcc74b6 (header actions are disabled on draft.canWrite); read only, not tested"
     },
     "3700-connect quick-discount.ts partial/failed Undo": {
       "classification": "deferred-for-volume",
@@ -600,7 +605,8 @@
       "likelySeverity": "P2",
       "severityReasoning": "A deleted label stays selectable/seeds the register form for up to an hour, which can re-save a dangling default label",
       "surfaced_bug": true,
-      "bugEvidence": "confirmed"
+      "bugEvidence": "confirmed",
+      "recheck_note": "2026-12-23: looks fixed in source on develop a08fcc74b6 (delete refresh now covers registers and devices labels); read only, not tested"
     },
     "3978-flower-equivalency-tab late Apply permission loss": {
       "classification": "deferred-for-volume",
@@ -740,7 +746,7 @@
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-30",
       "times_seen": 2,
-      "last_notified": "2026-11-27"
+      "last_notified": "2026-12-23"
     },
     "3957-biotrack/components/destructions-v2-tab.tsx": {
       "classification": "needs-production-change",
@@ -753,7 +759,7 @@
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
       "times_seen": 1,
-      "last_notified": "2026-11-27"
+      "last_notified": "2026-12-23"
     },
     "4160-apps/nexus/src/_migrated/back-office/sprout/page.tsx (permission-refresh failure)": {
       "classification": "needs-production-change",
@@ -766,7 +772,8 @@
       "severityReasoning": "Single-store integration settings stay editable after permission refresh fails; revoked user could still save",
       "blocker": "page.tsx must fail closed on isError (as use-metrc-capabilities does); a test asserting no Save would fail against current code",
       "surfaced_bug": true,
-      "bugEvidence": "confirmed"
+      "bugEvidence": "confirmed",
+      "recheck_note": "2026-12-23: looks fixed in source on develop a08fcc74b6 (page reads usePermissions isError); read only, not tested"
     },
     "4160-packages/webapi-client/src/rest/sprout-settings.ts (malformed JSON vs 204)": {
       "classification": "needs-production-change",
@@ -779,7 +786,8 @@
       "severityReasoning": "A malformed successful response could lead to overwriting existing Sprout config with a blank one",
       "blocker": "Needs production change so only real 204/undefined is treated as empty; malformed JSON must not offer destructive blank Save",
       "surfaced_bug": true,
-      "bugEvidence": "suspected"
+      "bugEvidence": "suspected",
+      "recheck_note": "2026-12-23: looks fixed in source on develop a08fcc74b6 (SyntaxError now throws; only 204 counts as empty); read only, not tested"
     },
     "4067-apps/nexus/src/_migrated/back-office/integrations-hub (Metrc card for METRCBatchMode-only)": {
       "classification": "unclear",
@@ -803,7 +811,8 @@
       "severityReasoning": "Possible duplicate package dry-flower write after an ambiguous error",
       "blocker": "Needs production change (hoist marker or await invalidation) before a close/reopen test can pass; source-derived, not reproduced",
       "surfaced_bug": true,
-      "bugEvidence": "suspected"
+      "bugEvidence": "suspected",
+      "recheck_note": "2026-12-23: looks fixed in source on develop a08fcc74b6 (freshness marker now comes from useNeedsDryFlowerDetailRefresh); read only, not tested"
     },
     "4152-undo-conversion-dialog pending write across remount": {
       "classification": "deferred-for-volume",
@@ -822,7 +831,7 @@
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
       "times_seen": 1,
-      "last_notified": "2026-12-01",
+      "last_notified": "2026-12-23",
       "likelySeverity": "P2",
       "severityReasoning": "client-side write allowed for read-only super user; backend bypass unverified",
       "blocker": "Production components omit useSuperUserReadOnly checks; test asserting disabled writes would fail",
@@ -980,7 +989,7 @@
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02",
       "times_seen": 1,
-      "last_notified": "2026-12-15",
+      "last_notified": "2026-12-23",
       "likelySeverity": "P1",
       "severityReasoning": "read-only superuser could attempt CCRS writes; backend authorization unverified",
       "blocker": "Production guard missing in settings-tab/queue-edit-modal/doh-approved-tab (grep finds no guard); fix needed first, then negative tests",
@@ -1205,7 +1214,7 @@
       "jira_url": "https://dutchie.atlassian.net/browse/NEXUS-1457",
       "ticket_filed_at": "2026-12-11",
       "wp_reference": "FLUX-WP-6458",
-      "wp_state": "created"
+      "wp_state": "linked"
     },
     "4863-location-settings-report-fails-open": {
       "classification": "needs-production-change",
@@ -1228,7 +1237,7 @@
       "jira_url": "https://dutchie.atlassian.net/browse/NEXUS-1458",
       "ticket_filed_at": "2026-12-11",
       "wp_reference": "FLUX-WP-6459",
-      "wp_state": "created"
+      "wp_state": "linked"
     },
     "4782-create-group-admin-warning-fallback": {
       "classification": "needs-production-change",
@@ -1251,7 +1260,7 @@
       "jira_url": "https://dutchie.atlassian.net/browse/NEXUS-1459",
       "ticket_filed_at": "2026-12-11",
       "wp_reference": "FLUX-WP-6460",
-      "wp_state": "created"
+      "wp_state": "linked"
     },
     "4782-create-group-catch-toast-after-unmount": {
       "classification": "needs-production-change",
@@ -1847,7 +1856,7 @@
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
       "times_seen": 1,
-      "last_notified": null,
+      "last_notified": "2026-12-23",
       "likelySeverity": "P3",
       "severityReasoning": "Only internal read-only super users are affected and no critical function breaks (bordering P2, since a customer's email template can be changed)",
       "surfaced_bug": true,
@@ -1860,7 +1869,8 @@
       "repro_test": "scratch test beside node-config-sidebar.test.tsx \u203a blocks Save design for a read-only super user (not committed)",
       "repro_output": "AssertionError: expected \"vi.fn()\" to not be called at all, but actually been called 1 times",
       "ticket_fingerprint": "nexus-5490-4a666222bf",
-      "wp_state": "creating"
+      "wp_state": "linked",
+      "wp_reference": "FLUX-WP-8412"
     }
   },
   "generated_prs": [
@@ -2436,7 +2446,8 @@
       "gap_keys": [
         "5710-classic-dex-callouts"
       ],
-      "pr_state": "open"
+      "pr_state": "open",
+      "pr_blocker": "needs code owner approval from @GetDutchie/dex"
     },
     {
       "kind": "test",
