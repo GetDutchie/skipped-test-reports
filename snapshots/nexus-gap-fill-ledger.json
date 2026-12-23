@@ -2449,7 +2449,7 @@
       "gap_keys": [
         "5760-po-preparing-pdf"
       ],
-      "pr_state": "queued",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "d2dd150d819040534d8c880ce4bbb646610c706a",
         "at": "2026-12-23 16:12Z"
@@ -2457,7 +2457,9 @@
       "enqueue_attempts": 1,
       "last_added_event_id": "ATMQE_lADOR_PUbs8AAAABrmlXLs8AAAAJaypk7A",
       "last_enqueued_at": "2026-12-23 16:12Z",
-      "queue_group_sha": "becdc2e9bd9509f3c4f4ce95e9b42c1fedca154a"
+      "queue_group_sha": "becdc2e9bd9509f3c4f4ce95e9b42c1fedca154a",
+      "pr_merged_at": "2026-12-23 16:25Z",
+      "pr_merge_sha": "becdc2e9bd9509f3c4f4ce95e9b42c1fedca154a"
     },
     {
       "kind": "test",
