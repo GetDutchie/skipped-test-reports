@@ -2463,11 +2463,14 @@
       "gap_keys": [
         "5697-digest-save-tool-flag"
       ],
-      "pr_state": "pending_automerge",
+      "pr_state": "queued",
       "merge_intent": {
         "head": "a334e23ee44e6d95e685c7748b1f7b434e48d105",
         "at": "2026-12-23 16:13Z"
-      }
+      },
+      "enqueue_attempts": 1,
+      "last_added_event_id": "ATMQE_lADOR_PUbs8AAAABrmlk788AAAAJayrVPw",
+      "last_enqueued_at": "2026-12-23 16:13Z"
     }
   ]
 }
