@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": "1797937763.841039",
+  "last_processed_ts": "1798024058.051909",
   "entries": {
     "862-src/auth/use-assume-role-exit.ts": {
       "classification": "e2e-out-of-scope",
@@ -52,7 +52,7 @@
       "first_seen": "2026-09-17",
       "last_seen": "2026-09-17",
       "times_seen": 1,
-      "last_notified": "2026-12-15",
+      "last_notified": "2026-12-23",
       "likelySeverity": "P2",
       "severityReasoning": "public-menu purchase path, revenue-adjacent"
     },
@@ -73,7 +73,7 @@
       "first_seen": "2026-09-18",
       "last_seen": "2026-09-18",
       "times_seen": 1,
-      "last_notified": "2026-12-15",
+      "last_notified": "2026-12-23",
       "likelySeverity": "P2",
       "severityReasoning": "public PO write path"
     },
@@ -84,7 +84,7 @@
       "first_seen": "2026-09-18",
       "last_seen": "2026-09-18",
       "times_seen": 1,
-      "last_notified": "2026-12-15",
+      "last_notified": "2026-12-23",
       "likelySeverity": "P3",
       "severityReasoning": "internal admin assume-role tool"
     },
@@ -95,7 +95,7 @@
       "first_seen": "2026-09-18",
       "last_seen": "2026-09-18",
       "times_seen": 1,
-      "last_notified": "2026-12-15",
+      "last_notified": "2026-12-23",
       "likelySeverity": "P3",
       "severityReasoning": "dead code, no runtime caller"
     },
@@ -106,7 +106,7 @@
       "first_seen": "2026-09-18",
       "last_seen": "2026-09-18",
       "times_seen": 1,
-      "last_notified": "2026-12-15",
+      "last_notified": "2026-12-23",
       "likelySeverity": "P3",
       "severityReasoning": "column display only"
     },
@@ -117,7 +117,7 @@
       "first_seen": "2026-09-18",
       "last_seen": "2026-09-18",
       "times_seen": 1,
-      "last_notified": "2026-12-15",
+      "last_notified": "2026-12-23",
       "likelySeverity": "P3",
       "severityReasoning": "internal admin assume-role tool"
     },
@@ -128,7 +128,7 @@
       "first_seen": "2026-09-18",
       "last_seen": "2026-09-18",
       "times_seen": 1,
-      "last_notified": "2026-12-15",
+      "last_notified": "2026-12-23",
       "likelySeverity": "P2, bordering P3",
       "severityReasoning": "cart state on public order flow"
     },
@@ -139,7 +139,7 @@
       "first_seen": "2026-09-21",
       "last_seen": "2026-09-21",
       "times_seen": 1,
-      "last_notified": "2026-12-15",
+      "last_notified": "2026-12-23",
       "likelySeverity": "P3",
       "severityReasoning": "display-only read-only PO detail"
     },
@@ -150,7 +150,7 @@
       "first_seen": "2026-09-22",
       "last_seen": "2026-09-22",
       "times_seen": 1,
-      "last_notified": "2026-12-15",
+      "last_notified": "2026-12-23",
       "likelySeverity": "P2",
       "severityReasoning": "public ordering flow"
     },
@@ -652,7 +652,7 @@
         "1584/1602/1605 report 1796987443.836659"
       ],
       "pr_state": "open",
-      "pr_blocker": "mergeStateStatus UNSTABLE (2026-12-17); approved + ship-show"
+      "pr_blocker": "mergeStateStatus UNSTABLE: DutchieBot Releases stuck pending (2026-12-23); approved + ship-show"
     },
     {
       "kind": "test",
@@ -756,7 +756,8 @@
       "gap_keys": [
         "1637-use-select-entire-region.ts"
       ],
-      "pr_state": "open"
+      "pr_state": "open",
+      "pr_blocker": "approver dutchie-reviewer-agent[bot] not in Part 5 trusted list (CLEAN, green)"
     },
     {
       "kind": "test",
@@ -769,7 +770,8 @@
       "gap_keys": [
         "1637-use-not-carried-retailer-preview.ts"
       ],
-      "pr_state": "open"
+      "pr_state": "open",
+      "pr_blocker": "approver dutchie-reviewer-agent[bot] not in Part 5 trusted list (CLEAN, green)"
     },
     {
       "kind": "test",
@@ -783,7 +785,7 @@
         "1606-use-brand-naming-rules.ts"
       ],
       "pr_state": "open",
-      "pr_blocker": "Playwright E2E stack never ready (infra timeout); approver dutchie-reviewer-agent[bot] not in trusted list"
+      "pr_blocker": "Playwright E2E cannot build: pnpm codegen fails since Dutchie#27396 removed PO-vendor GraphQL from develop (fixes open: Dutchie#27458, brands-portal#1644); approver dutchie-reviewer-agent[bot] not in Part 5 trusted list"
     },
     {
       "kind": "test",
@@ -797,7 +799,7 @@
         "1606-engine/blocks.ts"
       ],
       "pr_state": "open",
-      "pr_blocker": "Playwright E2E stack never ready (infra timeout); approver dutchie-reviewer-agent[bot] not in trusted list"
+      "pr_blocker": "Playwright E2E cannot build: pnpm codegen fails since Dutchie#27396 removed PO-vendor GraphQL from develop (fixes open: Dutchie#27458, brands-portal#1644); approver dutchie-reviewer-agent[bot] not in Part 5 trusted list"
     },
     {
       "kind": "test",
@@ -811,7 +813,7 @@
         "1606-engine/render-name.ts"
       ],
       "pr_state": "open",
-      "pr_blocker": "Playwright E2E stack never ready (infra timeout); approver dutchie-reviewer-agent[bot] not in trusted list"
+      "pr_blocker": "Playwright E2E cannot build: pnpm codegen fails since Dutchie#27396 removed PO-vendor GraphQL from develop (fixes open: Dutchie#27458, brands-portal#1644); approver dutchie-reviewer-agent[bot] not in Part 5 trusted list"
     },
     {
       "kind": "test",
@@ -825,7 +827,7 @@
         "1606-category-rule-editor.tsx"
       ],
       "pr_state": "open",
-      "pr_blocker": "Playwright E2E stack never ready (infra timeout); approver dutchie-reviewer-agent[bot] not in trusted list"
+      "pr_blocker": "Playwright E2E cannot build: pnpm codegen fails since Dutchie#27396 removed PO-vendor GraphQL from develop (fixes open: Dutchie#27458, brands-portal#1644); approver dutchie-reviewer-agent[bot] not in Part 5 trusted list"
     },
     {
       "kind": "test",
@@ -838,7 +840,8 @@
       "gap_keys": [
         "1649-src/pages/link-desk/product-connect/utils.ts"
       ],
-      "pr_state": "open"
+      "pr_state": "open",
+      "pr_blocker": "Playwright E2E cannot build: pnpm codegen fails since Dutchie#27396 removed PO-vendor GraphQL from develop (fixes open: Dutchie#27458, brands-portal#1644); approver dutchie-reviewer-agent[bot] not in Part 5 trusted list"
     }
   ]
 }
