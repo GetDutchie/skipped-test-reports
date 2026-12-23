@@ -2472,7 +2472,7 @@
       "gap_keys": [
         "5697-digest-save-tool-flag"
       ],
-      "pr_state": "queued",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "a334e23ee44e6d95e685c7748b1f7b434e48d105",
         "at": "2026-12-23 16:13Z"
@@ -2480,7 +2480,9 @@
       "enqueue_attempts": 1,
       "last_added_event_id": "ATMQE_lADOR_PUbs8AAAABrmlk788AAAAJayrVPw",
       "last_enqueued_at": "2026-12-23 16:13Z",
-      "queue_group_sha": "a08fcc74b6694fa55e67c61fa4f049998c778da2"
+      "queue_group_sha": "a08fcc74b6694fa55e67c61fa4f049998c778da2",
+      "pr_merged_at": "2026-12-23 16:25Z",
+      "pr_merge_sha": "a08fcc74b6694fa55e67c61fa4f049998c778da2"
     }
   ]
 }
