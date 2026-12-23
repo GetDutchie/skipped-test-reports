@@ -826,6 +826,19 @@
       ],
       "pr_state": "open",
       "pr_blocker": "Playwright E2E stack never ready (infra timeout); approver dutchie-reviewer-agent[bot] not in trusted list"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/brands-portal",
+      "number": 1655,
+      "node_id": "PR_kwDOOW0iBc8AAAABZf7e4Q",
+      "base": "main",
+      "created_head_sha": "4ec8ac5b7612bc21fe25e1cee4fe8a39c718ae04",
+      "run_id": "connect-gf-20261223T153601Z",
+      "gap_keys": [
+        "1649-src/pages/link-desk/product-connect/utils.ts"
+      ],
+      "pr_state": "open"
     }
   ]
 }
