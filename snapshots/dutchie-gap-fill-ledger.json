@@ -677,7 +677,11 @@
       "gap_keys": [
         "26860-apps/armageddon/app/controllers/test_command_controller.rb"
       ],
-      "pr_state": "open"
+      "pr_state": "open",
+      "merge_intent": {
+        "head": "d8d77a1a1c45bed547283b10dc82b8a2de35b4a3",
+        "at": "2026-12-24 15:05Z"
+      }
     },
     {
       "kind": "test",
