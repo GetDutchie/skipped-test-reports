@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": "1798034850.509519",
+  "last_processed_ts": "1798121115.530619",
   "entries": {
     "1646-apps/nexus/src/pages/inventory/audits/audit-form-sheet.tsx": {
       "classification": "e2e-out-of-scope",
@@ -9,7 +9,7 @@
       "first_seen": "2026-09-17",
       "last_seen": "2026-10-27",
       "times_seen": 2,
-      "last_notified": "2026-12-15",
+      "last_notified": "2026-12-24",
       "likelySeverity": "P2",
       "severityReasoning": "Audit create/schedule form for a single location; audits are recoverable but a broken sheet blocks creating audits"
     },
@@ -167,7 +167,7 @@
       "first_seen": "2026-11-09",
       "last_seen": "2026-11-09",
       "times_seen": 1,
-      "last_notified": "2026-12-15",
+      "last_notified": "2026-12-24",
       "likelySeverity": "P2",
       "severityReasoning": "Cross-brand data exposure would be critical, but no reproduced leak; query keys are brand-scoped by design"
     },
@@ -211,7 +211,7 @@
       "first_seen": "2026-11-10",
       "last_seen": "2026-11-10",
       "times_seen": 1,
-      "last_notified": "2026-11-26",
+      "last_notified": "2026-12-24",
       "likelySeverity": "P2",
       "severityReasoning": "Undo overwrites a user's unsaved catalog edit and writes the previous product values to the server; single brand/product, user-initiated, recoverable by re-entering."
     },
@@ -561,7 +561,7 @@
       "first_seen": "2026-11-25",
       "last_seen": "2026-11-25",
       "times_seen": 1,
-      "last_notified": "2026-12-03",
+      "last_notified": "2026-12-24",
       "blocker": "Page/form must read useSuperUserReadOnly and disable + re-check Save/Sync. Scratch page test with isReadOnly=true still passes canEdit=true to the form (confirmed, deleted).",
       "likelySeverity": "P2",
       "severityReasoning": "Write-path integration settings editable by a read-only super user; single account, workaround is to not use SURO",
@@ -844,7 +844,7 @@
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
       "times_seen": 1,
-      "last_notified": "2026-12-01",
+      "last_notified": "2026-12-24",
       "likelySeverity": "P2",
       "severityReasoning": "A-store values could be sent with B scope",
       "blocker": "Needs remount/reseed in production",
@@ -1877,12 +1877,12 @@
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
       "times_seen": 1,
-      "last_notified": null,
+      "last_notified": "2026-12-24",
       "likelySeverity": "P3",
       "surfaced_bug": true,
       "bugEvidence": "confirmed",
       "ticket_state": "filed",
-      "repro_sha": "2f4b1ac31dd36569462a679d3e5b5976f1717ee8",
+      "repro_sha": "e28d8d013e72a3e6a0a06980ce965ea8051f5cef",
       "wp_state": "linked",
       "description": "The late handoff toast's Open action loads the draft under the newly selected store",
       "blocker": "openDraft navigates without returning to the store that wrote the draft; production change needed",
@@ -1900,12 +1900,12 @@
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
       "times_seen": 1,
-      "last_notified": null,
+      "last_notified": "2026-12-24",
       "likelySeverity": "P3",
       "surfaced_bug": true,
       "bugEvidence": "confirmed",
       "ticket_state": "filed",
-      "repro_sha": "2f4b1ac31dd36569462a679d3e5b5976f1717ee8",
+      "repro_sha": "e28d8d013e72a3e6a0a06980ce965ea8051f5cef",
       "wp_state": "linked",
       "description": "Category plan shows 'No products on this page.' with no loading state while returning to the first page",
       "blocker": "RecommendedProducts ignores busy in its empty branch; production change needed",
@@ -1916,7 +1916,9 @@
       "jira_key": "NEXUS-1624",
       "jira_url": "https://dutchie.atlassian.net/browse/NEXUS-1624",
       "ticket_filed_at": "2026-12-24",
-      "wp_reference": "FLUX-WP-8533"
+      "wp_reference": "FLUX-WP-8533",
+      "ticket_reconfirmed_at": "2026-12-24",
+      "recheck_note": "2026-12-24: ticket closed by Jira automation when test-only PR #5836 merged, because its description linked the ticket. Bug NOT fixed: still fails on e28d8d013e. Needs a human to reopen."
     }
   },
   "generated_prs": [
