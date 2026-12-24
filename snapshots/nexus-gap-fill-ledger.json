@@ -2540,6 +2540,58 @@
       "queue_group_sha": "a08fcc74b6694fa55e67c61fa4f049998c778da2",
       "pr_merged_at": "2026-12-23 16:25Z",
       "pr_merge_sha": "a08fcc74b6694fa55e67c61fa4f049998c778da2"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/dutchie-nexus",
+      "number": 5835,
+      "node_id": "PR_kwDOR_PUbs8AAAABZ27IwA",
+      "base": "develop",
+      "created_head_sha": "3adbf233b8e82738ffb12ec74faffa2b39613d57",
+      "run_id": "nexus-20261224-x",
+      "gap_keys": [
+        "5749-continue-draft-links"
+      ],
+      "pr_state": "open"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/dutchie-nexus",
+      "number": 5836,
+      "node_id": "PR_kwDOR_PUbs8AAAABZ27R5A",
+      "base": "develop",
+      "created_head_sha": "6a100ab9a5b7045f81f95588b3fa23c8c7ea709b",
+      "run_id": "nexus-20261224-x",
+      "gap_keys": [
+        "5756-order-guide-category-change"
+      ],
+      "pr_state": "open"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/dutchie-nexus",
+      "number": 5837,
+      "node_id": "PR_kwDOR_PUbs8AAAABZ27aQg",
+      "base": "develop",
+      "created_head_sha": "c4e317d4e0fc3767b0fddebbb29411c32b7a9d95",
+      "run_id": "nexus-20261224-x",
+      "gap_keys": [
+        "5741-bulk-package-pricing"
+      ],
+      "pr_state": "open"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/dutchie-nexus",
+      "number": 5838,
+      "node_id": "PR_kwDOR_PUbs8AAAABZ27iCQ",
+      "base": "develop",
+      "created_head_sha": "79cbbdbe1e2775a21237e6acf3f23f840ce40722",
+      "run_id": "nexus-20261224-x",
+      "gap_keys": [
+        "5757-cart-quantity-box-lock"
+      ],
+      "pr_state": "open"
     }
   ]
 }
