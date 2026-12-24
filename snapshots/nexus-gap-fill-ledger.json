@@ -2552,7 +2552,11 @@
       "gap_keys": [
         "5749-continue-draft-links"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "3adbf233b8e82738ffb12ec74faffa2b39613d57",
+        "at": "2026-12-24 15:37Z"
+      }
     },
     {
       "kind": "test",
