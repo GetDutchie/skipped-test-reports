@@ -1994,6 +1994,25 @@
         "commit": "becf1f0",
         "run_timestamp": "2026-12-23T07:22:09.581959Z"
       }
+    },
+    {
+      "date": "2026-12-24",
+      "back_office": {
+        "flaky": 3,
+        "failed": 0,
+        "total": null,
+        "branch": null,
+        "commit": null,
+        "run_timestamp": "2026-12-24T06:19:12.615499Z"
+      },
+      "pos": {
+        "flaky": 0,
+        "failed": 0,
+        "total": 386,
+        "branch": "develop",
+        "commit": "7a0147e",
+        "run_timestamp": "2026-12-24T07:24:14.729039Z"
+      }
     }
   ],
   "thrash_candidates": []
