@@ -1145,7 +1145,8 @@
       "gap_keys": [
         "587-api/src/sfdc/renewal-query-access.ts"
       ],
-      "pr_state": "open"
+      "pr_state": "open",
+      "pr_blocker": "manual merge required: approving bot dutchie-reviewer-agent[bot] is not in Part 5 trusted list for this repo"
     }
   ]
 }
