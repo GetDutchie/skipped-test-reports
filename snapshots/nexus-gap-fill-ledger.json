@@ -2603,7 +2603,11 @@
       "gap_keys": [
         "5757-cart-quantity-box-lock"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "79cbbdbe1e2775a21237e6acf3f23f840ce40722",
+        "at": "2026-12-24 15:38Z"
+      }
     }
   ]
 }
