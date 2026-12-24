@@ -2586,7 +2586,11 @@
       "gap_keys": [
         "5741-bulk-package-pricing"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "c4e317d4e0fc3767b0fddebbb29411c32b7a9d95",
+        "at": "2026-12-24 15:37Z"
+      }
     },
     {
       "kind": "test",
