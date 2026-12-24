@@ -432,6 +432,58 @@
       ],
       "pr_state": "open",
       "pr_blocker": "approved by dutchie-reviewer-agent[bot]; Part 5 trusts dutchie-reviewer[bot] for this repo: manual merge required"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/alchemy-implementation",
+      "number": 1081,
+      "node_id": "PR_kwDOU9Z4R88AAAABZ1-8QQ",
+      "base": "main",
+      "created_head_sha": "77e60d28a08e47f29bde9ee826ad9a911b0bf28a",
+      "run_id": "impl-20261224",
+      "gap_keys": [
+        "1048-src/api/routes/implementation-job-routes.ts"
+      ],
+      "pr_state": "open"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/alchemy-implementation",
+      "number": 1082,
+      "node_id": "PR_kwDOU9Z4R88AAAABZ1_BTg",
+      "base": "main",
+      "created_head_sha": "dc7b424a428508ecb44ac613494a6978209fe87c",
+      "run_id": "impl-20261224",
+      "gap_keys": [
+        "1072-src/api/routes/implementation-project-routes.ts"
+      ],
+      "pr_state": "open"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/alchemy-implementation",
+      "number": 1083,
+      "node_id": "PR_kwDOU9Z4R88AAAABZ1_GnQ",
+      "base": "main",
+      "created_head_sha": "bb981272eb2c7f21a831648a46e85eddafbfb850",
+      "run_id": "impl-20261224",
+      "gap_keys": [
+        "1048-src/ui/features/implementation-views/AccountList.tsx"
+      ],
+      "pr_state": "open"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/alchemy-implementation",
+      "number": 1084,
+      "node_id": "PR_kwDOU9Z4R88AAAABZ1_L1A",
+      "base": "main",
+      "created_head_sha": "83c1e27ccffd9c60eda76fa8e83bd3d42bd1f598",
+      "run_id": "impl-20261224",
+      "gap_keys": [
+        "1048-src/ui/features/implementation-views/UnifiedAccountWork.tsx"
+      ],
+      "pr_state": "open"
     }
   ]
 }
