@@ -737,11 +737,14 @@
       "gap_keys": [
         "26458-apps/armageddon/app/workers/(fetch_user_segments|get_bulk_statuses|finds_integration|integration_helpers|dpos_location_mapping_worker|batch_location_update).rb"
       ],
-      "pr_state": "open",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "3ddaf1918958918c6f1314c86b69d0ba7951f1fd",
         "at": "2026-12-24 15:06Z"
-      }
+      },
+      "pr_merged_at": "2026-12-24T15:06:24Z",
+      "pr_merge_sha": "5fe1f5afe149596a7322c27e2611650f061463ad",
+      "pr_blocker": null
     },
     {
       "kind": "test",
@@ -754,7 +757,11 @@
       "gap_keys": [
         "26458-apps/armageddon/app/workers/(fetch_user_segments|get_bulk_statuses|finds_integration|integration_helpers|dpos_location_mapping_worker|batch_location_update).rb"
       ],
-      "pr_state": "open"
+      "pr_state": "open",
+      "merge_intent": {
+        "head": "9b2e010f943d0002d2ee2ad78b10a0ef1e561dd6",
+        "at": "2026-12-24 15:06Z"
+      }
     },
     {
       "kind": "test",
