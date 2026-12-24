@@ -2552,14 +2552,17 @@
       "gap_keys": [
         "5749-continue-draft-links"
       ],
-      "pr_state": "queued",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "3adbf233b8e82738ffb12ec74faffa2b39613d57",
         "at": "2026-12-24 15:37Z"
       },
       "enqueue_attempts": 1,
       "last_added_event_id": "ATMQE_lADOR_PUbs8AAAABsB2Vjc8AAAAJc6ZLxw",
-      "last_enqueued_at": "2026-12-24 15:37Z"
+      "last_enqueued_at": "2026-12-24 15:37Z",
+      "queue_group_sha": "59fc00d2af9ead2e602ef4c1b9e0cdc0a2134a39",
+      "pr_merged_at": "2026-12-24 15:49Z",
+      "pr_merge_sha": "59fc00d2af9ead2e602ef4c1b9e0cdc0a2134a39"
     },
     {
       "kind": "test",
@@ -2572,14 +2575,17 @@
       "gap_keys": [
         "5756-order-guide-category-change"
       ],
-      "pr_state": "queued",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "6a100ab9a5b7045f81f95588b3fa23c8c7ea709b",
         "at": "2026-12-24 15:37Z"
       },
       "enqueue_attempts": 1,
       "last_added_event_id": "ATMQE_lADOR_PUbs8AAAABsB2ghs8AAAAJc6aYLg",
-      "last_enqueued_at": "2026-12-24 15:37Z"
+      "last_enqueued_at": "2026-12-24 15:37Z",
+      "queue_group_sha": "5b419eca357fd8fa7d9e4068a6fd848012c8576f",
+      "pr_merged_at": "2026-12-24 15:49Z",
+      "pr_merge_sha": "5b419eca357fd8fa7d9e4068a6fd848012c8576f"
     },
     {
       "kind": "test",
@@ -2592,14 +2598,17 @@
       "gap_keys": [
         "5741-bulk-package-pricing"
       ],
-      "pr_state": "queued",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "c4e317d4e0fc3767b0fddebbb29411c32b7a9d95",
         "at": "2026-12-24 15:37Z"
       },
       "enqueue_attempts": 1,
       "last_added_event_id": "ATMQE_lADOR_PUbs8AAAABsB2qh88AAAAJc6bo6A",
-      "last_enqueued_at": "2026-12-24 15:38Z"
+      "last_enqueued_at": "2026-12-24 15:38Z",
+      "queue_group_sha": "02d604c27726772c837ec53a5b018b00362c0f69",
+      "pr_merged_at": "2026-12-24 15:51Z",
+      "pr_merge_sha": "02d604c27726772c837ec53a5b018b00362c0f69"
     },
     {
       "kind": "test",
@@ -2612,14 +2621,17 @@
       "gap_keys": [
         "5757-cart-quantity-box-lock"
       ],
-      "pr_state": "queued",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "79cbbdbe1e2775a21237e6acf3f23f840ce40722",
         "at": "2026-12-24 15:38Z"
       },
       "enqueue_attempts": 1,
       "last_added_event_id": "ATMQE_lADOR_PUbs8AAAABsB20E88AAAAJc6c6ng",
-      "last_enqueued_at": "2026-12-24 15:38Z"
+      "last_enqueued_at": "2026-12-24 15:38Z",
+      "queue_group_sha": "e28d8d013e72a3e6a0a06980ce965ea8051f5cef",
+      "pr_merged_at": "2026-12-24 15:51Z",
+      "pr_merge_sha": "e28d8d013e72a3e6a0a06980ce965ea8051f5cef"
     }
   ]
 }
