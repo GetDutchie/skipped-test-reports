@@ -12922,5 +12922,192 @@
       "src/ui/features/implementation-views/account-list-columns.ts"
     ],
     "fetchedAt": "2026-12-23T20:06:14.887Z"
+  },
+  "GetDutchie/alchemy-implementation#1048": {
+    "title": "feat(assignments): add Covering IS role with bulk coverage and guardrails (HC-28)",
+    "qualityComments": [],
+    "changedPaths": [
+      "scripts/generate-wire-types.mts",
+      "src/__tests__/api/accounts-index-cache.unit.test.ts",
+      "src/__tests__/api/openapi.unit.test.ts",
+      "src/__tests__/api/routes/covering-assignment-routes.integration.test.ts",
+      "src/__tests__/api/routes/implementation-accounts-index.integration.test.ts",
+      "src/__tests__/db/authorization-policy.unit.test.ts",
+      "src/__tests__/db/covering-assignments.integration.test.ts",
+      "src/__tests__/fixtures/operation-ids.tsv",
+      "src/__tests__/lib/covering-assignments.unit.test.ts",
+      "src/__tests__/ui/features/implementation-views/AccountList-model.unit.test.ts",
+      "src/__tests__/ui/features/implementation-views/OwnerAssignmentEditor.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/WorkDatesEditor.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/covering-display.unit.test.ts",
+      "src/__tests__/ui/features/implementation-views/covering-guardrail.unit.test.ts",
+      "src/api/accounts-index-cache.ts",
+      "src/api/assignment-roles.ts",
+      "src/api/implementation-repository.ts",
+      "src/api/routes/implementation-account-routes.ts",
+      "src/api/routes/implementation-job-routes.ts",
+      "src/db/authorization-policy.ts",
+      "src/db/implementation-repository-pg.ts",
+      "src/lib/implementation/account-index-query.ts",
+      "src/ui/data-access/wire.gen.ts",
+      "src/ui/features/implementation-tour/tour-copy.ts",
+      "src/ui/features/implementation-views/AccountList-model.ts",
+      "src/ui/features/implementation-views/AccountList.tsx",
+      "src/ui/features/implementation-views/OwnerAssignmentEditor.tsx",
+      "src/ui/features/implementation-views/UnifiedAccountWork.tsx",
+      "src/ui/features/implementation-views/WorkDatesEditor.tsx",
+      "src/ui/features/implementation-views/covering-guardrail.ts",
+      "src/ui/features/implementation-workspace/assignment-display.ts",
+      "src/ui/implementation-preview-adapter.ts"
+    ],
+    "fetchedAt": "2026-12-24T20:06:22.611Z"
+  },
+  "GetDutchie/alchemy-implementation#1072": {
+    "title": "fix(csat): deduplicate multi-project brand CSAT survey history lines in GoLiveCsat",
+    "qualityComments": [],
+    "changedPaths": [
+      "src/__tests__/ui/features/implementation-salesforce/GoLiveCsat.unit.test.tsx",
+      "src/api/routes/implementation-project-routes.ts",
+      "src/ui/data-access/implementation-csat.ts",
+      "src/ui/data-access/wire.gen.ts",
+      "src/ui/features/implementation-salesforce/GoLiveCsat.tsx"
+    ],
+    "fetchedAt": "2026-12-24T20:06:23.337Z"
+  },
+  "GetDutchie/alchemy-implementation#804": {
+    "title": "test(perf): production-volume profile harness",
+    "qualityComments": [
+      {
+        "path": "src/__tests__/helpers/perf/profile-runner.ts",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "AGENTS.md",
+      "docs/perf-profile.md",
+      "package.json",
+      "src/__tests__/api/production-cache-seam.integration.test.ts",
+      "src/__tests__/helpers/perf/fixture-shape.ts",
+      "src/__tests__/helpers/perf/golden-file.ts",
+      "src/__tests__/helpers/perf/harness-env.ts",
+      "src/__tests__/helpers/perf/latency-model.ts",
+      "src/__tests__/helpers/perf/perf-actors.ts",
+      "src/__tests__/helpers/perf/perf-boot.ts",
+      "src/__tests__/helpers/perf/perf-clock.ts",
+      "src/__tests__/helpers/perf/profile-knobs.ts",
+      "src/__tests__/helpers/perf/profile-runner.ts",
+      "src/__tests__/helpers/perf/report-profiles.ts",
+      "src/__tests__/helpers/perf/route-profiles.ts",
+      "src/__tests__/helpers/perf/statement-log.ts",
+      "src/__tests__/helpers/perf/upstream-model.ts",
+      "src/__tests__/helpers/perf/volume-seed.ts",
+      "src/__tests__/perf/golden-file.unit.test.ts",
+      "src/__tests__/perf/harness-env.unit.test.ts",
+      "src/__tests__/perf/profile-knobs.unit.test.ts",
+      "src/__tests__/perf/reports-profile.integration.test.ts",
+      "src/__tests__/perf/routes-profile.integration.test.ts",
+      "src/api/app.ts"
+    ],
+    "fetchedAt": "2026-12-24T20:06:24.100Z"
+  },
+  "GetDutchie/alchemy-implementation#920": {
+    "title": "feat(accounts): populate full Product and Market/state filter dropdowns and infer products from tracked jobs",
+    "qualityComments": [
+      {
+        "path": "src/api/routes/implementation-account-routes.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/api/routes/implementation-account-routes.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/ui/features/implementation-views/account-index-adapter.ts",
+        "category": "Tests for your changes"
+      },
+      {
+        "path": "src/ui/features/implementation-views/workspace-list-facts.ts",
+        "category": "While you're here (optional)"
+      },
+      {
+        "path": "src/api/routes/implementation-account-routes.ts",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "src/__tests__/api/routes/accounts-list-spans.integration.test.ts",
+      "src/__tests__/api/routes/implementation-accounts-index.integration.test.ts",
+      "src/__tests__/ui/features/implementation-views/AccountList-model.unit.test.ts",
+      "src/__tests__/ui/features/implementation-views/AccountList.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/account-index-adapter.unit.test.ts",
+      "src/api/routes/implementation-account-routes.ts",
+      "src/ui/data-access/wire.gen.ts",
+      "src/ui/features/implementation-views/AccountList-model.ts",
+      "src/ui/features/implementation-views/AccountList.tsx",
+      "src/ui/features/implementation-views/UnifiedAccountsView.tsx",
+      "src/ui/features/implementation-views/account-index-adapter.ts",
+      "src/ui/features/implementation-views/workspace-list-facts.ts"
+    ],
+    "fetchedAt": "2026-12-24T20:06:24.791Z"
+  },
+  "GetDutchie/alchemy-implementation#1041": {
+    "title": "feat(assignments): allow clean unassign / removal of owners and assignees",
+    "qualityComments": [],
+    "changedPaths": [
+      "docs/guided-tour.md",
+      "scripts/generate-wire-types.mts",
+      "src/__tests__/api/openapi.unit.test.ts",
+      "src/__tests__/api/routes/implementation-job-routes.authorization.integration.test.ts",
+      "src/__tests__/api/routes/implementation-project-routes.authorization.integration.test.ts",
+      "src/__tests__/api/routes/implementation-routes.route-factory-4.integration.test.ts",
+      "src/__tests__/fixtures/operation-ids.tsv",
+      "src/__tests__/ui/data-access/implementation-workspace-mutations.unit.test.tsx",
+      "src/__tests__/ui/data-access/mutation-feedback.network.unit.test.tsx",
+      "src/__tests__/ui/data-access/workspace-settlement.network.unit.test.tsx",
+      "src/__tests__/ui/features/account-preview/AccountActions.ManagerAssignmentEntry.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/AccountsView.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/OwnerAssignmentEditor.unit.test.tsx",
+      "src/__tests__/ui/features/implementation-views/UnifiedAccountWork.unit.test.tsx",
+      "src/api/implementation-repository.ts",
+      "src/api/routes/implementation-job-routes.ts",
+      "src/api/routes/implementation-project-routes.ts",
+      "src/db/implementation-repository-pg.ts",
+      "src/ui/data-access/implementation-workspace.ts",
+      "src/ui/data-access/wire.gen.ts",
+      "src/ui/features/account-preview/AccountActions.tsx",
+      "src/ui/features/implementation-tour/tour-copy.ts",
+      "src/ui/features/implementation-views/OwnerAssignmentEditor.tsx",
+      "src/ui/features/implementation-views/UnifiedAccountWork.tsx",
+      "src/ui/features/sample-test/sampleTestDataset.ts"
+    ],
+    "fetchedAt": "2026-12-24T20:06:25.667Z"
+  },
+  "GetDutchie/alchemy-implementation#1078": {
+    "title": "fix(temporal): run account-family fill on scoped backfill write runs",
+    "qualityComments": [],
+    "changedPaths": [
+      "src/__tests__/workers/temporal/account-family-fill.integration.test.ts",
+      "src/workers/temporal/activities.ts"
+    ],
+    "fetchedAt": "2026-12-24T20:06:26.229Z"
+  },
+  "GetDutchie/alchemy-implementation#906": {
+    "title": "docs(intake): investigate recurring 15-minute Legacy intake failures",
+    "qualityComments": [
+      {
+        "path": "src/__tests__/integrations/account-360/legacy-implementation-intake-reader.unit.test.ts",
+        "category": "Needs your judgment"
+      },
+      {
+        "path": "src/__tests__/workers/temporal/activities.unit.test.ts",
+        "category": "Tests for your changes"
+      }
+    ],
+    "changedPaths": [
+      "docs/implementation/legacy-incremental-intake-rca.md",
+      "src/__tests__/integrations/account-360/legacy-implementation-intake-reader.unit.test.ts",
+      "src/__tests__/workers/temporal/activities.unit.test.ts"
+    ],
+    "fetchedAt": "2026-12-24T20:06:26.922Z"
   }
 }
