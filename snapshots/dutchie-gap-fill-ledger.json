@@ -657,8 +657,92 @@
       "gap_keys": [
         "27393-apps/armageddon/app/models/purchase_order.rb"
       ],
-      "pr_state": "open",
-      "pr_blocker": "Armageddon Ruby CI RSpec 19/25 fails twice on unrelated spec/lib/data_migrators/unset_overrides_last_tracked_products_spec.rb (also fails locally on develop tip)"
+      "pr_state": "merged",
+      "pr_blocker": null,
+      "merge_intent": {
+        "head": "4c86313e3c8a127dd0ee635b4465dad48074014f",
+        "at": "2026-12-23 15:51Z"
+      },
+      "pr_merged_at": "2026-12-23 15:51Z",
+      "pr_merge_sha": "5681edadea9d80102ecc865980ca0032401c90ee"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/Dutchie",
+      "number": 27524,
+      "node_id": "PR_kwDOB_ZXY88AAAABZgF6eQ",
+      "base": "develop",
+      "created_head_sha": "d8d77a1a1c45bed547283b10dc82b8a2de35b4a3",
+      "run_id": "dutchie-gf-20261223-1506",
+      "gap_keys": [
+        "26860-apps/armageddon/app/controllers/test_command_controller.rb"
+      ],
+      "pr_state": "open"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/Dutchie",
+      "number": 27525,
+      "node_id": "PR_kwDOB_ZXY88AAAABZgGL-w",
+      "base": "develop",
+      "created_head_sha": "4fcc110f7cd54c08f89b7d5cd6b6d3cf9ede1034",
+      "run_id": "dutchie-gf-20261223-1506",
+      "gap_keys": [
+        "26458-apps/armageddon/app/workers/(fetch_user_segments|get_bulk_statuses|finds_integration|integration_helpers|dpos_location_mapping_worker|batch_location_update).rb"
+      ],
+      "pr_state": "open"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/Dutchie",
+      "number": 27526,
+      "node_id": "PR_kwDOB_ZXY88AAAABZgGfVQ",
+      "base": "develop",
+      "created_head_sha": "34c18710c9f14e9395e8609dad3e6bfbcb4eec8b",
+      "run_id": "dutchie-gf-20261223-1506",
+      "gap_keys": [
+        "26458-apps/armageddon/app/workers/(fetch_user_segments|get_bulk_statuses|finds_integration|integration_helpers|dpos_location_mapping_worker|batch_location_update).rb"
+      ],
+      "pr_state": "open"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/Dutchie",
+      "number": 27527,
+      "node_id": "PR_kwDOB_ZXY88AAAABZgGzGg",
+      "base": "develop",
+      "created_head_sha": "3ddaf1918958918c6f1314c86b69d0ba7951f1fd",
+      "run_id": "dutchie-gf-20261223-1506",
+      "gap_keys": [
+        "26458-apps/armageddon/app/workers/(fetch_user_segments|get_bulk_statuses|finds_integration|integration_helpers|dpos_location_mapping_worker|batch_location_update).rb"
+      ],
+      "pr_state": "open"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/Dutchie",
+      "number": 27528,
+      "node_id": "PR_kwDOB_ZXY88AAAABZgHETQ",
+      "base": "develop",
+      "created_head_sha": "9b2e010f943d0002d2ee2ad78b10a0ef1e561dd6",
+      "run_id": "dutchie-gf-20261223-1506",
+      "gap_keys": [
+        "26458-apps/armageddon/app/workers/(fetch_user_segments|get_bulk_statuses|finds_integration|integration_helpers|dpos_location_mapping_worker|batch_location_update).rb"
+      ],
+      "pr_state": "open"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/Dutchie",
+      "number": 27529,
+      "node_id": "PR_kwDOB_ZXY88AAAABZgHVmg",
+      "base": "develop",
+      "created_head_sha": "e8e8c33c7206f5b74c02cc3f05d4d8345fdb7b3c",
+      "run_id": "dutchie-gf-20261223-1506",
+      "gap_keys": [
+        "26458-apps/armageddon/app/workers/(fetch_user_segments|get_bulk_statuses|finds_integration|integration_helpers|dpos_location_mapping_worker|batch_location_update).rb"
+      ],
+      "pr_state": "open"
     }
   ]
 }
