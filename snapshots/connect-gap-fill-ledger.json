@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": "1798024058.051909",
+  "last_processed_ts": "1798110409.000000",
   "entries": {
     "862-src/auth/use-assume-role-exit.ts": {
       "classification": "e2e-out-of-scope",
@@ -181,9 +181,9 @@
       "description": "eng: route Link Desk Brand Ops calls through the dev server (#1145) \u2014 new /brand-ops-api and /api/v2/rest/brands_tool dev proxies in rsbuild.config.ts, and PUBLIC_BRAND_OPS_API_URL made relative in env.brands-portal.yaml. Config-only; nothing tests the proxy rules or env value, and a wrong pathRewrite/env value would break Link Desk auth/API calls locally without any test failing.",
       "blocker": "Same root cause as this ledger's existing 888-rsbuild.config.ts and 1097-rsbuild.config.ts entries, reconfirmed live this run: `import config from '../rsbuild.config'` inside a Jest test throws `TypeError: The argument 'filename' must be a file URL object...` from inside @rsbuild/core's own module (import.meta.url handling that Jest's SWC/CJS transform doesn't support). A real behavioral test of the proxy config isn't feasible without dedicated test-infra work (a transform/mock for @rsbuild/core), and env.brands-portal.yaml has no test harness either. Needs the same human call on test-infra investment as the 888/1097 entries.",
       "first_seen": "2026-10-09",
-      "last_seen": "2026-11-06",
+      "last_seen": "2026-12-24",
       "times_seen": 1,
-      "last_notified": "2026-12-15",
+      "last_notified": "2026-12-24",
       "likelySeverity": "P3",
       "severityReasoning": "dev-only proxy config"
     },
@@ -206,7 +206,8 @@
       "times_seen": 2,
       "description": "lspErrorMessage is derived directly from lspError (isSearching ? lspSearchError : lspListError) without fencing by isLspListCurrent, the way lspOptions already is. Confirmed live: immediately after selectBrand(brandB) following a failed request for brandA (before brandB's own request resolves), lspErrorMessage reads \"Could not load retailers for Boulder Botanicals.\" (brandA's stale error, misattributed to the just-selected brandB) while lspsLoading is true. Fix: fence lspErrorMessage the same way lspOptions is (isLspListCurrent ? lspError ... : null during the in-flight window), or equivalent. Discovered during Quality Bot tending of PR #1219 (eng(lsp audit log): fill Connect test gap \u2014 error clearing and footnote boundary) \u2014 not implemented there since it requires a production-code change, out of scope for this test-only agent.",
       "likelySeverity": "P3",
-      "severityReasoning": "backfilled: test-infra gap"
+      "severityReasoning": "backfilled: test-infra gap",
+      "resolved": "2026-12-24 \u2014 not a defect: does not reproduce on origin/main 4ea07f2e. A scratch test using the real generated Apollo hooks (brand A request fails, by network and by GraphQL error; brand B selected while its request is in flight) committed lspErrorMessage=null, lspsLoading=true. Apollo clears the error in the same commit as the new variables; the earlier 'confirmed live' evidence came from mocked hooks that hand-fed a stale error."
     },
     "1243-src/pages/link-desk/product-connect/match-recommendation/utils.ts-prototype-key-lookup": {
       "classification": "needs-production-change",
@@ -652,7 +653,7 @@
         "1584/1602/1605 report 1796987443.836659"
       ],
       "pr_state": "open",
-      "pr_blocker": "mergeStateStatus UNSTABLE: DutchieBot Releases stuck pending (2026-12-23); approved + ship-show"
+      "pr_blocker": "mergeStateStatus UNSTABLE: DutchieBot Releases stuck pending (2026-12-24); approved + ship-show"
     },
     {
       "kind": "test",
