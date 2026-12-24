@@ -1881,15 +1881,19 @@
       "likelySeverity": "P3",
       "surfaced_bug": true,
       "bugEvidence": "confirmed",
-      "ticket_state": "pending",
+      "ticket_state": "filed",
       "repro_sha": "2f4b1ac31dd36569462a679d3e5b5976f1717ee8",
-      "wp_state": "creating",
+      "wp_state": "linked",
       "description": "The late handoff toast's Open action loads the draft under the newly selected store",
       "blocker": "openDraft navigates without returning to the store that wrote the draft; production change needed",
       "severityReasoning": "Workaround exists: switch back to the original store and open the draft from the purchase orders list",
       "repro_test": "scratch test beside use-brand-handoff.test.tsx \u203a Open on the late toast loads the draft from the store that wrote it (not committed)",
       "repro_output": "expected the draft to be read with { lspId: 1, locId: 10 }, received { lspId: 1, locId: 11 }",
-      "ticket_fingerprint": "nexus-5749-172d657386"
+      "ticket_fingerprint": "nexus-5749-172d657386",
+      "jira_key": "NEXUS-1623",
+      "jira_url": "https://dutchie.atlassian.net/browse/NEXUS-1623",
+      "ticket_filed_at": "2026-12-24",
+      "wp_reference": "FLUX-WP-8532"
     },
     "5756-apps/nexus/src/pages/connect/order-guide/order-guide.tsx (Back to first page loading state)": {
       "classification": "needs-production-change",
@@ -1900,15 +1904,19 @@
       "likelySeverity": "P3",
       "surfaced_bug": true,
       "bugEvidence": "confirmed",
-      "ticket_state": "pending",
+      "ticket_state": "filed",
       "repro_sha": "2f4b1ac31dd36569462a679d3e5b5976f1717ee8",
-      "wp_state": "creating",
+      "wp_state": "linked",
       "description": "Category plan shows 'No products on this page.' with no loading state while returning to the first page",
       "blocker": "RecommendedProducts ignores busy in its empty branch; production change needed",
       "severityReasoning": "Cosmetic: the correct rows appear once the request finishes",
       "repro_test": "scratch test beside order-guide.test.tsx \u203a keeps loading while returning from an empty page (not committed)",
       "repro_output": "expected a Loading status in the document, received null",
-      "ticket_fingerprint": "nexus-5756-27487baa33"
+      "ticket_fingerprint": "nexus-5756-27487baa33",
+      "jira_key": "NEXUS-1624",
+      "jira_url": "https://dutchie.atlassian.net/browse/NEXUS-1624",
+      "ticket_filed_at": "2026-12-24",
+      "wp_reference": "FLUX-WP-8533"
     }
   },
   "generated_prs": [
