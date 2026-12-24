@@ -2569,7 +2569,11 @@
       "gap_keys": [
         "5756-order-guide-category-change"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "6a100ab9a5b7045f81f95588b3fa23c8c7ea709b",
+        "at": "2026-12-24 15:37Z"
+      }
     },
     {
       "kind": "test",
