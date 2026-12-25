@@ -1665,13 +1665,17 @@
       "likelySeverity": "P3",
       "surfaced_bug": true,
       "bugEvidence": "confirmed",
-      "ticket_state": "pending",
+      "ticket_state": "filed",
       "ticket_fingerprint": "nexus-5201-f2fde46b21",
       "repro_sha": "9f2cfc568f5f33b803491a8e47204363340265ca",
       "repro_test": "apps/nexus/src/_migrated/back-office/superuser-license-types/scratch-fail-open.test.tsx (scratch, not committed) \u203a denies the State Packs list/details route when the permission read fails",
       "repro_output": "expect(element).not.toBeInTheDocument() failed: 'State-pack page' rendered with usePermissions isError: true",
       "severityReasoning": "Client gate only; sampled template endpoints enforce SuperUser server-side (was P1 from audit text)",
-      "blocker": "Add failClosed to both PermissionRoutes in superuser-license-types/routes.tsx"
+      "blocker": "Add failClosed to both PermissionRoutes in superuser-license-types/routes.tsx",
+      "jira_key": "NEXUS-1625",
+      "jira_url": "https://dutchie.atlassian.net/browse/NEXUS-1625",
+      "ticket_filed_at": "2026-12-25",
+      "wp_state": "creating"
     },
     "5326-routes-permission-error-composition-M1": {
       "classification": "deferred-for-volume",
