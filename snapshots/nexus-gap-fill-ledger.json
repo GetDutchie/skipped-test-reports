@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": "1798121115.530619",
+  "last_processed_ts": "1798207480.619249",
   "entries": {
     "1646-apps/nexus/src/pages/inventory/audits/audit-form-sheet.tsx": {
       "classification": "e2e-out-of-scope",
@@ -25,13 +25,15 @@
       "severityReasoning": "Prose-only change; no FE behavior at risk"
     },
     "1762-packages/webapi-client/src/rest/nexus/audit-count-conflict-error.ts": {
-      "classification": "unclear",
+      "classification": "already-covered",
       "description": "Gap (Medium) \u2014 PR #1762 added `audit-count-conflict-error.ts` (AuditCountConflictError, a typed 409 for stale-version count submissions) with no test file.",
       "blocker": "On inspection this file DOES NOT EXIST on current origin/main, and `AuditCountConflictError` is not referenced anywhere in the repo at all \u2014 not as a class, not as an import. `git show` confirms PR #1762's merge commit (98193ddb) added the file, but a later merge to main, PR #1724 (\"add Counted item details panel\", 35ab370f), landed changes to the SAME directory (packages/webapi-client/src/rest/nexus/) that appear to have dropped it \u2014 there is no explicit deletion commit for the file's path, which suggests a rebase/merge artifact rather than a deliberate removal. This is not a test-coverage gap this agent can close (there is nothing to test); it looks like an accidental code-loss/regression that needs a human engineer to confirm intent and, if unintended, restore the class and its consumers. Flagged prominently in this cycle's Slack report per the operator's discrepancy-reporting instruction.",
       "first_seen": "2026-09-25",
       "last_seen": "2026-11-16",
       "times_seen": 1,
-      "last_notified": "2026-12-03"
+      "last_notified": "2026-12-03",
+      "resolved_at": "2026-12-25",
+      "resolution": "Fixed on develop at 9f2cfc568f (read, not re-tested): file exists on develop and AuditCountConflictError is covered in audits.test.tsx"
     },
     "1863-_migrated-7-unnamed-files-gap": {
       "classification": "unclear",
@@ -189,7 +191,7 @@
       "first_seen": "2026-11-09",
       "last_seen": "2026-11-09",
       "times_seen": 1,
-      "last_notified": "2026-12-15",
+      "last_notified": "2026-12-25",
       "likelySeverity": "P2",
       "severityReasoning": "Mislabelled potency units shown in Dex product table; display-only, bordering P3"
     },
@@ -523,7 +525,7 @@
       "first_seen": "2026-11-23",
       "last_seen": "2026-12-25",
       "times_seen": 1,
-      "last_notified": "2026-12-03",
+      "last_notified": "2026-12-25",
       "ticket_state": "filed",
       "ticket_fingerprint": "nexus-3784-578be0c8c4",
       "repro_sha": "9f2cfc568f5f33b803491a8e47204363340265ca",
@@ -536,7 +538,7 @@
       "wp_reference": "FLUX-WP-8745"
     },
     "3700-apps/connect-brands/src/pages/orders/detail/draft-order-detail.tsx": {
-      "classification": "needs-production-change",
+      "classification": "already-covered",
       "description": "Header Save draft / Submit to retailer stay enabled while a quick-discount removal is in flight",
       "blocker": "Disable header actions on removingDiscount (draft-order-detail.tsx / use-draft-order.ts)",
       "likelySeverity": "P2",
@@ -547,7 +549,9 @@
       "last_seen": "2026-11-23",
       "times_seen": 1,
       "last_notified": "2026-11-30",
-      "recheck_note": "2026-12-23: looks fixed in source on develop a08fcc74b6 (header actions are disabled on draft.canWrite); read only, not tested"
+      "recheck_note": "2026-12-23: looks fixed in source on develop a08fcc74b6 (header actions are disabled on draft.canWrite); read only, not tested",
+      "resolved_at": "2026-12-25",
+      "resolution": "Fixed on develop at 9f2cfc568f (read, not re-tested): header writes blocked by the shared busy gate during discount removal"
     },
     "3700-connect quick-discount.ts partial/failed Undo": {
       "classification": "deferred-for-volume",
@@ -580,7 +584,7 @@
       "last_notified": "2026-11-26"
     },
     "3959-apps/nexus/src/_migrated/back-office/leafly/page.tsx (SURO Save/Sync)": {
-      "classification": "needs-production-change",
+      "classification": "already-covered",
       "description": "Leafly Save/Sync not gated on read-only super user; playbook requires live SURO checks on every migrated write",
       "first_seen": "2026-11-25",
       "last_seen": "2026-11-25",
@@ -590,7 +594,9 @@
       "likelySeverity": "P2",
       "severityReasoning": "Write-path integration settings editable by a read-only super user; single account, workaround is to not use SURO",
       "surfaced_bug": true,
-      "bugEvidence": "confirmed"
+      "bugEvidence": "confirmed",
+      "resolved_at": "2026-12-25",
+      "resolution": "Fixed on develop at 9f2cfc568f (read, not re-tested): form gates Save/Sync on isReadOnly and isReadOnlyNow"
     },
     "3977-3978-taxes-and-compliance purchase-limits-tab / flower-equivalency-tab (template create under SURO)": {
       "classification": "already-covered",
@@ -700,7 +706,7 @@
       "first_seen": "2026-11-26",
       "last_seen": "2026-12-25",
       "times_seen": 1,
-      "last_notified": "2026-11-26",
+      "last_notified": "2026-12-25",
       "likelySeverity": "P3",
       "severityReasoning": "Wrong sidebar current-state on a trailing-slash URL; cosmetic navigation indicator, page works; browser reachability not verified.",
       "blocker": "Production matcher in side-nav-section.tsx (pathMatches) must normalize trailing slashes (like route-trail.tsx withoutTrailingSlash) before a test asserting the intended behavior can pass.",
@@ -839,13 +845,13 @@
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30",
       "times_seen": 1,
-      "last_notified": "2026-11-30",
+      "last_notified": "2026-12-25",
       "likelySeverity": "P3",
       "severityReasoning": "Dead-end card navigation, no data impact",
       "blocker": "Intended behavior for BatchMode-only users is a product/migration decision; no test asserted without it"
     },
     "4157-apps/nexus/src/_migrated/back-office/inventory/dry-flower-dialog.tsx (retry across reopen)": {
-      "classification": "needs-production-change",
+      "classification": "already-covered",
       "description": "Dry flower post-error freshness marker lives in component state; dialog remounts on reopen so retry may duplicate-POST before fresh data",
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30",
@@ -856,7 +862,9 @@
       "blocker": "Needs production change (hoist marker or await invalidation) before a close/reopen test can pass; source-derived, not reproduced",
       "surfaced_bug": true,
       "bugEvidence": "suspected",
-      "recheck_note": "2026-12-23: looks fixed in source on develop a08fcc74b6 (freshness marker now comes from useNeedsDryFlowerDetailRefresh); read only, not tested"
+      "recheck_note": "2026-12-23: looks fixed in source on develop a08fcc74b6 (freshness marker now comes from useNeedsDryFlowerDetailRefresh); read only, not tested",
+      "resolved_at": "2026-12-25",
+      "resolution": "Fixed on develop at 9f2cfc568f (read, not re-tested): freshness marker moved to useNeedsDryFlowerDetailRefresh"
     },
     "4152-undo-conversion-dialog pending write across remount": {
       "classification": "deferred-for-volume",
@@ -901,7 +909,7 @@
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
       "times_seen": 1,
-      "last_notified": "2026-12-01",
+      "last_notified": "2026-12-25",
       "likelySeverity": "P2",
       "severityReasoning": "stale bypass sent after permission revoke",
       "blocker": "Production hook change required",
@@ -914,7 +922,7 @@
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
       "times_seen": 1,
-      "last_notified": "2026-12-01",
+      "last_notified": "2026-12-25",
       "likelySeverity": "P2",
       "severityReasoning": "save writes deleted label reference",
       "blocker": "register-details/register-draft need change",
@@ -937,7 +945,7 @@
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
       "times_seen": 1,
-      "last_notified": "2026-12-01",
+      "last_notified": "2026-12-25",
       "likelySeverity": "P2",
       "severityReasoning": "stale cross-store links actionable",
       "blocker": "list does not gate placeholderData",
@@ -1000,7 +1008,7 @@
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
       "times_seen": 1,
-      "last_notified": "2026-12-01",
+      "last_notified": "2026-12-25",
       "likelySeverity": "P3",
       "severityReasoning": "stale nav pin; route guards still deny",
       "blocker": "nav-pinned needs Labels filter",
@@ -1046,7 +1054,7 @@
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-25",
       "times_seen": 1,
-      "last_notified": "2026-12-02",
+      "last_notified": "2026-12-25",
       "likelySeverity": "P3",
       "severityReasoning": "sort UI does nothing; cosmetic/usability, no writes",
       "blocker": "Columns need DataTableColumnHeader renderers (production change). Test clicking Date Created header leaves sort at name asc against unmodified code",
@@ -1139,7 +1147,7 @@
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-03",
       "times_seen": 1,
-      "last_notified": "2026-12-03",
+      "last_notified": "2026-12-25",
       "classification": "needs-production-change",
       "description": "Reject/Remove prompt state is retained while Edit is revoked and the old prompt reappears when Edit is restored (scratch tests failed on develop 980f6a71c7)",
       "blocker": "clear rejection/removal state when canEdit/ready goes false (policy implied by \"closes the prompts\" comment)",
@@ -1203,7 +1211,7 @@
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
       "times_seen": 1,
-      "last_notified": "2026-12-08",
+      "last_notified": "2026-12-25",
       "likelySeverity": "P3",
       "severityReasoning": "settings UI tab selection; no revenue/compliance path"
     },
@@ -1268,7 +1276,8 @@
       "jira_url": "https://dutchie.atlassian.net/browse/NEXUS-1457",
       "ticket_filed_at": "2026-12-11",
       "wp_reference": "FLUX-WP-6458",
-      "wp_state": "linked"
+      "wp_state": "linked",
+      "ticket_last_nudged": "2026-12-25"
     },
     "4863-location-settings-report-fails-open": {
       "classification": "needs-production-change",
@@ -1291,7 +1300,8 @@
       "jira_url": "https://dutchie.atlassian.net/browse/NEXUS-1458",
       "ticket_filed_at": "2026-12-11",
       "wp_reference": "FLUX-WP-6459",
-      "wp_state": "linked"
+      "wp_state": "linked",
+      "ticket_last_nudged": "2026-12-25"
     },
     "4782-create-group-admin-warning-fallback": {
       "classification": "needs-production-change",
@@ -1314,7 +1324,8 @@
       "jira_url": "https://dutchie.atlassian.net/browse/NEXUS-1459",
       "ticket_filed_at": "2026-12-11",
       "wp_reference": "FLUX-WP-6460",
-      "wp_state": "linked"
+      "wp_state": "linked",
+      "ticket_last_nudged": "2026-12-25"
     },
     "4782-create-group-catch-toast-after-unmount": {
       "classification": "needs-production-change",
@@ -1346,7 +1357,7 @@
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
       "times_seen": 1,
-      "last_notified": "2026-12-11",
+      "last_notified": "2026-12-25",
       "likelySeverity": "P3",
       "severityReasoning": "subroom list could look saved without the new bench",
       "blocker": "needs product/prod decision on how to identify the created bench"
@@ -1478,7 +1489,7 @@
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
       "times_seen": 1,
-      "last_notified": "2026-12-15",
+      "last_notified": "2026-12-25",
       "likelySeverity": "P2",
       "severityReasoning": "from audit report text; not independently inspected"
     },
@@ -1489,7 +1500,7 @@
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
       "times_seen": 1,
-      "last_notified": "2026-12-15",
+      "last_notified": "2026-12-25",
       "likelySeverity": "P2",
       "severityReasoning": "from audit report text; not independently inspected"
     },
@@ -1706,7 +1717,7 @@
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
       "times_seen": 1,
-      "last_notified": "2026-12-17",
+      "last_notified": "2026-12-25",
       "likelySeverity": "P1"
     },
     "5201-state-packs-routes-fail-open-H2": {
@@ -1715,7 +1726,7 @@
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-25",
       "times_seen": 1,
-      "last_notified": "2026-12-17",
+      "last_notified": "2026-12-25",
       "likelySeverity": "P3",
       "surfaced_bug": true,
       "bugEvidence": "confirmed",
@@ -1966,9 +1977,9 @@
     "5756-apps/nexus/src/pages/connect/order-guide/order-guide.tsx (Back to first page loading state)": {
       "classification": "needs-production-change",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "times_seen": 1,
-      "last_notified": "2026-12-24",
+      "last_notified": "2026-12-25",
       "likelySeverity": "P3",
       "surfaced_bug": true,
       "bugEvidence": "confirmed",
@@ -1986,8 +1997,7 @@
       "ticket_filed_at": "2026-12-24",
       "wp_reference": "FLUX-WP-8533",
       "ticket_reconfirmed_at": "2026-12-24",
-      "recheck_note": "2026-12-24: ticket closed by Jira automation when test-only PR #5836 merged, because its description linked the ticket. Bug NOT fixed: still fails on e28d8d013e. Needs a human to reopen.",
-      "ticket_resolved_at": "2026-12-25"
+      "recheck_note": "2026-12-24: ticket closed by Jira automation when test-only PR #5836 merged, because its description linked the ticket. Bug NOT fixed: still fails on e28d8d013e. Needs a human to reopen. 2026-12-25: still Done; affected component unchanged since e28d8d013e, still needs a human to reopen."
     }
   },
   "generated_prs": [
@@ -2715,7 +2725,7 @@
       "gap_keys": [
         "5744-package-cost-dialog-failure-states"
       ],
-      "pr_state": "queued",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "6658150a4c62b3924833c0cb036c896f10fcfd12",
         "at": "2026-12-25 14:59Z"
@@ -2723,7 +2733,9 @@
       "enqueue_attempts": 1,
       "last_added_event_id": "ATMQE_lADOR_PUbs8AAAABsX7wfM8AAAAJejn5xA",
       "last_enqueued_at": "2026-12-25 14:59Z",
-      "queue_group_sha": "5c6ac8464a1c6aa44960c6b78a4f1384af4a0280"
+      "queue_group_sha": "5c6ac8464a1c6aa44960c6b78a4f1384af4a0280",
+      "pr_merged_at": "2026-12-25 15:10Z",
+      "pr_merge_sha": "5c6ac8464a1c6aa44960c6b78a4f1384af4a0280"
     },
     {
       "kind": "test",
@@ -2736,7 +2748,7 @@
       "gap_keys": [
         "5744-package-cost-read-over-5000"
       ],
-      "pr_state": "queued",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "231afb0ec73b016032b5ae938a97d3b25b0a8e7b",
         "at": "2026-12-25 14:59Z"
@@ -2744,7 +2756,9 @@
       "enqueue_attempts": 1,
       "last_added_event_id": "ATMQE_lADOR_PUbs8AAAABsX7yTc8AAAAJejoOrQ",
       "last_enqueued_at": "2026-12-25 14:59Z",
-      "queue_group_sha": "4702c1fe88c77eae84f0590a9130fb2b632ada78"
+      "queue_group_sha": "4702c1fe88c77eae84f0590a9130fb2b632ada78",
+      "pr_merged_at": "2026-12-25 15:12Z",
+      "pr_merge_sha": "4702c1fe88c77eae84f0590a9130fb2b632ada78"
     },
     {
       "kind": "test",
@@ -2757,7 +2771,7 @@
       "gap_keys": [
         "5744-package-cost-grid-200-plus"
       ],
-      "pr_state": "queued",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "ed1d8ef61b187ab3bca9b5b5b46cac80fbf2ce99",
         "at": "2026-12-25 14:59Z"
@@ -2765,7 +2779,9 @@
       "enqueue_attempts": 1,
       "last_added_event_id": "ATMQE_lADOR_PUbs8AAAABsX70M88AAAAJejojpg",
       "last_enqueued_at": "2026-12-25 14:59Z",
-      "queue_group_sha": "e74b3e04b2aa5bf4b511c4b0d6eef658c393292e"
+      "queue_group_sha": "e74b3e04b2aa5bf4b511c4b0d6eef658c393292e",
+      "pr_merged_at": "2026-12-25 15:12Z",
+      "pr_merge_sha": "e74b3e04b2aa5bf4b511c4b0d6eef658c393292e"
     }
   ]
 }
