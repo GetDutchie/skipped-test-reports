@@ -785,6 +785,19 @@
       "pr_merged_at": "2026-12-24T15:07:08Z",
       "pr_merge_sha": "01b2b1476ce40e8b9bcc38cebe88d5d071cc7264",
       "pr_blocker": null
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/Dutchie",
+      "number": 27575,
+      "node_id": "PR_kwDOB_ZXY88AAAABaJhrVA",
+      "base": "develop",
+      "created_head_sha": "87da50868e6b5fd6204aef4a48a5e5c5c3597b2b",
+      "run_id": "dutchie-gf-20261225-1504",
+      "gap_keys": [
+        "26458-apps/armageddon/app/workers/(fetch_user_segments|get_bulk_statuses|finds_integration|integration_helpers|dpos_location_mapping_worker|batch_location_update).rb"
+      ],
+      "pr_state": "open"
     }
   ]
 }
