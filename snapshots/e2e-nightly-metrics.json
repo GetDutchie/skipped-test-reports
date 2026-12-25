@@ -2013,6 +2013,25 @@
         "commit": "7a0147e",
         "run_timestamp": "2026-12-24T07:24:14.729039Z"
       }
+    },
+    {
+      "date": "2026-12-25",
+      "back_office": {
+        "flaky": 3,
+        "failed": 0,
+        "total": null,
+        "branch": null,
+        "commit": null,
+        "run_timestamp": "2026-12-25T06:19:14.735169Z"
+      },
+      "pos": {
+        "flaky": 0,
+        "failed": 0,
+        "total": 386,
+        "branch": "develop",
+        "commit": "a6e862a",
+        "run_timestamp": "2026-12-25T07:23:45.786709Z"
+      }
     }
   ],
   "thrash_candidates": []
