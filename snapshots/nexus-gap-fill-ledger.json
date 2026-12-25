@@ -1659,10 +1659,19 @@
       "classification": "needs-production-change",
       "description": "H2: State Packs routes omit failClosed on permission-read error",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-25",
       "times_seen": 1,
       "last_notified": "2026-12-17",
-      "likelySeverity": "P1"
+      "likelySeverity": "P3",
+      "surfaced_bug": true,
+      "bugEvidence": "confirmed",
+      "ticket_state": "pending",
+      "ticket_fingerprint": "nexus-5201-f2fde46b21",
+      "repro_sha": "9f2cfc568f5f33b803491a8e47204363340265ca",
+      "repro_test": "apps/nexus/src/_migrated/back-office/superuser-license-types/scratch-fail-open.test.tsx (scratch, not committed) \u203a denies the State Packs list/details route when the permission read fails",
+      "repro_output": "expect(element).not.toBeInTheDocument() failed: 'State-pack page' rendered with usePermissions isError: true",
+      "severityReasoning": "Client gate only; sampled template endpoints enforce SuperUser server-side (was P1 from audit text)",
+      "blocker": "Add failClosed to both PermissionRoutes in superuser-license-types/routes.tsx"
     },
     "5326-routes-permission-error-composition-M1": {
       "classification": "deferred-for-volume",
@@ -2646,11 +2655,14 @@
       "gap_keys": [
         "5744-package-cost-dialog-failure-states"
       ],
-      "pr_state": "pending_automerge",
+      "pr_state": "queued",
       "merge_intent": {
         "head": "6658150a4c62b3924833c0cb036c896f10fcfd12",
         "at": "2026-12-25 14:59Z"
-      }
+      },
+      "enqueue_attempts": 1,
+      "last_added_event_id": "ATMQE_lADOR_PUbs8AAAABsX7wfM8AAAAJejn5xA",
+      "last_enqueued_at": "2026-12-25 14:59Z"
     },
     {
       "kind": "test",
@@ -2663,11 +2675,14 @@
       "gap_keys": [
         "5744-package-cost-read-over-5000"
       ],
-      "pr_state": "pending_automerge",
+      "pr_state": "queued",
       "merge_intent": {
         "head": "231afb0ec73b016032b5ae938a97d3b25b0a8e7b",
         "at": "2026-12-25 14:59Z"
-      }
+      },
+      "enqueue_attempts": 1,
+      "last_added_event_id": "ATMQE_lADOR_PUbs8AAAABsX7yTc8AAAAJejoOrQ",
+      "last_enqueued_at": "2026-12-25 14:59Z"
     },
     {
       "kind": "test",
@@ -2680,11 +2695,14 @@
       "gap_keys": [
         "5744-package-cost-grid-200-plus"
       ],
-      "pr_state": "pending_automerge",
+      "pr_state": "queued",
       "merge_intent": {
         "head": "ed1d8ef61b187ab3bca9b5b5b46cac80fbf2ce99",
         "at": "2026-12-25 14:59Z"
-      }
+      },
+      "enqueue_attempts": 1,
+      "last_added_event_id": "ATMQE_lADOR_PUbs8AAAABsX70M88AAAAJejojpg",
+      "last_enqueued_at": "2026-12-25 14:59Z"
     }
   ]
 }
