@@ -2634,6 +2634,45 @@
       "queue_group_sha": "e28d8d013e72a3e6a0a06980ce965ea8051f5cef",
       "pr_merged_at": "2026-12-24 15:51Z",
       "pr_merge_sha": "e28d8d013e72a3e6a0a06980ce965ea8051f5cef"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/dutchie-nexus",
+      "number": 5861,
+      "node_id": "PR_kwDOR_PUbs8AAAABaJICaw",
+      "base": "develop",
+      "created_head_sha": "6658150a4c62b3924833c0cb036c896f10fcfd12",
+      "run_id": "run-20261225T1440",
+      "gap_keys": [
+        "5744-package-cost-dialog-failure-states"
+      ],
+      "pr_state": "open"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/dutchie-nexus",
+      "number": 5862,
+      "node_id": "PR_kwDOR_PUbs8AAAABaJID6w",
+      "base": "develop",
+      "created_head_sha": "231afb0ec73b016032b5ae938a97d3b25b0a8e7b",
+      "run_id": "run-20261225T1440",
+      "gap_keys": [
+        "5744-package-cost-read-over-5000"
+      ],
+      "pr_state": "open"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/dutchie-nexus",
+      "number": 5863,
+      "node_id": "PR_kwDOR_PUbs8AAAABaJIFgg",
+      "base": "develop",
+      "created_head_sha": "ed1d8ef61b187ab3bca9b5b5b46cac80fbf2ce99",
+      "run_id": "run-20261225T1440",
+      "gap_keys": [
+        "5744-package-cost-grid-200-plus"
+      ],
+      "pr_state": "open"
     }
   ]
 }
