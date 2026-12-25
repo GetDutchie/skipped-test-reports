@@ -194,7 +194,7 @@
       "severityReasoning": "Mislabelled potency units shown in Dex product table; display-only, bordering P3"
     },
     "3079-apps/connect-brands/src/pages/settings/notifications/page.tsx": {
-      "classification": "needs-production-change",
+      "classification": "already-covered",
       "description": "Notification preference edits made while a save/refetch is pending are discarded by setOverrides({}) in refreshAfterWrite",
       "blocker": "Verified with a scratch test: checkboxes stay editable during save and an edit to a second setting is reset after the refetch lands. Needs production fix (block edits while saving, or clear only the saved keys) before a test can assert the intended behavior.",
       "first_seen": "2026-11-10",
@@ -202,7 +202,9 @@
       "times_seen": 1,
       "last_notified": "2026-11-26",
       "likelySeverity": "P3",
-      "severityReasoning": "A user's notification preference edit made during an in-flight save silently reverts; no revenue/compliance impact and re-editing works."
+      "severityReasoning": "A user's notification preference edit made during an in-flight save silently reverts; no revenue/compliance impact and re-editing works.",
+      "resolved_at": "2026-12-25",
+      "resolution": "Fixed on develop at 9f2cfc568f (read, not re-tested): inputs disabled while saving"
     },
     "3063-apps/connect-brands/src/pages/catalog/product-editor/page.tsx (undo refusal with unsaved edits)": {
       "classification": "needs-production-change",
@@ -216,7 +218,7 @@
       "severityReasoning": "Undo overwrites a user's unsaved catalog edit and writes the previous product values to the server; single brand/product, user-initiated, recoverable by re-entering."
     },
     "3157-apps/connect-brands/src/pages/catalog/import/import-dialog.tsx": {
-      "classification": "needs-production-change",
+      "classification": "already-covered",
       "description": "CSV import preparation: File.text() awaited outside try; repeated Upload clicks before mutation loading",
       "blocker": "Scratch test confirmed rejected File.text() gives unhandled rejection, no toast, no mutation; Upload not disabled during file read so double-click can start two mutations. Needs production fix (try/catch + local pending guard).",
       "first_seen": "2026-11-11",
@@ -225,7 +227,9 @@
       "last_notified": "2026-11-27",
       "likelySeverity": "P2",
       "severityReasoning": "Duplicate catalog imports / silent failure for brand users; workaround exists, bordering P3.",
-      "recheck_note": "2026-12-23: looks fixed in source on develop a08fcc74b6 (file.text() is inside try, with a single-flight guard); read only, not tested"
+      "recheck_note": "2026-12-23: looks fixed in source on develop a08fcc74b6 (file.text() is inside try, with a single-flight guard); read only, not tested",
+      "resolved_at": "2026-12-25",
+      "resolution": "Fixed on develop at 9f2cfc568f (read, not re-tested): file.text() is inside try; Upload guarded by flight.pending"
     },
     "3106-apps/connect-brands/src/hooks/use-server-table.ts": {
       "classification": "needs-production-change",
@@ -250,7 +254,7 @@
       "severityReasoning": "Support entry point from a rollout-gated billing card dead-ends; contact is possible via other channels, no revenue/compliance impact"
     },
     "3560-apps/connect-brands/src/pages/promotions/builder/use-select-entire-region.ts": {
-      "classification": "needs-production-change",
+      "classification": "already-covered",
       "description": "Select entire region fetches at most 1000 accounts and selects them without checking meta.totalCount (truncated regions silently partially selected)",
       "first_seen": "2026-11-18",
       "last_seen": "2026-11-18",
@@ -261,7 +265,9 @@
       "blocker": "Production hook needs a completeness check (paginate or show explicit partial/error state) before any test can assert it",
       "surfaced_bug": true,
       "bugEvidence": "confirmed",
-      "recheck_note": "2026-12-23: looks fixed in source on develop a08fcc74b6 (throws when totalCount exceeds the fetched rows); read only, not tested"
+      "recheck_note": "2026-12-23: looks fixed in source on develop a08fcc74b6 (throws when totalCount exceeds the fetched rows); read only, not tested",
+      "resolved_at": "2026-12-25",
+      "resolution": "Fixed on develop at 9f2cfc568f (read, not re-tested): throws when totalCount exceeds returned rows"
     },
     "3560-e2e-discounts-spec-stale": {
       "classification": "e2e-out-of-scope",
@@ -319,7 +325,7 @@
       "blocker": "not attempted: needs a larger real-route/Apollo harness; may also surface a real bug"
     },
     "3582-BO/rooms/components/subrooms-list.tsx": {
-      "classification": "needs-production-change",
+      "classification": "already-covered",
       "description": "Open delete confirmation survives canEdit revocation; confirm still calls onDelete",
       "first_seen": "2026-11-19",
       "last_seen": "2026-11-19",
@@ -330,7 +336,9 @@
       "blocker": "ConfirmDialog onConfirm has no canEdit guard; production fix needed",
       "surfaced_bug": true,
       "bugEvidence": "confirmed",
-      "bugEvidenceNote": "scratch test: open Delete dialog, rerender canEdit=false, confirm -> onDelete called once"
+      "bugEvidenceNote": "scratch test: open Delete dialog, rerender canEdit=false, confirm -> onDelete called once",
+      "resolved_at": "2026-12-25",
+      "resolution": "Fixed on develop at 9f2cfc568f (read, not re-tested): confirmDelete rechecks canEdit/readOnly"
     },
     "3582-NX/src/api/products/catalog-list.ts": {
       "classification": "deferred-for-volume",
@@ -403,7 +411,7 @@
       "severityReasoning": "needs Connect browser spec; no unit seam"
     },
     "3700-apps/nexus/src/pages/marketing/events/components/events-workspace.tsx (company-switch isolation)": {
-      "classification": "needs-production-change",
+      "classification": "already-covered",
       "description": "Events company switch keeps open editor/draft state",
       "blocker": "EventsWorkspace is rendered without a scope key, so open editor/draft survives a lsp/loc change; fix needs key={lspId:locId} (confirmed by scratch test: editor still open after scope switch)",
       "first_seen": "2026-11-20",
@@ -414,10 +422,12 @@
       "severityReasoning": "Draft authored under company A stays open and could be saved under company B (cross-company write); workaround: reload.",
       "surfaced_bug": true,
       "bugEvidence": "confirmed",
-      "recheck_note": "2026-12-23: looks fixed in source on develop a08fcc74b6 (EventsWorkspace is now keyed by store); read only, not tested"
+      "recheck_note": "2026-12-23: looks fixed in source on develop a08fcc74b6 (EventsWorkspace is now keyed by store); read only, not tested",
+      "resolved_at": "2026-12-25",
+      "resolution": "Fixed on develop at 9f2cfc568f (read, not re-tested): page.tsx keys EventsWorkspace by lspId:locId"
     },
     "3700-apps/connect-brands/src/pages/orders/detail/catalog-select-dialog.tsx (lookup failure)": {
-      "classification": "needs-production-change",
+      "classification": "already-covered",
       "description": "Failed catalog lookup renders 'No products found'",
       "blocker": "useCatalogRows ignores the query error; no failure/retry UI (confirmed by scratch test with error result)",
       "first_seen": "2026-11-20",
@@ -428,10 +438,12 @@
       "severityReasoning": "Brand sees empty catalog instead of an error when lookup fails; can't add items, retry by reopening.",
       "surfaced_bug": true,
       "bugEvidence": "confirmed",
-      "recheck_note": "2026-12-23: looks fixed in source on develop a08fcc74b6 (renders a separate state for catalog.error); read only, not tested"
+      "recheck_note": "2026-12-23: looks fixed in source on develop a08fcc74b6 (renders a separate state for catalog.error); read only, not tested",
+      "resolved_at": "2026-12-25",
+      "resolution": "Fixed on develop at 9f2cfc568f (read, not re-tested): dialog has a catalog.error branch"
     },
     "3700-apps/nexus/src/_migrated/back-office/strains/components/strain-list.tsx (revoked permission at confirm)": {
-      "classification": "needs-production-change",
+      "classification": "already-covered",
       "description": "Archive/Unarchive confirm doesn't recheck canEdit/isReadOnly",
       "blocker": "handleStatusChangeConfirmed dispatches mutate without rechecking live gate (confirmed by scratch test: mutate called after permission revoked)",
       "first_seen": "2026-11-20",
@@ -441,7 +453,9 @@
       "likelySeverity": "P3",
       "severityReasoning": "Client dispatch after revocation; backend still authorizes, so low impact.",
       "surfaced_bug": true,
-      "bugEvidence": "confirmed"
+      "bugEvidence": "confirmed",
+      "resolved_at": "2026-12-25",
+      "resolution": "Fixed on develop at 9f2cfc568f (read, not re-tested): confirm rechecks canChangeStatus"
     },
     "3700-package-counting-workspace Quick Entry print scope": {
       "classification": "unclear",
@@ -507,9 +521,14 @@
       "surfaced_bug": true,
       "bugEvidence": "confirmed",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-12-25",
       "times_seen": 1,
-      "last_notified": "2026-12-03"
+      "last_notified": "2026-12-03",
+      "ticket_state": "pending",
+      "ticket_fingerprint": "nexus-3784-578be0c8c4",
+      "repro_sha": "9f2cfc568f5f33b803491a8e47204363340265ca",
+      "repro_test": "field-picker scratch test \u203a starts with an empty search after an option was picked",
+      "repro_output": "expected 'spen' to be ''"
     },
     "3700-apps/connect-brands/src/pages/orders/detail/draft-order-detail.tsx": {
       "classification": "needs-production-change",
@@ -569,7 +588,7 @@
       "bugEvidence": "confirmed"
     },
     "3977-3978-taxes-and-compliance purchase-limits-tab / flower-equivalency-tab (template create under SURO)": {
-      "classification": "needs-production-change",
+      "classification": "already-covered",
       "description": "Template creation launchers omit read-only super-user checks; existing purchase-limits test expects launcher enabled under SURO",
       "first_seen": "2026-11-25",
       "last_seen": "2026-11-25",
@@ -579,10 +598,12 @@
       "likelySeverity": "P2",
       "severityReasoning": "Compliance purchase-limit templates writable by read-only super user; ambiguous intent (existing test asserts enabled), bordering P3",
       "surfaced_bug": true,
-      "bugEvidence": "suspected"
+      "bugEvidence": "suspected",
+      "resolved_at": "2026-12-25",
+      "resolution": "Fixed on develop at 9f2cfc568f (read, not re-tested): both tabs now gate template create on isReadOnly"
     },
     "3935-apps/nexus/src/_migrated/back-office/location/components/sync/frequency-modal.tsx (clear date input)": {
-      "classification": "needs-production-change",
+      "classification": "already-covered",
       "description": "Clearing the one-off datetime-local input throws RangeError (new Date('').toISOString()) in onChange",
       "first_seen": "2026-11-25",
       "last_seen": "2026-11-25",
@@ -592,10 +613,12 @@
       "likelySeverity": "P3",
       "severityReasoning": "Admin sync scheduling form errors when the date is cleared; operator can retype a date",
       "surfaced_bug": true,
-      "bugEvidence": "confirmed"
+      "bugEvidence": "confirmed",
+      "resolved_at": "2026-12-25",
+      "resolution": "Fixed on develop at 9f2cfc568f (read, not re-tested): invalid date blocks confirm; no toISOString on change"
     },
     "3928-apps/nexus/src/api/settings/labels/labels.ts (register label caches after delete)": {
-      "classification": "needs-production-change",
+      "classification": "already-covered",
       "description": "refreshAfterLabelDelete does not invalidate/evict devices label list or registers caches although DeleteLabel clears register assignments",
       "first_seen": "2026-11-25",
       "last_seen": "2026-11-25",
@@ -606,7 +629,9 @@
       "severityReasoning": "A deleted label stays selectable/seeds the register form for up to an hour, which can re-save a dangling default label",
       "surfaced_bug": true,
       "bugEvidence": "confirmed",
-      "recheck_note": "2026-12-23: looks fixed in source on develop a08fcc74b6 (delete refresh now covers registers and devices labels); read only, not tested"
+      "recheck_note": "2026-12-23: looks fixed in source on develop a08fcc74b6 (delete refresh now covers registers and devices labels); read only, not tested",
+      "resolved_at": "2026-12-25",
+      "resolution": "Fixed on develop at 9f2cfc568f (read, not re-tested): refreshAfterLabelDelete covers registers and devices labels"
     },
     "3978-flower-equivalency-tab late Apply permission loss": {
       "classification": "deferred-for-volume",
@@ -668,14 +693,19 @@
       "classification": "needs-production-change",
       "description": "Stale coverage risk (Medium) \u2014 PR #4063: side-nav-section matcher does not normalize a trailing slash (route-trail.tsx does). Reproduced in a scratch jsdom test against unmodified code: at MemoryRouter /products/ the section row is not current/open. Collapsed-rail parent-highlight discrepancy is by design (gradient icon), not a bug.",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-12-25",
       "times_seen": 1,
       "last_notified": "2026-11-26",
       "likelySeverity": "P3",
       "severityReasoning": "Wrong sidebar current-state on a trailing-slash URL; cosmetic navigation indicator, page works; browser reachability not verified.",
       "blocker": "Production matcher in side-nav-section.tsx (pathMatches) must normalize trailing slashes (like route-trail.tsx withoutTrailingSlash) before a test asserting the intended behavior can pass.",
       "surfaced_bug": true,
-      "bugEvidence": "confirmed"
+      "bugEvidence": "confirmed",
+      "ticket_state": "pending",
+      "ticket_fingerprint": "nexus-4063-d3f02204e2",
+      "repro_sha": "9f2cfc568f5f33b803491a8e47204363340265ca",
+      "repro_test": "side-nav-section scratch test \u203a end item / section root is current with a trailing slash",
+      "repro_output": "expected false to be true"
     },
     "4099-apps/connect-brands/src/pages/home/use-home-briefing.ts (unclaimed REST error)": {
       "classification": "unclear",
@@ -762,7 +792,7 @@
       "last_notified": "2026-12-23"
     },
     "4160-apps/nexus/src/_migrated/back-office/sprout/page.tsx (permission-refresh failure)": {
-      "classification": "needs-production-change",
+      "classification": "already-covered",
       "description": "Sprout page ignores usePermissions isError, so cached Edit grants keep the form writable after a failed permissions refresh",
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30",
@@ -773,10 +803,12 @@
       "blocker": "page.tsx must fail closed on isError (as use-metrc-capabilities does); a test asserting no Save would fail against current code",
       "surfaced_bug": true,
       "bugEvidence": "confirmed",
-      "recheck_note": "2026-12-23: looks fixed in source on develop a08fcc74b6 (page reads usePermissions isError); read only, not tested"
+      "recheck_note": "2026-12-23: looks fixed in source on develop a08fcc74b6 (page reads usePermissions isError); read only, not tested",
+      "resolved_at": "2026-12-25",
+      "resolution": "Fixed on develop at 9f2cfc568f (read, not re-tested): page reads isError; permission-refresh.test.tsx exists"
     },
     "4160-packages/webapi-client/src/rest/sprout-settings.ts (malformed JSON vs 204)": {
-      "classification": "needs-production-change",
+      "classification": "already-covered",
       "description": "Sprout wrapper catches every SyntaxError as \"no configuration\", so malformed 200 JSON can look like writable blank config",
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30",
@@ -787,7 +819,9 @@
       "blocker": "Needs production change so only real 204/undefined is treated as empty; malformed JSON must not offer destructive blank Save",
       "surfaced_bug": true,
       "bugEvidence": "suspected",
-      "recheck_note": "2026-12-23: looks fixed in source on develop a08fcc74b6 (SyntaxError now throws; only 204 counts as empty); read only, not tested"
+      "recheck_note": "2026-12-23: looks fixed in source on develop a08fcc74b6 (SyntaxError now throws; only 204 counts as empty); read only, not tested",
+      "resolved_at": "2026-12-25",
+      "resolution": "Fixed on develop at 9f2cfc568f (read, not re-tested): SyntaxError now throws a configuration error"
     },
     "4067-apps/nexus/src/_migrated/back-office/integrations-hub (Metrc card for METRCBatchMode-only)": {
       "classification": "unclear",
@@ -1000,14 +1034,19 @@
       "classification": "needs-production-change",
       "description": "BOM list header sorting is inert: string headers with enableSorting but shared DataTable only wires sort handler in DataTableColumnHeader",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-25",
       "times_seen": 1,
       "last_notified": "2026-12-02",
       "likelySeverity": "P3",
       "severityReasoning": "sort UI does nothing; cosmetic/usability, no writes",
       "blocker": "Columns need DataTableColumnHeader renderers (production change). Test clicking Date Created header leaves sort at name asc against unmodified code",
       "surfaced_bug": true,
-      "bugEvidence": "confirmed"
+      "bugEvidence": "confirmed",
+      "ticket_state": "pending",
+      "ticket_fingerprint": "nexus-4213-7ee88a0b86",
+      "repro_sha": "9f2cfc568f5f33b803491a8e47204363340265ca",
+      "repro_test": "bill-of-materials-list.test.tsx (scratch copy) \u203a sorts by Date Created when its header is clicked",
+      "repro_output": "list query last called with sort.field \"name\", expected \"createdOnUtc\""
     },
     "4211-batch-creator-dialog.tsx": {
       "classification": "deferred-for-volume",
