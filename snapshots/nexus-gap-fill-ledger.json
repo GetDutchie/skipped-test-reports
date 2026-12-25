@@ -1675,7 +1675,8 @@
       "jira_key": "NEXUS-1625",
       "jira_url": "https://dutchie.atlassian.net/browse/NEXUS-1625",
       "ticket_filed_at": "2026-12-25",
-      "wp_state": "creating"
+      "wp_state": "created",
+      "wp_reference": "FLUX-WP-8743"
     },
     "5326-routes-permission-error-composition-M1": {
       "classification": "deferred-for-volume",
