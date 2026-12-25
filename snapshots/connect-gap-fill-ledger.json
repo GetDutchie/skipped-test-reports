@@ -653,7 +653,11 @@
         "1584/1602/1605 report 1796987443.836659"
       ],
       "pr_state": "open",
-      "pr_blocker": "mergeStateStatus UNSTABLE: DutchieBot Releases stuck pending (2026-12-24); approved + ship-show"
+      "pr_blocker": "mergeStateStatus UNSTABLE: DutchieBot Releases stuck pending (2026-12-24); approved + ship-show",
+      "merge_intent": {
+        "head": "d6abd518b31b292974d70bad13d4023f0175d297",
+        "at": "2026-12-25 15:34Z"
+      }
     },
     {
       "kind": "test",
