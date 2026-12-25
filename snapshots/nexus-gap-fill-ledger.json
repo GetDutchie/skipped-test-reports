@@ -2646,7 +2646,11 @@
       "gap_keys": [
         "5744-package-cost-dialog-failure-states"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "6658150a4c62b3924833c0cb036c896f10fcfd12",
+        "at": "2026-12-25 14:59Z"
+      }
     },
     {
       "kind": "test",
@@ -2659,7 +2663,11 @@
       "gap_keys": [
         "5744-package-cost-read-over-5000"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "231afb0ec73b016032b5ae938a97d3b25b0a8e7b",
+        "at": "2026-12-25 14:59Z"
+      }
     },
     {
       "kind": "test",
@@ -2672,7 +2680,11 @@
       "gap_keys": [
         "5744-package-cost-grid-200-plus"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "ed1d8ef61b187ab3bca9b5b5b46cac80fbf2ce99",
+        "at": "2026-12-25 14:59Z"
+      }
     }
   ]
 }
