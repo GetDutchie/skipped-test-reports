@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": "1798023821.158379",
+  "last_processed_ts": "1798110253.589079",
   "entries": {
     "1095-apps/gtm/pipeline/api/src/routes/pipeline/deals-reads.ts": {
       "classification": "unclear",
@@ -545,7 +545,7 @@
       "first_seen": "2026-12-04",
       "last_seen": "2026-12-04",
       "times_seen": 1,
-      "last_notified": "2026-12-14T14:35:00Z",
+      "last_notified": "2026-12-24T14:24:35Z",
       "surfaced_bug": false
     },
     "460-alchemy/datadog/monitors.json": {
@@ -554,7 +554,7 @@
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
       "times_seen": 1,
-      "last_notified": "2026-12-14T14:35:00Z"
+      "last_notified": "2026-12-24T14:24:35Z"
     },
     "423-alchemy/stable.yaml": {
       "classification": "unclear",
@@ -562,7 +562,7 @@
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
       "times_seen": 1,
-      "last_notified": "2026-12-14T14:35:00Z"
+      "last_notified": "2026-12-24T14:24:35Z"
     },
     "436-drizzle/own/0053_read_path_indexes.sql": {
       "classification": "unclear",
@@ -570,7 +570,7 @@
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
       "times_seen": 1,
-      "last_notified": "2026-12-14T14:35:00Z"
+      "last_notified": "2026-12-24T14:24:35Z"
     },
     "433-api/src/routes/preferences.ts+playbook-contributions.ts+data/sf-users.ts+data/playbook.ts+lib/playbook-acting-user.ts": {
       "classification": "unclear",
@@ -578,7 +578,7 @@
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-08",
       "times_seen": 1,
-      "last_notified": "2026-12-14T14:35:00Z"
+      "last_notified": "2026-12-24T14:24:35Z"
     },
     "457-api/src/routes/intelligence.ts::inputHash-no-prompt-version": {
       "classification": "needs-production-change",
@@ -602,7 +602,7 @@
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
       "times_seen": 1,
-      "last_notified": "2026-12-14T14:35:00Z"
+      "last_notified": "2026-12-24T14:24:35Z"
     },
     "528-alchemy/datadog/monitors.json": {
       "classification": "unclear",
@@ -610,7 +610,7 @@
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
       "times_seen": 1,
-      "last_notified": "2026-12-15T14:45:00Z"
+      "last_notified": "2026-12-24T14:24:35Z"
     },
     "532-Dockerfile": {
       "classification": "unclear",
@@ -1133,6 +1133,20 @@
       "pr_merged_at": "2026-12-22 14:57Z",
       "pr_merge_sha": "c80d928",
       "enqueue_attempts": 1
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/alchemy-account-360",
+      "number": 589,
+      "node_id": "PR_kwDOUqgyVs8AAAABZ1n5Ew",
+      "base": "main",
+      "created_head_sha": "ce9d31fd138f511498aa744d4fe20f68f1ae9389",
+      "run_id": "alchemy-a360-run-20261224T140314Z-3294",
+      "gap_keys": [
+        "587-api/src/sfdc/renewal-query-access.ts"
+      ],
+      "pr_state": "open",
+      "pr_blocker": "manual merge required: approving bot dutchie-reviewer-agent[bot] is not in Part 5 trusted list for this repo"
     }
   ]
 }
