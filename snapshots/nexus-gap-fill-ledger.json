@@ -524,11 +524,15 @@
       "last_seen": "2026-12-25",
       "times_seen": 1,
       "last_notified": "2026-12-03",
-      "ticket_state": "pending",
+      "ticket_state": "filed",
       "ticket_fingerprint": "nexus-3784-578be0c8c4",
       "repro_sha": "9f2cfc568f5f33b803491a8e47204363340265ca",
       "repro_test": "field-picker scratch test \u203a starts with an empty search after an option was picked",
-      "repro_output": "expected 'spen' to be ''"
+      "repro_output": "expected 'spen' to be ''",
+      "jira_key": "NEXUS-1627",
+      "jira_url": "https://dutchie.atlassian.net/browse/NEXUS-1627",
+      "ticket_filed_at": "2026-12-25",
+      "wp_state": "creating"
     },
     "3700-apps/connect-brands/src/pages/orders/detail/draft-order-detail.tsx": {
       "classification": "needs-production-change",
@@ -701,11 +705,15 @@
       "blocker": "Production matcher in side-nav-section.tsx (pathMatches) must normalize trailing slashes (like route-trail.tsx withoutTrailingSlash) before a test asserting the intended behavior can pass.",
       "surfaced_bug": true,
       "bugEvidence": "confirmed",
-      "ticket_state": "pending",
+      "ticket_state": "filed",
       "ticket_fingerprint": "nexus-4063-d3f02204e2",
       "repro_sha": "9f2cfc568f5f33b803491a8e47204363340265ca",
       "repro_test": "side-nav-section scratch test \u203a end item / section root is current with a trailing slash",
-      "repro_output": "expected false to be true"
+      "repro_output": "expected false to be true",
+      "jira_key": "NEXUS-1628",
+      "jira_url": "https://dutchie.atlassian.net/browse/NEXUS-1628",
+      "ticket_filed_at": "2026-12-25",
+      "wp_state": "creating"
     },
     "4099-apps/connect-brands/src/pages/home/use-home-briefing.ts (unclaimed REST error)": {
       "classification": "unclear",
@@ -1042,11 +1050,15 @@
       "blocker": "Columns need DataTableColumnHeader renderers (production change). Test clicking Date Created header leaves sort at name asc against unmodified code",
       "surfaced_bug": true,
       "bugEvidence": "confirmed",
-      "ticket_state": "pending",
+      "ticket_state": "filed",
       "ticket_fingerprint": "nexus-4213-7ee88a0b86",
       "repro_sha": "9f2cfc568f5f33b803491a8e47204363340265ca",
       "repro_test": "bill-of-materials-list.test.tsx (scratch copy) \u203a sorts by Date Created when its header is clicked",
-      "repro_output": "list query last called with sort.field \"name\", expected \"createdOnUtc\""
+      "repro_output": "list query last called with sort.field \"name\", expected \"createdOnUtc\"",
+      "jira_key": "NEXUS-1626",
+      "jira_url": "https://dutchie.atlassian.net/browse/NEXUS-1626",
+      "ticket_filed_at": "2026-12-25",
+      "wp_state": "creating"
     },
     "4211-batch-creator-dialog.tsx": {
       "classification": "deferred-for-volume",
@@ -1714,7 +1726,7 @@
       "jira_key": "NEXUS-1625",
       "jira_url": "https://dutchie.atlassian.net/browse/NEXUS-1625",
       "ticket_filed_at": "2026-12-25",
-      "wp_state": "created",
+      "wp_state": "linked",
       "wp_reference": "FLUX-WP-8743"
     },
     "5326-routes-permission-error-composition-M1": {
@@ -1971,7 +1983,8 @@
       "ticket_filed_at": "2026-12-24",
       "wp_reference": "FLUX-WP-8533",
       "ticket_reconfirmed_at": "2026-12-24",
-      "recheck_note": "2026-12-24: ticket closed by Jira automation when test-only PR #5836 merged, because its description linked the ticket. Bug NOT fixed: still fails on e28d8d013e. Needs a human to reopen."
+      "recheck_note": "2026-12-24: ticket closed by Jira automation when test-only PR #5836 merged, because its description linked the ticket. Bug NOT fixed: still fails on e28d8d013e. Needs a human to reopen.",
+      "ticket_resolved_at": "2026-12-25"
     }
   },
   "generated_prs": [
