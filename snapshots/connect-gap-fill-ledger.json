@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": "1798110409.000000",
+  "last_processed_ts": "1798196790.000000",
   "entries": {
     "862-src/auth/use-assume-role-exit.ts": {
       "classification": "e2e-out-of-scope",
@@ -652,12 +652,13 @@
       "gap_keys": [
         "1584/1602/1605 report 1796987443.836659"
       ],
-      "pr_state": "open",
-      "pr_blocker": "mergeStateStatus UNSTABLE: DutchieBot Releases stuck pending (2026-12-24); approved + ship-show",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "d6abd518b31b292974d70bad13d4023f0175d297",
         "at": "2026-12-25 15:34Z"
-      }
+      },
+      "pr_merged_at": "2026-12-25 15:34Z",
+      "pr_merge_sha": "01fc2a023ccaf2d92dc50430b1f2b3e578a04ee4"
     },
     {
       "kind": "test",
