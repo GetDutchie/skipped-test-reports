@@ -936,7 +936,8 @@
       "jira_key": "NEXUS-1630",
       "jira_url": "https://dutchie.atlassian.net/browse/NEXUS-1630",
       "ticket_filed_at": "2026-12-28",
-      "wp_state": "creating"
+      "wp_state": "linked",
+      "wp_reference": "FLUX-WP-9207"
     },
     "4191-assembly-lifecycle-undo-finish": {
       "classification": "deferred-for-volume",
@@ -968,7 +969,8 @@
       "jira_key": "NEXUS-1629",
       "jira_url": "https://dutchie.atlassian.net/browse/NEXUS-1629",
       "ticket_filed_at": "2026-12-28",
-      "wp_state": "creating"
+      "wp_state": "linked",
+      "wp_reference": "FLUX-WP-9206"
     },
     "4210-distillation-late-save-editor": {
       "classification": "deferred-for-volume",
