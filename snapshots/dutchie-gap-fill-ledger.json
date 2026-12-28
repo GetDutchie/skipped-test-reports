@@ -850,11 +850,14 @@
       "gap_keys": [
         "27437-apps/marketplace/src/components/layouts/one-column/index.tsx"
       ],
-      "pr_state": "open",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "01ca0e2e7eff40889de3f91715738152603b803f",
         "at": "2026-12-28 15:10Z"
-      }
+      },
+      "pr_merged_at": "2026-12-28T15:10:27Z",
+      "pr_merge_sha": "7075946c953eb83ac046f6e963f8241a46b854ab",
+      "pr_blocker": null
     },
     {
       "kind": "test",
