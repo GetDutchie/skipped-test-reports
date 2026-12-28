@@ -870,11 +870,14 @@
       "gap_keys": [
         "27464-apps/marketplace/src/components/core/loading-skeletons"
       ],
-      "pr_state": "open",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "a087266f61fd65e9c315916a6eff5a31d46aeab6",
         "at": "2026-12-28 15:10Z"
-      }
+      },
+      "pr_merged_at": "2026-12-28T15:10:51Z",
+      "pr_merge_sha": "f1257e66565df36b79af4d225f44d9a4dadc3f79",
+      "pr_blocker": null
     },
     {
       "kind": "test",
