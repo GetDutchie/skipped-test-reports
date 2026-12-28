@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": "1798025810.0",
+  "last_processed_ts": "1798198502.0",
   "entries": {
     "876-package.json": {
       "classification": "unclear",
@@ -21,35 +21,45 @@
       "reason": "stale-risk: shareableUpstream wrapping/joins only observable via heavy reporting integration harness; indirectly covered by reporting-result-cache integration test",
       "last_seen": "2026-12-09",
       "times_seen": 1,
-      "last_notified": "2026-12-16"
+      "last_notified": "2026-12-28",
+      "likelySeverity": "N/A (forced-analogy: P3)",
+      "severityReasoning": "internal reporting speed only"
     },
     "862-scripts/audit-worked-abandonment-cancellations.mts": {
       "classification": "unclear",
       "reason": "CLI apply path mutates shared live DB; read paths need heavy abandonment seed; deferred",
       "last_seen": "2026-12-10",
       "times_seen": 1,
-      "last_notified": "2026-12-17"
+      "last_notified": "2026-12-28",
+      "likelySeverity": "N/A (forced-analogy: P2)",
+      "severityReasoning": "wrong bulk reversal of internal work"
     },
     "859-scripts/resolve-account-drift-collisions.mts": {
       "classification": "unclear",
       "reason": "CLI apply path mutates shared live DB; deferred, candidate: database_unavailable/--help paths",
       "last_seen": "2026-12-10",
       "times_seen": 1,
-      "last_notified": "2026-12-17"
+      "last_notified": "2026-12-28",
+      "likelySeverity": "N/A (forced-analogy: P2)",
+      "severityReasoning": "wrong bulk repair of internal work"
     },
     "927-src/workers/temporal/activities.ts": {
       "classification": "unclear",
       "reason": "worker principal-directory now uncached; no seam to observe extra Identity reads without a real Identity",
       "last_seen": "2026-12-11",
       "times_seen": 1,
-      "last_notified": "2026-12-18"
+      "last_notified": "2026-12-28",
+      "likelySeverity": "N/A (forced-analogy: P3)",
+      "severityReasoning": "extra Identity reads only"
     },
     "923-WorkDatesEditor.tsx+ProjectWorkScope.tsx": {
       "classification": "unclear",
       "reason": "copy/className-only change; asserting would pin copy/classes (low value)",
       "last_seen": "2026-12-11",
       "times_seen": 1,
-      "last_notified": "2026-12-18"
+      "last_notified": "2026-12-28",
+      "likelySeverity": "N/A (forced-analogy: P3)",
+      "severityReasoning": "cosmetic copy only"
     },
     "932-src/ui/features/implementation-home/HomeWorkTable.tsx": {
       "classification": "unclear",
@@ -73,7 +83,9 @@
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
       "times_seen": 1,
-      "last_notified": "2026-12-17"
+      "last_notified": "2026-12-28",
+      "likelySeverity": "N/A (forced-analogy: P3)",
+      "severityReasoning": "one sale left unreconciled"
     },
     "987-package.json+alchemy-ci.yml": {
       "classification": "unclear",
@@ -81,7 +93,9 @@
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
       "times_seen": 1,
-      "last_notified": "2026-12-18"
+      "last_notified": "2026-12-28",
+      "likelySeverity": "N/A (forced-analogy: P3)",
+      "severityReasoning": "dependency bump, CI would catch"
     },
     "983-src/ui/features/implementation-tour/tour-copy.ts": {
       "classification": "unclear",
@@ -379,7 +393,7 @@
         "996-AccountDetail.tsx+activity-label.ts"
       ],
       "pr_state": "open",
-      "pr_blocker": "dutchie-reviewer COMMENTED only, label ask: manual merge required"
+      "pr_blocker": "approved by dutchie-reviewer-agent[bot]; Part 5 trusts only dutchie-reviewer[bot] for this repo: manual merge required"
     },
     {
       "kind": "test",
@@ -431,7 +445,7 @@
         "1063-src/ui/features/account-preview/AccountNotesEditor.tsx"
       ],
       "pr_state": "open",
-      "pr_blocker": "approved by dutchie-reviewer-agent[bot]; Part 5 trusts dutchie-reviewer[bot] for this repo: manual merge required"
+      "pr_blocker": "approved by dutchie-reviewer-agent[bot]; Part 5 trusts only dutchie-reviewer[bot] for this repo: manual merge required"
     },
     {
       "kind": "test",
@@ -444,7 +458,8 @@
       "gap_keys": [
         "1048-src/api/routes/implementation-job-routes.ts"
       ],
-      "pr_state": "open"
+      "pr_state": "open",
+      "pr_blocker": "approved by dutchie-reviewer-agent[bot]; Part 5 trusts only dutchie-reviewer[bot] for this repo: manual merge required"
     },
     {
       "kind": "test",
@@ -457,7 +472,8 @@
       "gap_keys": [
         "1072-src/api/routes/implementation-project-routes.ts"
       ],
-      "pr_state": "open"
+      "pr_state": "open",
+      "pr_blocker": "approved by dutchie-reviewer-agent[bot]; Part 5 trusts only dutchie-reviewer[bot] for this repo: manual merge required"
     },
     {
       "kind": "test",
@@ -470,7 +486,8 @@
       "gap_keys": [
         "1048-src/ui/features/implementation-views/AccountList.tsx"
       ],
-      "pr_state": "open"
+      "pr_state": "open",
+      "pr_blocker": "approved by dutchie-reviewer-agent[bot]; Part 5 trusts only dutchie-reviewer[bot] for this repo: manual merge required"
     },
     {
       "kind": "test",
@@ -483,7 +500,8 @@
       "gap_keys": [
         "1048-src/ui/features/implementation-views/UnifiedAccountWork.tsx"
       ],
-      "pr_state": "open"
+      "pr_state": "open",
+      "pr_blocker": "approved by dutchie-reviewer-agent[bot]; Part 5 trusts only dutchie-reviewer[bot] for this repo: manual merge required"
     }
   ]
 }
