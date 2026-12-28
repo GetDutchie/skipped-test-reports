@@ -2914,7 +2914,11 @@
       "gap_keys": [
         "5074-superuser-data-wipe/page.tsx"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "e31e9b0a40be5e7cd46d7b121089ce478b69f41b",
+        "at": "2026-12-28 15:22Z"
+      }
     }
   ]
 }
