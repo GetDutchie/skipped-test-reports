@@ -1348,15 +1348,15 @@
       "ticket_last_nudged": "2026-12-25"
     },
     "4782-create-group-catch-toast-after-unmount": {
-      "classification": "needs-production-change",
+      "classification": "unclear",
       "description": "Create-group catch toast has no alive check (late error toast after unmount)",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-28",
       "times_seen": 1,
-      "last_notified": "2026-12-11",
+      "last_notified": "2026-12-28",
       "likelySeverity": "P3",
       "severityReasoning": "cosmetic late toast",
-      "blocker": "add alive guard before toast.error in the catch (create-group-from-user-dialog.tsx)",
+      "blocker": "intended behavior undecided: a late failure toast may be useful after the dialog closes",
       "surfaced_bug": true,
       "bugEvidence": "suspected"
     },
@@ -1682,24 +1682,39 @@
       "severityReasoning": "not inspected this run"
     },
     "5148-nexus-agent-server/src/tools/products/update-products.ts": {
-      "classification": "deferred-for-volume",
-      "description": "HIGH stale: SURO live check missing in batch product update",
+      "classification": "needs-production-change",
+      "description": "Dex update_product / update_products save for a read-only super user (SURO); LeafLogix update-product has no [DataChange] guard either",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-28",
       "times_seen": 1,
-      "last_notified": "2026-12-16",
-      "likelySeverity": "P1",
-      "severityReasoning": "not inspected this run"
+      "last_notified": "2026-12-28",
+      "likelySeverity": "P2",
+      "severityReasoning": "internal super users only; edit still needs approval",
+      "blocker": "performUpdateProduct needs a read-only super user check, or LeafLogix needs [DataChange]",
+      "surfaced_bug": true,
+      "bugEvidence": "confirmed",
+      "repro_sha": "9c61f4091f349d405289714c209e136c550f3574",
+      "repro_test": "apps/nexus-agent-server/src/tools/products/ (temporary, from update-product.test.ts) › super user SURO",
+      "repro_output": "expected requests to not include '/api/product-master/update-product'",
+      "ticket_state": "filed",
+      "ticket_fingerprint": "nexus-5148-14223ae1c3",
+      "jira_key": "NEXUS-1631",
+      "jira_url": "https://dutchie.atlassian.net/browse/NEXUS-1631",
+      "ticket_filed_at": "2026-12-28",
+      "wp_reference": "FLUX-WP-9209",
+      "wp_state": "linked"
     },
     "5074-superuser-data-wipe/page.tsx": {
-      "classification": "deferred-for-volume",
-      "description": "HIGH stale: Purge/Abort use rendered isReadOnly, no live check",
+      "classification": "needs-production-change",
+      "description": "Data wipe: rendered read-only blocking now tested (#5884). Click-time isReadOnlyNow check is still absent; not reproduced. LeafLogix purge-data has [DataChange].",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-28",
       "times_seen": 1,
-      "last_notified": "2026-12-16",
-      "likelySeverity": "P1",
-      "severityReasoning": "not inspected this run"
+      "last_notified": "2026-12-28",
+      "likelySeverity": "P3",
+      "severityReasoning": "staging stores only; server checks the wipe request",
+      "blocker": "click-time check needs page.tsx change; server already enforces purge",
+      "generated_pr": 5884
     },
     "4835-reports-configure-scheduler-writes": {
       "classification": "deferred-for-volume",
@@ -1891,7 +1906,8 @@
       "severityReasoning": "revenue-adjacent writes during expired grant; scope single-location",
       "blocker": "Production code lacks the live SURO check; a test asserting zero writes after grant expiry would fail",
       "surfaced_bug": true,
-      "bugEvidence": "suspected"
+      "bugEvidence": "suspected",
+      "recheck_note": "2026-12-28 (code read, 9c61f4091f): API Queue, Data Import and local-discount-editor now use isReadOnlyNow; Grow Settings and Apex still use only the rendered value. Not reproduced."
     },
     "5316-build-scope-guide-analyst-edges": {
       "classification": "needs-production-change",
@@ -2018,6 +2034,39 @@
       "wp_reference": "FLUX-WP-8533",
       "ticket_reconfirmed_at": "2026-12-24",
       "recheck_note": "2026-12-24: ticket closed by Jira automation when test-only PR #5836 merged, because its description linked the ticket. Bug NOT fixed: still fails on e28d8d013e. Needs a human to reopen. 2026-12-25: still Done; affected component unchanged since e28d8d013e, still needs a human to reopen."
+    },
+    "5759-use-package-cost-entry-owner-change-while-open": {
+      "classification": "closeable",
+      "description": "Package cost dialog: store/session change while open; blocked by another Inventory dialog",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "times_seen": 1,
+      "last_notified": null,
+      "likelySeverity": "P3",
+      "severityReasoning": "flagged off by default",
+      "generated_pr": 5881
+    },
+    "5843-lab-upload-review-statuses-back-disabled": {
+      "classification": "closeable",
+      "description": "Lab upload review: refused/unverified/not-attempted labels and Back disabled while busy",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "times_seen": 1,
+      "last_notified": null,
+      "likelySeverity": "P3",
+      "severityReasoning": "component not rendered on develop yet",
+      "generated_pr": 5882
+    },
+    "5869-cultivation-links-shipped-constant": {
+      "classification": "closeable",
+      "description": "Cultivation links: shipped SHOW_PRODUCT_INFO_SYNC_SETTINGS value untested",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "times_seen": 1,
+      "last_notified": null,
+      "likelySeverity": "P3",
+      "severityReasoning": "behind rollout flag",
+      "generated_pr": 5883
     }
   },
   "generated_prs": [
@@ -2845,6 +2894,19 @@
         "head": "50263f9e500f5195863d57b88b9eab0eb23215e9",
         "at": "2026-12-28 15:10Z"
       }
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/dutchie-nexus",
+      "number": 5884,
+      "node_id": "PR_kwDOR_PUbs8AAAABa6I3lw",
+      "base": "develop",
+      "created_head_sha": "e31e9b0a40be5e7cd46d7b121089ce478b69f41b",
+      "run_id": "nexus-gf-20261228T144154",
+      "gap_keys": [
+        "5074-superuser-data-wipe/page.tsx"
+      ],
+      "pr_state": "open"
     }
   ]
 }
