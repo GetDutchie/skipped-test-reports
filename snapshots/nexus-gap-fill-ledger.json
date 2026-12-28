@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": "1798207480.619249",
+  "last_processed_ts": "1798466898.267919",
   "entries": {
     "1646-apps/nexus/src/pages/inventory/audits/audit-form-sheet.tsx": {
       "classification": "e2e-out-of-scope",
@@ -20,7 +20,7 @@
       "first_seen": "2026-09-17",
       "last_seen": "2026-09-17",
       "times_seen": 1,
-      "last_notified": "2026-12-03",
+      "last_notified": "2026-12-28",
       "likelySeverity": "P3",
       "severityReasoning": "Prose-only change; no FE behavior at risk"
     },
@@ -180,7 +180,7 @@
       "first_seen": "2026-11-09",
       "last_seen": "2026-11-09",
       "times_seen": 1,
-      "last_notified": "2026-11-26",
+      "last_notified": "2026-12-28",
       "likelySeverity": "P3",
       "severityReasoning": "Bad URL params only affect a settings list read"
     },
@@ -251,7 +251,7 @@
       "first_seen": "2026-11-12",
       "last_seen": "2026-11-12",
       "times_seen": 1,
-      "last_notified": "2026-12-03",
+      "last_notified": "2026-12-28",
       "likelySeverity": "P3",
       "severityReasoning": "Support entry point from a rollout-gated billing card dead-ends; contact is possible via other channels, no revenue/compliance impact"
     },
@@ -277,7 +277,7 @@
       "first_seen": "2026-11-18",
       "last_seen": "2026-11-18",
       "times_seen": 1,
-      "last_notified": "2026-11-26",
+      "last_notified": "2026-12-28",
       "likelySeverity": "P3",
       "severityReasoning": "Live nightly e2e scenarios fail/mislead; no customer impact",
       "blocker": "Needs live Playwright run against a real backend to update/verify; not runnable here"
@@ -408,7 +408,7 @@
       "first_seen": "2026-11-19",
       "last_seen": "2026-11-19",
       "times_seen": 1,
-      "last_notified": "2026-11-27",
+      "last_notified": "2026-12-28",
       "likelySeverity": "P3",
       "severityReasoning": "needs Connect browser spec; no unit seam"
     },
@@ -466,7 +466,7 @@
       "first_seen": "2026-11-20",
       "last_seen": "2026-11-20",
       "times_seen": 1,
-      "last_notified": "2026-11-30",
+      "last_notified": "2026-12-28",
       "likelySeverity": "P3",
       "severityReasoning": "Print shows more rows than searched; cosmetic/operational."
     },
@@ -499,7 +499,7 @@
       "first_seen": "2026-11-20",
       "last_seen": "2026-11-20",
       "times_seen": 1,
-      "last_notified": "2026-11-30",
+      "last_notified": "2026-12-28",
       "likelySeverity": "P3",
       "severityReasoning": "CI/deploy decisions or CMS proposals regress."
     },
@@ -729,7 +729,7 @@
       "first_seen": "2026-11-26",
       "last_seen": "2026-11-26",
       "times_seen": 1,
-      "last_notified": "2026-11-26",
+      "last_notified": "2026-12-28",
       "likelySeverity": "P3",
       "severityReasoning": "A failed unclaimed-products read renders \"All clear\" instead of an error; low-impact dashboard tile with Refresh workaround."
     },
@@ -1366,7 +1366,7 @@
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
       "times_seen": 1,
-      "last_notified": "2026-12-11",
+      "last_notified": "2026-12-28",
       "likelySeverity": "P3",
       "severityReasoning": "pre-exposure page, server authoritative",
       "blocker": "page.tsx handleSchedule needs isReadOnlyNow() check"
@@ -1901,7 +1901,7 @@
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
       "times_seen": 1,
-      "last_notified": "2026-12-18",
+      "last_notified": "2026-12-28",
       "likelySeverity": "P2",
       "severityReasoning": "revenue-adjacent writes during expired grant; scope single-location",
       "blocker": "Production code lacks the live SURO check; a test asserting zero writes after grant expiry would fail",
@@ -1915,7 +1915,7 @@
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
       "times_seen": 1,
-      "last_notified": "2026-12-18",
+      "last_notified": "2026-12-28",
       "likelySeverity": "P3",
       "severityReasoning": "Guide/Analyst-only PR may skip host build; CI only",
       "blocker": "A test asserting the edges would fail against build-scope.mjs; needs script change",
@@ -1928,7 +1928,7 @@
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
       "times_seen": 1,
-      "last_notified": "2026-12-18",
+      "last_notified": "2026-12-28",
       "likelySeverity": "P3",
       "severityReasoning": "cosmetic status in single settings page",
       "blocker": "Intended behavior undecided (policy)"
@@ -2015,7 +2015,7 @@
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-25",
       "times_seen": 1,
-      "last_notified": "2026-12-25",
+      "last_notified": "2026-12-28",
       "likelySeverity": "P3",
       "surfaced_bug": true,
       "bugEvidence": "confirmed",
@@ -2033,7 +2033,7 @@
       "ticket_filed_at": "2026-12-24",
       "wp_reference": "FLUX-WP-8533",
       "ticket_reconfirmed_at": "2026-12-24",
-      "recheck_note": "2026-12-24: ticket closed by Jira automation when test-only PR #5836 merged, because its description linked the ticket. Bug NOT fixed: still fails on e28d8d013e. Needs a human to reopen. 2026-12-25: still Done; affected component unchanged since e28d8d013e, still needs a human to reopen."
+      "recheck_note": "2026-12-24: ticket closed by Jira automation when test-only PR #5836 merged, because its description linked the ticket. Bug NOT fixed: still fails on e28d8d013e. Needs a human to reopen. 2026-12-25: still Done; affected component unchanged since e28d8d013e, still needs a human to reopen. 2026-12-28: still Done; no commits under order-guide since e28d8d013e; test not re-run."
     },
     "5759-use-package-cost-entry-owner-change-while-open": {
       "classification": "closeable",
@@ -2044,7 +2044,9 @@
       "last_notified": null,
       "likelySeverity": "P3",
       "severityReasoning": "flagged off by default",
-      "generated_pr": 5881
+      "generated_pr": 5881,
+      "resolved_at": "2026-12-28",
+      "resolution": "merged #5881"
     },
     "5843-lab-upload-review-statuses-back-disabled": {
       "classification": "closeable",
@@ -2055,7 +2057,9 @@
       "last_notified": null,
       "likelySeverity": "P3",
       "severityReasoning": "component not rendered on develop yet",
-      "generated_pr": 5882
+      "generated_pr": 5882,
+      "resolved_at": "2026-12-28",
+      "resolution": "merged #5882"
     },
     "5869-cultivation-links-shipped-constant": {
       "classification": "closeable",
@@ -2066,7 +2070,9 @@
       "last_notified": null,
       "likelySeverity": "P3",
       "severityReasoning": "behind rollout flag",
-      "generated_pr": 5883
+      "generated_pr": 5883,
+      "resolved_at": "2026-12-28",
+      "resolution": "merged #5883"
     }
   },
   "generated_prs": [
@@ -2643,7 +2649,7 @@
         "5710-classic-dex-callouts"
       ],
       "pr_state": "open",
-      "pr_blocker": "needs code owner approval from @GetDutchie/dex"
+      "pr_blocker": "needs @GetDutchie/dex code owner approval"
     },
     {
       "kind": "test",
@@ -2863,11 +2869,17 @@
       "gap_keys": [
         "5759-use-package-cost-entry-owner-change-while-open"
       ],
-      "pr_state": "pending_automerge",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "47986327a3b3dc8d92862972628a57f626851270",
         "at": "2026-12-28 15:14Z"
-      }
+      },
+      "pr_merged_at": "2026-12-28 15:26Z",
+      "pr_merge_sha": "aac6506ed4dde1f0663692d714c5e6452017ade6",
+      "enqueue_attempts": 1,
+      "last_added_event_id": "ATMQE_lADOR_PUbs8AAAABtThnW88AAAAJi8pOnA",
+      "last_enqueued_at": "2026-12-28T15:14:50Z",
+      "queue_group_sha": "aac6506ed4dde1f0663692d714c5e6452017ade6"
     },
     {
       "kind": "test",
@@ -2880,11 +2892,17 @@
       "gap_keys": [
         "5843-lab-upload-review-statuses-back-disabled"
       ],
-      "pr_state": "pending_automerge",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "619cfe1275cacbd10c1817b5c746cf970c9c4b90",
         "at": "2026-12-28 15:14Z"
-      }
+      },
+      "pr_merged_at": "2026-12-28 15:26Z",
+      "pr_merge_sha": "209d9c0265168990c1bb99ec755652888fa07dd0",
+      "enqueue_attempts": 1,
+      "last_added_event_id": "ATMQE_lADOR_PUbs8AAAABtThyjs8AAAAJi8qG8Q",
+      "last_enqueued_at": "2026-12-28T15:14:58Z",
+      "queue_group_sha": "209d9c0265168990c1bb99ec755652888fa07dd0"
     },
     {
       "kind": "test",
@@ -2897,11 +2915,17 @@
       "gap_keys": [
         "5869-cultivation-links-shipped-constant"
       ],
-      "pr_state": "pending_automerge",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "50263f9e500f5195863d57b88b9eab0eb23215e9",
         "at": "2026-12-28 15:10Z"
-      }
+      },
+      "pr_merged_at": "2026-12-28 15:22Z",
+      "pr_merge_sha": "0e9bd3cb0c8369ddf79be12757ae29e119b60e2b",
+      "enqueue_attempts": 1,
+      "last_added_event_id": "ATMQE_lADOR_PUbs8AAAABtTh-A88AAAAJi8PBfA",
+      "last_enqueued_at": "2026-12-28T15:10:54Z",
+      "queue_group_sha": "0e9bd3cb0c8369ddf79be12757ae29e119b60e2b"
     },
     {
       "kind": "test",
@@ -2914,11 +2938,17 @@
       "gap_keys": [
         "5074-superuser-data-wipe/page.tsx"
       ],
-      "pr_state": "pending_automerge",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "e31e9b0a40be5e7cd46d7b121089ce478b69f41b",
         "at": "2026-12-28 15:22Z"
-      }
+      },
+      "pr_merged_at": "2026-12-28 15:33Z",
+      "pr_merge_sha": "830e183db95aaa98ffef7ecf98bed08644eb9478",
+      "enqueue_attempts": 1,
+      "last_added_event_id": "ATMQE_lADOR_PUbs8AAAABtTqnRs8AAAAJi9ZWvg",
+      "last_enqueued_at": "2026-12-28T15:22:15Z",
+      "queue_group_sha": "830e183db95aaa98ffef7ecf98bed08644eb9478"
     }
   ]
 }
