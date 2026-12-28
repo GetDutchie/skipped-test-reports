@@ -2863,7 +2863,11 @@
       "gap_keys": [
         "5759-use-package-cost-entry-owner-change-while-open"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "47986327a3b3dc8d92862972628a57f626851270",
+        "at": "2026-12-28 15:14Z"
+      }
     },
     {
       "kind": "test",
