@@ -2838,7 +2838,11 @@
       "gap_keys": [
         "5869-cultivation-links-shipped-constant"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "50263f9e500f5195863d57b88b9eab0eb23215e9",
+        "at": "2026-12-28 15:10Z"
+      }
     }
   ]
 }
