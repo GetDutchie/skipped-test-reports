@@ -830,7 +830,11 @@
       "gap_keys": [
         "27052-apps/armageddon/lib/tasks/backfill_purchase_order_retailer_edited_at.rake"
       ],
-      "pr_state": "open"
+      "pr_state": "open",
+      "merge_intent": {
+        "head": "758c63a476582d41f07944d7e73991ec1d3fa45b",
+        "at": "2026-12-28 15:10Z"
+      }
     },
     {
       "kind": "test",
