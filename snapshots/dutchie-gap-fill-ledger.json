@@ -817,11 +817,14 @@
       "gap_keys": [
         "26913-apps/armageddon/app/serializable/serializable_purchase_order.rb"
       ],
-      "pr_state": "open",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "553e172554fdf8251250324d9162000d7ae99aea",
         "at": "2026-12-29 15:10Z"
-      }
+      },
+      "pr_merged_at": "2026-12-29T15:10:51Z",
+      "pr_merge_sha": "a7ccf989997c2885ea59bbb1cf2b1d2c95be7ca0",
+      "pr_blocker": null
     },
     {
       "kind": "test",
