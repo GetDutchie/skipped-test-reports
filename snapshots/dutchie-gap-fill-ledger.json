@@ -897,11 +897,14 @@
       "gap_keys": [
         "27532-packages/shared/helpers/dispensaries.js"
       ],
-      "pr_state": "open",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "1683d5a7d7c13b15edcebb6e9d443a0f61217332",
         "at": "2026-12-29 15:14Z"
-      }
+      },
+      "pr_merged_at": "2026-12-29T15:14:09Z",
+      "pr_merge_sha": "46e901ade7f1b50b923b1de908d13b18b4283c91",
+      "pr_blocker": null
     },
     {
       "kind": "test",
