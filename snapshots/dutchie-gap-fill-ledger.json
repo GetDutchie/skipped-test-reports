@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": "1797937948.085759",
+  "last_processed_ts": "1798197098.517549",
   "entries": {
     "26931-apps/marketplace/src/components/product-card-v2/views/card-view.tsx": {
       "classification": "deferred-for-volume",
@@ -57,17 +57,6 @@
       "severityReasoning": "same filter, individually low blast radius",
       "last_notified": "2026-12-16"
     },
-    "26913-apps/armageddon/app/serializable/serializable_purchase_order.rb": {
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "times_seen": 2,
-      "classification": "deferred-for-volume",
-      "description": "version_vendor_field branching covered via show_spec, not serializer spec",
-      "blocker": null,
-      "likelySeverity": "P3",
-      "severityReasoning": "PO display of historical vendor",
-      "last_notified": "2026-12-16"
-    },
     "26936-apps/marketplace/src/components/modals/kiosk-checkout/v3/medical-verification/kiosk-medical-verification-view.tsx": {
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
@@ -97,7 +86,7 @@
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
       "times_seen": 1,
-      "last_notified": "2026-12-16",
+      "last_notified": "2026-12-29",
       "likelySeverity": "P3",
       "severityReasoning": "dev/deploy tooling only, no customer data path"
     },
@@ -108,7 +97,7 @@
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
       "times_seen": 1,
-      "last_notified": "2026-12-16",
+      "last_notified": "2026-12-29",
       "likelySeverity": "P3",
       "severityReasoning": "cosmetic spacing on CMS pages"
     },
@@ -167,7 +156,7 @@
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
       "times_seen": 1,
-      "last_notified": "2026-12-21",
+      "last_notified": "2026-12-29",
       "likelySeverity": "P3",
       "severityReasoning": "thin route wiring, flag-gated kiosk pages"
     },
