@@ -918,7 +918,11 @@
         "27535-apps/marketplace/src/components/location-settings-popover/location-settings.hooks.ts",
         "27535-apps/marketplace/src/components/location-settings-popover/components/distance-slider.tsx"
       ],
-      "pr_state": "open"
+      "pr_state": "open",
+      "merge_intent": {
+        "head": "413e066f698149a731788c471e914c3af9d678ea",
+        "at": "2026-12-29 15:14Z"
+      }
     },
     {
       "kind": "test",
