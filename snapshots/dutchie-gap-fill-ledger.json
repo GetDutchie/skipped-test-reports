@@ -797,7 +797,14 @@
       "gap_keys": [
         "26458-apps/armageddon/app/workers/(fetch_user_segments|get_bulk_statuses|finds_integration|integration_helpers|dpos_location_mapping_worker|batch_location_update).rb"
       ],
-      "pr_state": "open"
+      "pr_state": "merged",
+      "merge_intent": {
+        "head": "87da50868e6b5fd6204aef4a48a5e5c5c3597b2b",
+        "at": "2026-12-28 15:09Z"
+      },
+      "pr_merged_at": "2026-12-28T15:09:44Z",
+      "pr_merge_sha": "067f0510e27316629f72f0f170c1e29e52cb9721",
+      "pr_blocker": null
     },
     {
       "kind": "test",
@@ -823,7 +830,14 @@
       "gap_keys": [
         "27052-apps/armageddon/lib/tasks/backfill_purchase_order_retailer_edited_at.rake"
       ],
-      "pr_state": "open"
+      "pr_state": "merged",
+      "merge_intent": {
+        "head": "758c63a476582d41f07944d7e73991ec1d3fa45b",
+        "at": "2026-12-28 15:10Z"
+      },
+      "pr_merged_at": "2026-12-28T15:10:06Z",
+      "pr_merge_sha": "941dd69e43c548a4fa49270c831fd47f9c486108",
+      "pr_blocker": null
     },
     {
       "kind": "test",
@@ -836,7 +850,14 @@
       "gap_keys": [
         "27437-apps/marketplace/src/components/layouts/one-column/index.tsx"
       ],
-      "pr_state": "open"
+      "pr_state": "merged",
+      "merge_intent": {
+        "head": "01ca0e2e7eff40889de3f91715738152603b803f",
+        "at": "2026-12-28 15:10Z"
+      },
+      "pr_merged_at": "2026-12-28T15:10:27Z",
+      "pr_merge_sha": "7075946c953eb83ac046f6e963f8241a46b854ab",
+      "pr_blocker": null
     },
     {
       "kind": "test",
@@ -849,7 +870,14 @@
       "gap_keys": [
         "27464-apps/marketplace/src/components/core/loading-skeletons"
       ],
-      "pr_state": "open"
+      "pr_state": "merged",
+      "merge_intent": {
+        "head": "a087266f61fd65e9c315916a6eff5a31d46aeab6",
+        "at": "2026-12-28 15:10Z"
+      },
+      "pr_merged_at": "2026-12-28T15:10:51Z",
+      "pr_merge_sha": "f1257e66565df36b79af4d225f44d9a4dadc3f79",
+      "pr_blocker": null
     },
     {
       "kind": "test",
@@ -861,6 +889,33 @@
       "run_id": "dutchie-gf-20261225-1504",
       "gap_keys": [
         "27532-packages/shared/helpers/dispensaries.js"
+      ],
+      "pr_state": "open"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/Dutchie",
+      "number": 27614,
+      "node_id": "PR_kwDOB_ZXY88AAAABa6Mi7g",
+      "base": "develop",
+      "created_head_sha": "413e066f698149a731788c471e914c3af9d678ea",
+      "run_id": "dutchie-gf-20261228-1505",
+      "gap_keys": [
+        "27535-apps/marketplace/src/components/location-settings-popover/location-settings.hooks.ts",
+        "27535-apps/marketplace/src/components/location-settings-popover/components/distance-slider.tsx"
+      ],
+      "pr_state": "open"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/Dutchie",
+      "number": 27615,
+      "node_id": "PR_kwDOB_ZXY88AAAABa6NIlA",
+      "base": "develop",
+      "created_head_sha": "dd7ee27b77f891680acef735ba8c5a73bb92bb0e",
+      "run_id": "dutchie-gf-20261228-1505",
+      "gap_keys": [
+        "27536-apps/marketplace/src/components/core/text-input/address-suggestion.tsx"
       ],
       "pr_state": "open"
     }

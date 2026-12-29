@@ -9,7 +9,7 @@
       "first_seen": "2026-09-16",
       "last_seen": "2026-11-16",
       "times_seen": 2,
-      "last_notified": "2026-12-18",
+      "last_notified": "2026-12-28",
       "likelySeverity": "P3",
       "severityReasoning": "backfilled: low-impact test-infra/e2e gap, no direct revenue path shown"
     },
@@ -20,7 +20,7 @@
       "first_seen": "2026-09-15",
       "last_seen": "2026-11-16",
       "times_seen": 2,
-      "last_notified": "2026-12-18",
+      "last_notified": "2026-12-28",
       "likelySeverity": "P3",
       "severityReasoning": "backfilled: low-impact test-infra/e2e gap, no direct revenue path shown"
     },
@@ -31,7 +31,7 @@
       "first_seen": "2026-09-15",
       "last_seen": "2026-11-16",
       "times_seen": 2,
-      "last_notified": "2026-12-18",
+      "last_notified": "2026-12-28",
       "likelySeverity": "P3",
       "severityReasoning": "backfilled: low-impact test-infra/e2e gap, no direct revenue path shown"
     },
@@ -42,7 +42,7 @@
       "first_seen": "2026-09-15",
       "last_seen": "2026-11-17",
       "times_seen": 1,
-      "last_notified": "2026-12-18",
+      "last_notified": "2026-12-28",
       "likelySeverity": "P3"
     },
     "912-e2e/tests/": {
@@ -63,7 +63,7 @@
       "first_seen": "2026-09-17",
       "last_seen": "2026-11-17",
       "times_seen": 1,
-      "last_notified": "2026-12-18",
+      "last_notified": "2026-12-28",
       "likelySeverity": "P3"
     },
     "914-src/pages/public-brand-menu/public-order-submission.ts": {
@@ -161,7 +161,7 @@
       "first_seen": "2026-10-05",
       "last_seen": "2026-11-17",
       "times_seen": 1,
-      "last_notified": "2026-12-18",
+      "last_notified": "2026-12-28",
       "likelySeverity": "P3"
     },
     "1140-src/pages/advertising/campaign-insights/contexts/data-source-context.tsx": {
@@ -239,7 +239,7 @@
       "first_seen": "2026-11-06",
       "last_seen": "2026-11-16",
       "times_seen": 1,
-      "last_notified": "2026-12-18",
+      "last_notified": "2026-12-28",
       "likelySeverity": "P3",
       "severityReasoning": "dev-only proxy config; only breaks local dev calls"
     },
@@ -261,7 +261,7 @@
       "first_seen": "2026-11-17",
       "last_seen": "2026-11-17",
       "times_seen": 1,
-      "last_notified": "2026-12-18",
+      "last_notified": "2026-12-28",
       "likelySeverity": "P3",
       "severityReasoning": "dead flag plumbing, no user-visible behavior"
     },
@@ -763,7 +763,7 @@
         "1637-use-select-entire-region.ts"
       ],
       "pr_state": "open",
-      "pr_blocker": "approver dutchie-reviewer-agent[bot] not in Part 5 trusted list (CLEAN, green)"
+      "pr_blocker": "manual merge required: approver dutchie-reviewer-agent[bot] not in Part 5 trusted list (CLEAN, all checks green 2026-12-28)"
     },
     {
       "kind": "test",
@@ -777,7 +777,7 @@
         "1637-use-not-carried-retailer-preview.ts"
       ],
       "pr_state": "open",
-      "pr_blocker": "approver dutchie-reviewer-agent[bot] not in Part 5 trusted list (CLEAN, green)"
+      "pr_blocker": "manual merge required: approver dutchie-reviewer-agent[bot] not in Part 5 trusted list (CLEAN, all checks green 2026-12-28)"
     },
     {
       "kind": "test",
@@ -791,7 +791,7 @@
         "1606-use-brand-naming-rules.ts"
       ],
       "pr_state": "open",
-      "pr_blocker": "Playwright E2E cannot build: pnpm codegen fails since Dutchie#27396 removed PO-vendor GraphQL from develop (fixes open: Dutchie#27458, brands-portal#1644); approver dutchie-reviewer-agent[bot] not in Part 5 trusted list"
+      "pr_blocker": "manual merge required: approver dutchie-reviewer-agent[bot] not in Part 5 trusted list (CLEAN, all checks green 2026-12-28)"
     },
     {
       "kind": "test",
@@ -805,7 +805,7 @@
         "1606-engine/blocks.ts"
       ],
       "pr_state": "open",
-      "pr_blocker": "Playwright E2E cannot build: pnpm codegen fails since Dutchie#27396 removed PO-vendor GraphQL from develop (fixes open: Dutchie#27458, brands-portal#1644); approver dutchie-reviewer-agent[bot] not in Part 5 trusted list"
+      "pr_blocker": "manual merge required: approver dutchie-reviewer-agent[bot] not in Part 5 trusted list (CLEAN, all checks green 2026-12-28)"
     },
     {
       "kind": "test",
@@ -819,7 +819,7 @@
         "1606-engine/render-name.ts"
       ],
       "pr_state": "open",
-      "pr_blocker": "Playwright E2E cannot build: pnpm codegen fails since Dutchie#27396 removed PO-vendor GraphQL from develop (fixes open: Dutchie#27458, brands-portal#1644); approver dutchie-reviewer-agent[bot] not in Part 5 trusted list"
+      "pr_blocker": "manual merge required: approver dutchie-reviewer-agent[bot] not in Part 5 trusted list (CLEAN, all checks green 2026-12-28)"
     },
     {
       "kind": "test",
@@ -833,7 +833,7 @@
         "1606-category-rule-editor.tsx"
       ],
       "pr_state": "open",
-      "pr_blocker": "Playwright E2E cannot build: pnpm codegen fails since Dutchie#27396 removed PO-vendor GraphQL from develop (fixes open: Dutchie#27458, brands-portal#1644); approver dutchie-reviewer-agent[bot] not in Part 5 trusted list"
+      "pr_blocker": "manual merge required: approver dutchie-reviewer-agent[bot] not in Part 5 trusted list (CLEAN, all checks green 2026-12-28)"
     },
     {
       "kind": "test",
@@ -847,7 +847,7 @@
         "1649-src/pages/link-desk/product-connect/utils.ts"
       ],
       "pr_state": "open",
-      "pr_blocker": "Playwright E2E cannot build: pnpm codegen fails since Dutchie#27396 removed PO-vendor GraphQL from develop (fixes open: Dutchie#27458, brands-portal#1644); approver dutchie-reviewer-agent[bot] not in Part 5 trusted list"
+      "pr_blocker": "manual merge required: approver dutchie-reviewer-agent[bot] not in Part 5 trusted list (CLEAN, all checks green 2026-12-28)"
     }
   ]
 }
