@@ -938,11 +938,14 @@
       "gap_keys": [
         "27536-apps/marketplace/src/components/core/text-input/address-suggestion.tsx"
       ],
-      "pr_state": "open",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "dd7ee27b77f891680acef735ba8c5a73bb92bb0e",
         "at": "2026-12-29 15:14Z"
-      }
+      },
+      "pr_merged_at": "2026-12-29T15:14:42Z",
+      "pr_merge_sha": "1aa4599bb5f0f145f1302aaf3690473eb4848969",
+      "pr_blocker": null
     }
   ]
 }
