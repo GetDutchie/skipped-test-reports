@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": "1798466898.267919",
+  "last_processed_ts": "1798640587.923639",
   "entries": {
     "1646-apps/nexus/src/pages/inventory/audits/audit-form-sheet.tsx": {
       "classification": "e2e-out-of-scope",
@@ -2073,6 +2073,17 @@
       "generated_pr": 5883,
       "resolved_at": "2026-12-28",
       "resolution": "merged #5883"
+    },
+    "6035-apps/nexus/e2e/mocked": {
+      "classification": "e2e-out-of-scope",
+      "description": "LOW \u2014 PR #6035 / #6036: Playwright mocked E2E coverage gap under apps/nexus/e2e/mocked.",
+      "blocker": "Playwright mocked E2E tests are out of scope for automated unit-test gap-fill PRs.",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "times_seen": 1,
+      "last_notified": "2026-12-30",
+      "likelySeverity": "P3",
+      "severityReasoning": "Mocked E2E harness gap; unit tests cover core logic"
     }
   },
   "generated_prs": [
@@ -2649,7 +2660,8 @@
         "5710-classic-dex-callouts"
       ],
       "pr_state": "open",
-      "pr_blocker": "needs @GetDutchie/dex code owner approval"
+      "pr_blocker": "awaiting @GetDutchie/dex CODEOWNERS approval (ship-show)",
+      "last_checked": "2026-12-30"
     },
     {
       "kind": "test",
@@ -2961,12 +2973,15 @@
       "gap_keys": [
         "6030-apps/nexus/src/_migrated/back-office/inventory/use-convert-waste.ts"
       ],
-      "pr_state": "pending_automerge",
+      "pr_state": "merged",
       "head_sha": "7ff4a724a48d6989622912b57fce089cf6eb7afa",
       "merge_intent": {
         "head": "7ff4a724a48d6989622912b57fce089cf6eb7afa",
         "at": "2026-12-30 15:26Z"
-      }
+      },
+      "merged_at": "2026-12-30T15:38:44Z",
+      "merge_commit_sha": "59ebb367e330cad9704108bf39a12c728ddf84f0",
+      "last_checked": "2026-12-30"
     },
     {
       "kind": "test",
@@ -2979,7 +2994,7 @@
       "gap_keys": [
         "5994-scripts/ci/check-release-tag.test.ts"
       ],
-      "pr_state": "queued",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "986fbec4091676e1a17307586ced377962bd1fdc",
         "at": "2026-12-30 15:05Z"
@@ -2987,7 +3002,11 @@
       "enqueue_attempts": 1,
       "last_added_event_id": "ATMQE_lADOR_PUbs8AAAABuF2v288AAAAJm0HwnA",
       "last_enqueued_at": "2026-12-30 15:05Z",
-      "queue_group_sha": "59c8a28f57896c8c770e0ea57c8722a360ad79bc"
+      "queue_group_sha": "59c8a28f57896c8c770e0ea57c8722a360ad79bc",
+      "merged_at": "2026-12-30T15:17:30Z",
+      "merge_commit_sha": "59c8a28f57896c8c770e0ea57c8722a360ad79bc",
+      "head_sha": "986fbec4091676e1a17307586ced377962bd1fdc",
+      "last_checked": "2026-12-30"
     },
     {
       "kind": "test",
@@ -3000,7 +3019,7 @@
       "gap_keys": [
         "5738-apps/nexus/src/_migrated/back-office/customers-directory/history/ledger-history.tsx"
       ],
-      "pr_state": "queued",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "a9f78a71efb1308c002a353586665dccf0094de2",
         "at": "2026-12-30 15:05Z"
@@ -3008,7 +3027,11 @@
       "enqueue_attempts": 1,
       "last_added_event_id": "ATMQE_lADOR_PUbs8AAAABuF45488AAAAJm0H7yQ",
       "last_enqueued_at": "2026-12-30 15:05Z",
-      "queue_group_sha": "7d5ceb7c7bc0733bdef4f20dc3be89f1e851b773"
+      "queue_group_sha": "7d5ceb7c7bc0733bdef4f20dc3be89f1e851b773",
+      "merged_at": "2026-12-30T15:17:30Z",
+      "merge_commit_sha": "7d5ceb7c7bc0733bdef4f20dc3be89f1e851b773",
+      "head_sha": "a9f78a71efb1308c002a353586665dccf0094de2",
+      "last_checked": "2026-12-30"
     },
     {
       "kind": "test",
@@ -3021,7 +3044,9 @@
       "gap_keys": [
         "5770-apps/dex-server/src/extensions/primitives/platform/telemetry/index.ts"
       ],
-      "pr_state": "open"
+      "pr_state": "open",
+      "pr_blocker": "awaiting @GetDutchie/dex CODEOWNERS approval (CI green, ship-show)",
+      "last_checked": "2026-12-30"
     },
     {
       "kind": "test",
@@ -3034,7 +3059,9 @@
       "gap_keys": [
         "5771-apps/dex-server/src/extensions/domains/retailer/hand-written/get-closing-detail.ts"
       ],
-      "pr_state": "open"
+      "pr_state": "open",
+      "pr_blocker": "awaiting @GetDutchie/dex CODEOWNERS approval (CI green, ship-show)",
+      "last_checked": "2026-12-30"
     },
     {
       "kind": "test",
@@ -3047,7 +3074,9 @@
       "gap_keys": [
         "5768-apps/nexus/src/pages/dex-next/page.tsx"
       ],
-      "pr_state": "open"
+      "pr_state": "open",
+      "pr_blocker": "awaiting @GetDutchie/dex CODEOWNERS approval (CI green, ship-show)",
+      "last_checked": "2026-12-30"
     },
     {
       "kind": "test",
@@ -3060,7 +3089,7 @@
       "gap_keys": [
         "6039-apps/nexus/src/pages/connect/order-guide/order-guide.test.tsx"
       ],
-      "pr_state": "queued",
+      "pr_state": "merged",
       "merge_intent": {
         "head": "316ce51ee575784859488cc89b72687036f9bbd8",
         "at": "2026-12-30 15:13Z"
@@ -3068,7 +3097,11 @@
       "enqueue_attempts": 1,
       "last_added_event_id": "ATMQE_lADOR_PUbs8AAAABuGGGEM8AAAAJm07V5w",
       "last_enqueued_at": "2026-12-30 15:13Z",
-      "queue_group_sha": "599e87d2d3e6a70a4bd400ead804f21ec8fc552d"
+      "queue_group_sha": "599e87d2d3e6a70a4bd400ead804f21ec8fc552d",
+      "merged_at": "2026-12-30T15:25:15Z",
+      "merge_commit_sha": "599e87d2d3e6a70a4bd400ead804f21ec8fc552d",
+      "head_sha": "316ce51ee575784859488cc89b72687036f9bbd8",
+      "last_checked": "2026-12-30"
     },
     {
       "number": 6069,
@@ -3082,7 +3115,9 @@
         "apps/dex-server/src/extensions/domains/retailer/records.test.ts"
       ],
       "opened_at": "2026-12-30 15:23Z",
-      "pr_state": "open"
+      "pr_state": "open",
+      "pr_blocker": "awaiting @GetDutchie/dex CODEOWNERS approval (CI green, ship-show)",
+      "last_checked": "2026-12-30"
     }
   ]
 }
