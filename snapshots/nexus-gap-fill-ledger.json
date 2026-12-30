@@ -2974,7 +2974,11 @@
       "gap_keys": [
         "5994-scripts/ci/check-release-tag.test.ts"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "986fbec4091676e1a17307586ced377962bd1fdc",
+        "at": "2026-12-30 15:05Z"
+      }
     },
     {
       "kind": "test",
@@ -2987,7 +2991,11 @@
       "gap_keys": [
         "5738-apps/nexus/src/_migrated/back-office/customers-directory/history/ledger-history.tsx"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "a9f78a71efb1308c002a353586665dccf0094de2",
+        "at": "2026-12-30 15:05Z"
+      }
     },
     {
       "kind": "test",
