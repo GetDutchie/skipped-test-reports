@@ -3064,6 +3064,20 @@
       "last_added_event_id": "ATMQE_lADOR_PUbs8AAAABuGGGEM8AAAAJm07V5w",
       "last_enqueued_at": "2026-12-30 15:13Z",
       "queue_group_sha": "599e87d2d3e6a70a4bd400ead804f21ec8fc552d"
+    },
+    {
+      "number": 6069,
+      "node_id": "PR_kwDOR_PUbs8AAAABbkocmw",
+      "url": "https://github.com/GetDutchie/dutchie-nexus/pull/6069",
+      "branch": "pida/gap-fill-dex-retailer-records",
+      "head_sha": "bf704d381458e5c3c09a103e44404af097689072",
+      "source_pr": 5772,
+      "source_id": "S2",
+      "files": [
+        "apps/dex-server/src/extensions/domains/retailer/records.test.ts"
+      ],
+      "opened_at": "2026-12-30 15:23Z",
+      "pr_state": "open"
     }
   ]
 }
