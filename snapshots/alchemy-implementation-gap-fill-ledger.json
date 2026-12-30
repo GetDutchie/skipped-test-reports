@@ -7,14 +7,14 @@
       "reason": "dependency bumps, no unit-testable seam",
       "last_seen": "2026-12-08",
       "times_seen": 1,
-      "last_notified": "2026-12-22"
+      "last_notified": "2026-12-30"
     },
     "851-src/workers/temporal/activities.ts": {
       "classification": "unclear",
       "reason": "default Account 360 discovery path has no injection seam; needs real network",
       "last_seen": "2026-12-08",
       "times_seen": 1,
-      "last_notified": "2026-12-22"
+      "last_notified": "2026-12-30"
     },
     "886-src/db/reporting/reports/speed.ts+overview.ts": {
       "classification": "unclear",
@@ -110,7 +110,7 @@
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
       "times_seen": 1,
-      "last_notified": "2026-12-22"
+      "last_notified": "2026-12-30"
     }
   },
   "generated_prs": [
