@@ -3054,7 +3054,11 @@
       "gap_keys": [
         "6039-apps/nexus/src/pages/connect/order-guide/order-guide.test.tsx"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "316ce51ee575784859488cc89b72687036f9bbd8",
+        "at": "2026-12-30 15:13Z"
+      }
     }
   ]
 }
