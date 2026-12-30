@@ -2961,7 +2961,12 @@
       "gap_keys": [
         "6030-apps/nexus/src/_migrated/back-office/inventory/use-convert-waste.ts"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "head_sha": "7ff4a724a48d6989622912b57fce089cf6eb7afa",
+      "merge_intent": {
+        "head": "7ff4a724a48d6989622912b57fce089cf6eb7afa",
+        "at": "2026-12-30 15:26Z"
+      }
     },
     {
       "kind": "test",
