@@ -2975,6 +2975,19 @@
         "5994-scripts/ci/check-release-tag.test.ts"
       ],
       "pr_state": "open"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/dutchie-nexus",
+      "number": 6062,
+      "node_id": "PR_kwDOR_PUbs8AAAABbkIMdw",
+      "base": "develop",
+      "created_head_sha": "a9f78a71efb1308c002a353586665dccf0094de2",
+      "run_id": "nexus-gf-20261230T144132Z",
+      "gap_keys": [
+        "5738-apps/nexus/src/_migrated/back-office/customers-directory/history/ledger-history.tsx"
+      ],
+      "pr_state": "open"
     }
   ]
 }
