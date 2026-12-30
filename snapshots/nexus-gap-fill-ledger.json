@@ -2974,11 +2974,15 @@
       "gap_keys": [
         "5994-scripts/ci/check-release-tag.test.ts"
       ],
-      "pr_state": "pending_automerge",
+      "pr_state": "queued",
       "merge_intent": {
         "head": "986fbec4091676e1a17307586ced377962bd1fdc",
         "at": "2026-12-30 15:05Z"
-      }
+      },
+      "enqueue_attempts": 1,
+      "last_added_event_id": "ATMQE_lADOR_PUbs8AAAABuF2v288AAAAJm0HwnA",
+      "last_enqueued_at": "2026-12-30 15:05Z",
+      "queue_group_sha": "59c8a28f57896c8c770e0ea57c8722a360ad79bc"
     },
     {
       "kind": "test",
@@ -2991,11 +2995,14 @@
       "gap_keys": [
         "5738-apps/nexus/src/_migrated/back-office/customers-directory/history/ledger-history.tsx"
       ],
-      "pr_state": "pending_automerge",
+      "pr_state": "queued",
       "merge_intent": {
         "head": "a9f78a71efb1308c002a353586665dccf0094de2",
         "at": "2026-12-30 15:05Z"
-      }
+      },
+      "enqueue_attempts": 1,
+      "last_added_event_id": "ATMQE_lADOR_PUbs8AAAABuF45488AAAAJm0H7yQ",
+      "last_enqueued_at": "2026-12-30 15:05Z"
     },
     {
       "kind": "test",
