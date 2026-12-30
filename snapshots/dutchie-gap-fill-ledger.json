@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": "1797937948.085759",
+  "last_processed_ts": "1798197098.517549",
   "entries": {
     "26931-apps/marketplace/src/components/product-card-v2/views/card-view.tsx": {
       "classification": "deferred-for-volume",
@@ -57,17 +57,6 @@
       "severityReasoning": "same filter, individually low blast radius",
       "last_notified": "2026-12-16"
     },
-    "26913-apps/armageddon/app/serializable/serializable_purchase_order.rb": {
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "times_seen": 2,
-      "classification": "deferred-for-volume",
-      "description": "version_vendor_field branching covered via show_spec, not serializer spec",
-      "blocker": null,
-      "likelySeverity": "P3",
-      "severityReasoning": "PO display of historical vendor",
-      "last_notified": "2026-12-16"
-    },
     "26936-apps/marketplace/src/components/modals/kiosk-checkout/v3/medical-verification/kiosk-medical-verification-view.tsx": {
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
@@ -97,7 +86,7 @@
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
       "times_seen": 1,
-      "last_notified": "2026-12-16",
+      "last_notified": "2026-12-29",
       "likelySeverity": "P3",
       "severityReasoning": "dev/deploy tooling only, no customer data path"
     },
@@ -108,7 +97,7 @@
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
       "times_seen": 1,
-      "last_notified": "2026-12-16",
+      "last_notified": "2026-12-29",
       "likelySeverity": "P3",
       "severityReasoning": "cosmetic spacing on CMS pages"
     },
@@ -167,7 +156,7 @@
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
       "times_seen": 1,
-      "last_notified": "2026-12-21",
+      "last_notified": "2026-12-29",
       "likelySeverity": "P3",
       "severityReasoning": "thin route wiring, flag-gated kiosk pages"
     },
@@ -817,7 +806,14 @@
       "gap_keys": [
         "26913-apps/armageddon/app/serializable/serializable_purchase_order.rb"
       ],
-      "pr_state": "open"
+      "pr_state": "merged",
+      "merge_intent": {
+        "head": "553e172554fdf8251250324d9162000d7ae99aea",
+        "at": "2026-12-29 15:10Z"
+      },
+      "pr_merged_at": "2026-12-29T15:10:51Z",
+      "pr_merge_sha": "a7ccf989997c2885ea59bbb1cf2b1d2c95be7ca0",
+      "pr_blocker": null
     },
     {
       "kind": "test",
@@ -890,7 +886,14 @@
       "gap_keys": [
         "27532-packages/shared/helpers/dispensaries.js"
       ],
-      "pr_state": "open"
+      "pr_state": "merged",
+      "merge_intent": {
+        "head": "1683d5a7d7c13b15edcebb6e9d443a0f61217332",
+        "at": "2026-12-29 15:14Z"
+      },
+      "pr_merged_at": "2026-12-29T15:14:09Z",
+      "pr_merge_sha": "46e901ade7f1b50b923b1de908d13b18b4283c91",
+      "pr_blocker": null
     },
     {
       "kind": "test",
@@ -904,7 +907,14 @@
         "27535-apps/marketplace/src/components/location-settings-popover/location-settings.hooks.ts",
         "27535-apps/marketplace/src/components/location-settings-popover/components/distance-slider.tsx"
       ],
-      "pr_state": "open"
+      "pr_state": "merged",
+      "merge_intent": {
+        "head": "413e066f698149a731788c471e914c3af9d678ea",
+        "at": "2026-12-29 15:14Z"
+      },
+      "pr_merged_at": "2026-12-29T15:14:29Z",
+      "pr_merge_sha": "a69e063624ee805e7f3d8c263f8f5432f8329fbe",
+      "pr_blocker": null
     },
     {
       "kind": "test",
@@ -917,7 +927,14 @@
       "gap_keys": [
         "27536-apps/marketplace/src/components/core/text-input/address-suggestion.tsx"
       ],
-      "pr_state": "open"
+      "pr_state": "merged",
+      "merge_intent": {
+        "head": "dd7ee27b77f891680acef735ba8c5a73bb92bb0e",
+        "at": "2026-12-29 15:14Z"
+      },
+      "pr_merged_at": "2026-12-29T15:14:42Z",
+      "pr_merge_sha": "1aa4599bb5f0f145f1302aaf3690473eb4848969",
+      "pr_blocker": null
     }
   ]
 }
