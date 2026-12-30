@@ -2962,6 +2962,19 @@
         "6030-apps/nexus/src/_migrated/back-office/inventory/use-convert-waste.ts"
       ],
       "pr_state": "open"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/dutchie-nexus",
+      "number": 6061,
+      "node_id": "PR_kwDOR_PUbs8AAAABbkGVhw",
+      "base": "develop",
+      "created_head_sha": "986fbec4091676e1a17307586ced377962bd1fdc",
+      "run_id": "nexus-gf-20261230T144132Z",
+      "gap_keys": [
+        "5994-scripts/ci/check-release-tag.test.ts"
+      ],
+      "pr_state": "open"
     }
   ]
 }
