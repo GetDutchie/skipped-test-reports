@@ -3001,6 +3001,19 @@
         "5770-apps/dex-server/src/extensions/primitives/platform/telemetry/index.ts"
       ],
       "pr_state": "open"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/dutchie-nexus",
+      "number": 6066,
+      "node_id": "PR_kwDOR_PUbs8AAAABbkPBNQ",
+      "base": "develop",
+      "created_head_sha": "fcb0831d8f44534719693a68f3323f4d331048f8",
+      "run_id": "nexus-gf-20261230T144132Z",
+      "gap_keys": [
+        "5771-apps/dex-server/src/extensions/domains/retailer/hand-written/get-closing-detail.ts"
+      ],
+      "pr_state": "open"
     }
   ]
 }
