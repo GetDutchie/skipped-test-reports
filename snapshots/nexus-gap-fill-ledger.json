@@ -3183,6 +3183,19 @@
       "pr_state": "open",
       "repo": "GetDutchie/dutchie-nexus",
       "run_id": "nexus-gf-20261231T144037"
+    },
+    {
+      "base": "develop",
+      "created_head_sha": "ae3fa8a35427782e2edba4e7b33c3000a06ac720",
+      "gap_keys": [
+        "5799-apps/dex-server/src/extensions/domains/retailer/hand-written/marketing-campaigns/index.ts"
+      ],
+      "kind": "test",
+      "node_id": "PR_kwDOR_PUbs8AAAABb3s3kg",
+      "number": 6172,
+      "pr_state": "open",
+      "repo": "GetDutchie/dutchie-nexus",
+      "run_id": "nexus-gf-20261231T144037"
     }
   ]
 }
