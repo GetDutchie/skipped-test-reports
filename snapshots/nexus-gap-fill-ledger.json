@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_processed_ts": "1798640587.923639",
+  "last_processed_ts": "1798726455.801459",
   "entries": {
     "1646-apps/nexus/src/pages/inventory/audits/audit-form-sheet.tsx": {
       "classification": "e2e-out-of-scope",
@@ -2084,6 +2084,97 @@
       "last_notified": "2026-12-30",
       "likelySeverity": "P3",
       "severityReasoning": "Mocked E2E harness gap; unit tests cover core logic"
+    },
+    "5937-apps/nexus/src/_migrated/back-office/customers-directory/detail-page.tsx": {
+      "classification": "needs-production-change",
+      "description": "HIGH \u2014 PR #5937: customer-tags UI in customers-directory/detail-page.tsx does not check useSuperUserReadOnly (backend CustomerTagController.SetAssignedCustomerTags enforces [DataChange] server-side).",
+      "blocker": "Client-side read-only SuperUser guard is missing in detail-page.tsx; server enforces [DataChange], so adding UI disablement requires a production code change.",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "times_seen": 1,
+      "last_notified": "2026-12-31",
+      "likelySeverity": "P3",
+      "severityReasoning": "Missing client-side SURO disablement; server [DataChange] still blocks writes"
+    },
+    "5942-apps/nexus/src/pages/customers/segments/rules/segment-discount-picker.tsx": {
+      "classification": "pr-opened",
+      "pr_number": 6164,
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "times_seen": 1,
+      "last_notified": "2026-12-31",
+      "likelySeverity": "P2",
+      "severityReasoning": "Permission-denied discount picker could expose cached names or refetch"
+    },
+    "5782-apps/dex-server/src/extensions/domains/retailer/records/email-design/tools.ts": {
+      "classification": "pr-opened",
+      "pr_number": 6165,
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "times_seen": 1,
+      "last_notified": "2026-12-31",
+      "likelySeverity": "P2",
+      "severityReasoning": "Email design tool approval/gating regression affects campaign sends"
+    },
+    "5799-apps/dex-server/src/extensions/primitives/approvals/gate/index.ts": {
+      "classification": "pr-opened",
+      "pr_number": 6167,
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "times_seen": 1,
+      "last_notified": "2026-12-31",
+      "likelySeverity": "P1",
+      "severityReasoning": "Approval gate race or stale selection could misapply batch writes"
+    },
+    "5992-apps/dex-server/src/agent/dex-tenant-user.ts": {
+      "classification": "pr-opened",
+      "pr_number": 6168,
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "times_seen": 1,
+      "last_notified": "2026-12-31",
+      "likelySeverity": "P2",
+      "severityReasoning": "Retention alarm bug could prematurely erase active or prompted chats"
+    },
+    "5782-apps/dex-server/src/extensions/domains/retailer/records/email-design/beefree.ts": {
+      "classification": "pr-opened",
+      "pr_number": 6169,
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "times_seen": 1,
+      "last_notified": "2026-12-31",
+      "likelySeverity": "P2",
+      "severityReasoning": "Inline HTML/href sanitizer guards sent marketing emails against XSS"
+    },
+    "5799-apps/dex-server/src/extensions/domains/retailer/hand-written/marketing-campaigns/index.ts": {
+      "classification": "pr-opened",
+      "pr_number": 6172,
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "times_seen": 1,
+      "last_notified": "2026-12-31",
+      "likelySeverity": "P3",
+      "severityReasoning": "Tool offering/permission gate for optional reference-image upload tool"
+    },
+    "6100-packages/endpoint-contract/src/compiler.ts": {
+      "classification": "pr-opened",
+      "pr_number": 6174,
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "times_seen": 1,
+      "last_notified": "2026-12-31",
+      "likelySeverity": "P3",
+      "severityReasoning": "Compile-time contract validation for codeModeOnly endpoints"
+    },
+    "6100-packages/webapi-client/src/rest/inventory-receives.ts": {
+      "classification": "pr-opened",
+      "pr_number": 6175,
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "times_seen": 1,
+      "last_notified": "2026-12-31",
+      "likelySeverity": "P2",
+      "severityReasoning": "1M-row service cap prevents silent truncation of full receive history"
     }
   },
   "generated_prs": [
@@ -2661,7 +2752,7 @@
       ],
       "pr_state": "open",
       "pr_blocker": "awaiting @GetDutchie/dex CODEOWNERS approval (ship-show)",
-      "last_checked": "2026-12-30"
+      "last_checked": "2026-12-31"
     },
     {
       "kind": "test",
@@ -3045,8 +3136,8 @@
         "5770-apps/dex-server/src/extensions/primitives/platform/telemetry/index.ts"
       ],
       "pr_state": "open",
-      "pr_blocker": "awaiting @GetDutchie/dex CODEOWNERS approval (CI green, ship-show)",
-      "last_checked": "2026-12-30"
+      "pr_blocker": "DIRTY (conflict) + awaiting @GetDutchie/dex CODEOWNERS approval",
+      "last_checked": "2026-12-31"
     },
     {
       "kind": "test",
@@ -3061,7 +3152,7 @@
       ],
       "pr_state": "open",
       "pr_blocker": "awaiting @GetDutchie/dex CODEOWNERS approval (CI green, ship-show)",
-      "last_checked": "2026-12-30"
+      "last_checked": "2026-12-31"
     },
     {
       "kind": "test",
@@ -3076,7 +3167,7 @@
       ],
       "pr_state": "open",
       "pr_blocker": "awaiting @GetDutchie/dex CODEOWNERS approval (CI green, ship-show)",
-      "last_checked": "2026-12-30"
+      "last_checked": "2026-12-31"
     },
     {
       "kind": "test",
@@ -3117,7 +3208,7 @@
       "opened_at": "2026-12-30 15:23Z",
       "pr_state": "open",
       "pr_blocker": "awaiting @GetDutchie/dex CODEOWNERS approval (CI green, ship-show)",
-      "last_checked": "2026-12-30"
+      "last_checked": "2026-12-31"
     },
     {
       "kind": "test",
@@ -3130,7 +3221,10 @@
       "gap_keys": [
         "5942-apps/nexus/src/pages/customers/segments/rules/segment-discount-picker.tsx"
       ],
-      "pr_state": "open"
+      "pr_state": "open",
+      "pr_blocker": "dequeued: develop merge_group failing e2e-mocked (shard 1/3) + test (shard 15) on 03836c6397",
+      "enqueue_attempts": 1,
+      "last_checked": "2026-12-31"
     },
     {
       "base": "develop",
@@ -3143,7 +3237,9 @@
       "number": 6165,
       "pr_state": "open",
       "repo": "GetDutchie/dutchie-nexus",
-      "run_id": "nexus-gf-20261231T144037"
+      "run_id": "nexus-gf-20261231T144037",
+      "pr_blocker": "awaiting @GetDutchie/dex CODEOWNERS approval (CI green, ship-show)",
+      "last_checked": "2026-12-31"
     },
     {
       "base": "develop",
@@ -3156,7 +3252,9 @@
       "number": 6167,
       "pr_state": "open",
       "repo": "GetDutchie/dutchie-nexus",
-      "run_id": "nexus-gf-20261231T144037"
+      "run_id": "nexus-gf-20261231T144037",
+      "pr_blocker": "awaiting @GetDutchie/dex CODEOWNERS approval (CI green, ship-show)",
+      "last_checked": "2026-12-31"
     },
     {
       "base": "develop",
@@ -3169,7 +3267,9 @@
       "number": 6168,
       "pr_state": "open",
       "repo": "GetDutchie/dutchie-nexus",
-      "run_id": "nexus-gf-20261231T144037"
+      "run_id": "nexus-gf-20261231T144037",
+      "pr_blocker": "awaiting @GetDutchie/dex CODEOWNERS approval (CI green, ship-show)",
+      "last_checked": "2026-12-31"
     },
     {
       "base": "develop",
@@ -3182,7 +3282,9 @@
       "number": 6169,
       "pr_state": "open",
       "repo": "GetDutchie/dutchie-nexus",
-      "run_id": "nexus-gf-20261231T144037"
+      "run_id": "nexus-gf-20261231T144037",
+      "pr_blocker": "awaiting @GetDutchie/dex CODEOWNERS approval (CI green, ship-show)",
+      "last_checked": "2026-12-31"
     },
     {
       "base": "develop",
@@ -3195,7 +3297,9 @@
       "number": 6172,
       "pr_state": "open",
       "repo": "GetDutchie/dutchie-nexus",
-      "run_id": "nexus-gf-20261231T144037"
+      "run_id": "nexus-gf-20261231T144037",
+      "pr_blocker": "awaiting @GetDutchie/dex CODEOWNERS approval (CI green, ship-show)",
+      "last_checked": "2026-12-31"
     },
     {
       "base": "develop",
@@ -3206,9 +3310,12 @@
       "kind": "test",
       "node_id": "PR_kwDOR_PUbs8AAAABb3wdUw",
       "number": 6174,
-      "pr_state": "open",
+      "pr_state": "queued",
       "repo": "GetDutchie/dutchie-nexus",
-      "run_id": "nexus-gf-20261231T144037"
+      "run_id": "nexus-gf-20261231T144037",
+      "pr_blocker": "queued on develop (merge_group base 03836c6397 currently failing e2e-mocked + test shard 15)",
+      "enqueue_attempts": 1,
+      "last_checked": "2026-12-31"
     },
     {
       "base": "develop",
@@ -3219,9 +3326,12 @@
       "kind": "test",
       "node_id": "PR_kwDOR_PUbs8AAAABb3yMbg",
       "number": 6175,
-      "pr_state": "open",
+      "pr_state": "queued",
       "repo": "GetDutchie/dutchie-nexus",
-      "run_id": "nexus-gf-20261231T144037"
+      "run_id": "nexus-gf-20261231T144037",
+      "pr_blocker": "queued on develop (merge_group base 03836c6397 currently failing e2e-mocked + test shard 15)",
+      "enqueue_attempts": 1,
+      "last_checked": "2026-12-31"
     }
   ]
 }
