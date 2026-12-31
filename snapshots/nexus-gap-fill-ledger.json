@@ -3131,6 +3131,19 @@
         "5942-apps/nexus/src/pages/customers/segments/rules/segment-discount-picker.tsx"
       ],
       "pr_state": "open"
+    },
+    {
+      "base": "develop",
+      "created_head_sha": "bc6f8678b7d05c0dcb1865a96afa9326ad534237",
+      "gap_keys": [
+        "5782-apps/dex-server/src/extensions/domains/retailer/records/email-design/tools.ts"
+      ],
+      "kind": "test",
+      "node_id": "PR_kwDOR_PUbs8AAAABb3ckDQ",
+      "number": 6165,
+      "pr_state": "open",
+      "repo": "GetDutchie/dutchie-nexus",
+      "run_id": "nexus-gf-20261231T144037"
     }
   ]
 }
