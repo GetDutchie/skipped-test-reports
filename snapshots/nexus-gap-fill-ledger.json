@@ -3118,6 +3118,19 @@
       "pr_state": "open",
       "pr_blocker": "awaiting @GetDutchie/dex CODEOWNERS approval (CI green, ship-show)",
       "last_checked": "2026-12-30"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/dutchie-nexus",
+      "number": 6164,
+      "node_id": "PR_kwDOR_PUbs8AAAABb3Wbbg",
+      "base": "develop",
+      "created_head_sha": "1eb6d239997b02a421164a8c77e4c35c6f8d9eda",
+      "run_id": "nexus-gf-20261231T144037",
+      "gap_keys": [
+        "5942-apps/nexus/src/pages/customers/segments/rules/segment-discount-picker.tsx"
+      ],
+      "pr_state": "open"
     }
   ]
 }
