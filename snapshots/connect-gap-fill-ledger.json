@@ -1,853 +1,853 @@
 {
-  "schema_version": 1,
-  "last_processed_ts": "1798196790.000000",
   "entries": {
-    "862-src/auth/use-assume-role-exit.ts": {
-      "classification": "e2e-out-of-scope",
-      "description": "Assume-role banner/exit flow has thorough unit coverage (397-line use-assume-role-exit.test.ts: token swap + apolloClient.clearStore(), fail-closed on missing/expired/unparseable expiresAt, re-entrant exit() guard, countdown/auto-exit timers), but the real token swap + window.location.href redirect has no Playwright spec; e2e/tests/settings/users.test.ts was not extended.",
-      "blocker": "Same e2e-execution blocker as the #888/#847 entries below \u2014 confirmed again this run: armageddon-web proc status is 'failed' (statusReason: 'Skipped: dependency armageddon-search-indexes failed'), and e2e/global-setup.ts's seed step is RAILS_ENV=test-gated per e2e/COVERAGE-GAPS.md's own documented blocker, which this constellation (development mode) does not satisfy regardless of proc health.",
-      "first_seen": "2026-09-16",
-      "last_seen": "2026-11-16",
-      "times_seen": 2,
-      "last_notified": "2026-12-28",
-      "likelySeverity": "P3",
-      "severityReasoning": "backfilled: low-impact test-infra/e2e gap, no direct revenue path shown"
-    },
-    "888-src/pages/public-brand-menu/use-public-brand-menu-admission.ts": {
-      "classification": "e2e-out-of-scope",
-      "description": "Capability-session write path (invite exchange \u2192 cookie \u2192 menu fetch) is unit-tested via index.test.tsx (confirmed: StrictMode dedup, no re-exchange on refetch, unauthorized/unavailable states all covered), but has no e2e spec exercising the real cross-origin credentials:'include' contract.",
-      "blocker": "e2e/global-setup.ts seeds through Armageddon's /__test_command__, gated on RAILS_ENV=test; this constellation runs development, so global setup 404s before any spec can run (confirmed live again this run, matches e2e/COVERAGE-GAPS.md's own documented blocker). armageddon-web was also still in 'waiting' proc status at run time.",
-      "first_seen": "2026-09-15",
-      "last_seen": "2026-11-16",
-      "times_seen": 2,
-      "last_notified": "2026-12-28",
-      "likelySeverity": "P3",
-      "severityReasoning": "backfilled: low-impact test-infra/e2e gap, no direct revenue path shown"
-    },
-    "847-src/pages/ad-exclusions/index.tsx": {
-      "classification": "e2e-out-of-scope",
-      "description": "New Ad Exclusions list page has solid unit coverage (index.test.tsx, use-ad-exclusions-data.test.ts, use-columns.test.tsx) but no e2e spec or page object.",
-      "blocker": "Same e2e-execution blocker as the #888 entry above \u2014 RAILS_ENV=test-gated seed endpoint 404s in this constellation's development mode.",
-      "first_seen": "2026-09-15",
-      "last_seen": "2026-11-16",
-      "times_seen": 2,
-      "last_notified": "2026-12-28",
-      "likelySeverity": "P3",
-      "severityReasoning": "backfilled: low-impact test-infra/e2e gap, no direct revenue path shown"
-    },
-    "888-rsbuild.config.ts": {
-      "classification": "unclear",
-      "description": "New /api/v2/rest/public proxy rule in rsbuild.config.ts is config-only and unverified by any test.",
-      "blocker": "rsbuild.config.ts cannot be imported under Jest at all \u2014 confirmed live: `import config from '../rsbuild.config'` inside a Jest test throws `TypeError: The argument 'filename' must be a file URL object...` from inside @rsbuild/core's own module, because its internals rely on import.meta.url handling that Jest's CJS transform doesn't support. A real behavioral test isn't feasible without larger test-infra work (e.g. a dedicated transform/mock for @rsbuild/core), and a text/regex-based assertion against the raw file would be too weak to satisfy the mutation-proof gate meaningfully. Needs a human call on whether this is worth dedicated test-infra investment.",
-      "first_seen": "2026-09-15",
-      "last_seen": "2026-11-17",
-      "times_seen": 1,
-      "last_notified": "2026-12-28",
-      "likelySeverity": "P3"
-    },
-    "912-e2e/tests/": {
-      "classification": "e2e-out-of-scope",
-      "description": "The whole alpha public-menu ordering flow (cart \u2192 checkout \u2192 review, spanning #890/#912/#913/#916) shipped with unit tests only; no Playwright spec exists for this new user-facing purchase path.",
-      "blocker": "Confirmed live this run: armageddon-web proc status is 'waiting' (on armageddon-dev-accounts-seed, armageddon-search-indexes), and even once healthy, e2e/global-setup.ts's seed step is gated on RAILS_ENV=test per e2e/COVERAGE-GAPS.md's own documented blocker \u2014 this constellation runs development, so global setup would 404 before any new spec could run regardless of proc health.",
-      "first_seen": "2026-09-17",
-      "last_seen": "2026-09-17",
-      "times_seen": 1,
-      "last_notified": "2026-12-23",
-      "likelySeverity": "P2",
-      "severityReasoning": "public-menu purchase path, revenue-adjacent"
-    },
-    "907-src/constants/env.ts": {
-      "classification": "needs-production-change",
-      "description": "New PUBLIC_BRAND_OPS_API_URL plus the requiredEnvVars validation path (throws on any missing required var) has no env.test.ts anywhere in src/constants/, so a missing-var failure is unasserted.",
-      "blocker": "src/constants/env.ts reads import.meta.env directly and is unconditionally jest.mock()'d in jest/jest.setup.ts (`jest.mock('../src/constants/env', () => require('./mocks/env'))`) specifically to dodge this: confirmed live that unmocking and requiring the real module under Jest throws `SyntaxError: Cannot use 'import.meta' outside a module` from inside @swc/jest's CommonJS transform (same root cause as this ledger's existing 888-rsbuild.config.ts entry). Testing the real requiredEnvVars validation path needs either a Jest/SWC transform capable of handling import.meta syntax, or refactoring env.ts to accept an injectable env source \u2014 both are production/test-infra changes out of scope for a test-file-only PR.",
-      "first_seen": "2026-09-17",
-      "last_seen": "2026-11-17",
-      "times_seen": 1,
-      "last_notified": "2026-12-28",
-      "likelySeverity": "P3"
-    },
-    "914-src/pages/public-brand-menu/public-order-submission.ts": {
-      "classification": "e2e-out-of-scope",
-      "description": "New GraphQL write path for a public, unauthenticated purchase-order submission flow (#914); unit coverage is thorough but mocks the mutation, and there is no Playwright spec anywhere under e2e/tests/ for the public brand menu.",
-      "blocker": "Same e2e-execution blocker as this ledger's existing #912/#888/#847/#862 entries \u2014 e2e/global-setup.ts's seed step is RAILS_ENV=test-gated per e2e/COVERAGE-GAPS.md's own documented blocker, which this constellation (development mode) does not satisfy. COVERAGE-GAPS.md additionally documents the Playwright suite as \"currently red on every branch\" because pnpm codegen fails against a drifted Armageddon schema, independent of the RAILS_ENV gate.",
-      "first_seen": "2026-09-18",
-      "last_seen": "2026-09-18",
-      "times_seen": 1,
-      "last_notified": "2026-12-23",
-      "likelySeverity": "P2",
-      "severityReasoning": "public PO write path"
-    },
-    "863-src/pages/settings/users/use-columns.tsx-e2e": {
-      "classification": "e2e-out-of-scope",
-      "description": "New assume-role row action on an auth/permission path (#863); strong unit coverage added, but e2e/tests/settings/users.test.ts was not updated, so there is no end-to-end assertion that assuming a role actually works.",
-      "blocker": "Same e2e-execution blocker as this ledger's other e2e-out-of-scope entries \u2014 RAILS_ENV=test-gated seed endpoint 404s in this constellation's development mode, and the suite is documented red on every branch regardless (e2e/COVERAGE-GAPS.md).",
-      "first_seen": "2026-09-18",
-      "last_seen": "2026-09-18",
-      "times_seen": 1,
-      "last_notified": "2026-12-23",
-      "likelySeverity": "P3",
-      "severityReasoning": "internal admin assume-role tool"
-    },
-    "930-src/pages/catalog/product-details/product-form-helpers.ts": {
-      "classification": "needs-production-change",
-      "description": "Stale coverage risk: src/pages/catalog/product-details/product-form-helpers.ts changed in #930; test product-form-helpers.test.ts not updated. getWholesaleUomSingularLabel lost its last app-code caller in #930 and is now kept alive only by its own test, which still asserts the superseded label format.",
-      "blocker": "Confirmed live: grep of the whole src/ tree shows getWholesaleUomSingularLabel has zero remaining callers outside its own definition and test \u2014 the function is dead app code. The only way to close this gap is to delete the orphaned function (and its test), which is a production-code change, not something a test-file-only PR can do.",
-      "first_seen": "2026-09-18",
-      "last_seen": "2026-09-18",
-      "times_seen": 1,
-      "last_notified": "2026-12-23",
-      "likelySeverity": "P3",
-      "severityReasoning": "dead code, no runtime caller"
-    },
-    "923-src/pages/orders/list/use-columns.tsx-e2e": {
-      "classification": "e2e-out-of-scope",
-      "description": "Stale coverage risk: src/pages/orders/list/use-columns.tsx changed in #923; test e2e/tests/smoke/orders.test.ts not updated. The smoke spec asserts status/purchaseOrderNumber/sourceDposLspName column headers by data-field and has no entry for the new sourceChannel column, so the flag-gated Source column is invisible to e2e. (Distinct from the #923 unit-level gap on src/pages/orders/list/index.tsx closed this cycle by PR #934 \u2014 that PR closed the flag\u2192column unit-level plumbing gap; this entry is specifically about the e2e smoke spec.)",
-      "blocker": "Same e2e-execution blocker as this ledger's other e2e-out-of-scope entries.",
-      "first_seen": "2026-09-18",
-      "last_seen": "2026-09-18",
-      "times_seen": 1,
-      "last_notified": "2026-12-23",
-      "likelySeverity": "P3",
-      "severityReasoning": "column display only"
-    },
-    "863-src/pages/settings/users/index.tsx+use-columns.tsx-e2e": {
-      "classification": "e2e-out-of-scope",
-      "description": "Stale coverage risk: src/pages/settings/users/index.tsx + use-columns.tsx changed in #863; e2e/tests/settings/users.test.ts last updated outside this report's lookback window. A new row-actions column and assume-role modal were added to the Users grid; the e2e spec still only covers list render and the create-user form. Kept as its own ledger entry, distinct from the 863-...-e2e gap entry above (same PR, but a stale-coverage-risk on an existing e2e spec is a different fix shape than a missing unit test, per this prompt's granularity rule that a stale entry never merges with a gap entry).",
-      "blocker": "Same e2e-execution blocker as this ledger's other e2e-out-of-scope entries.",
-      "first_seen": "2026-09-18",
-      "last_seen": "2026-09-18",
-      "times_seen": 1,
-      "last_notified": "2026-12-23",
-      "likelySeverity": "P3",
-      "severityReasoning": "internal admin assume-role tool"
-    },
-    "914-src/pages/public-brand-menu/public-order-context.tsx": {
-      "classification": "unclear",
-      "description": "Stale coverage risk (from the report's continuation message): src/pages/public-brand-menu/public-order-context.tsx changed in #914 (+90 lines of submission/cart state) \u2014 test public-wholesale-menu-route.test.tsx not updated; the route consumes this provider and its expectations predate the new submission state shape.",
-      "blocker": "Not a hard blocker \u2014 genuinely unclear on inspection, not deferred for lack of trying. public-order-context.tsx (413 lines) and public-wholesale-menu-route.test.tsx (302 lines) are both large, and #914's real diff (checked via `gh pr diff 914`) touches many adjacent files (App.test.tsx, a new public-order-confirmation-route.test.tsx, etc.) in ways that make it hard to state precisely, within this run's remaining budget, exactly which new submission/cart-state assertions the route test is missing versus which behavior is already covered elsewhere (e.g. the new confirmation-route test added in the same PR). Needs a human to read the #914 diff in full and decide what (if anything) belongs in public-wholesale-menu-route.test.tsx specifically, rather than a guess from this run.",
-      "first_seen": "2026-09-18",
-      "last_seen": "2026-09-18",
-      "times_seen": 1,
-      "last_notified": "2026-12-23",
-      "likelySeverity": "P2, bordering P3",
-      "severityReasoning": "cart state on public order flow"
-    },
-    "924-e2e/tests/orders/": {
-      "classification": "e2e-out-of-scope",
-      "description": "feat(orders): make public menu POs read-only BRAND-3595 (#924) ships a new user-facing read-only order-detail flow with zero Playwright coverage; there is no e2e/tests/orders/ directory at all (existing suites: catalog, intelligence, promotions, settings, smoke). Unit coverage for this same PR was closed this cycle via PRs #940/#941/#942.",
-      "blocker": "Confirmed live this run: armageddon-web proc status is 'failed' (statusReason: 'Skipped: dependency armageddon-search-indexes failed', which itself failed with exit status 1), and dutchie-api/brands-portal procs are failed too. Even with those healthy, e2e/global-setup.ts's seed step is gated on RAILS_ENV=test per e2e/COVERAGE-GAPS.md's own documented blocker, which this constellation (development mode) does not satisfy regardless of proc health.",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-09-21",
-      "times_seen": 1,
-      "last_notified": "2026-12-23",
-      "likelySeverity": "P3",
-      "severityReasoning": "display-only read-only PO detail"
-    },
-    "931-e2e/tests/": {
-      "classification": "e2e-out-of-scope",
-      "description": "Two new public-facing wholesale PO flows (public PO editor/Add-items modal from #931, Dutchie POS ordering guidance from #939) shipped with no Playwright spec; e2e/tests/ still only holds catalog, intelligence, promotions, settings, smoke \u2014 no public-menu e2e directory exists at all.",
-      "blocker": "Confirmed live this run: armageddon-web proc status is 'waiting' (on armageddon-vape-seed/armageddon-dev-accounts-seed/armageddon-search-indexes, all still 'working' at run time), and e2e/global-setup.ts's seed step is gated on RAILS_ENV=test per e2e/COVERAGE-GAPS.md's own documented blocker, which this constellation (development mode) does not satisfy regardless of proc health.",
-      "first_seen": "2026-09-22",
-      "last_seen": "2026-09-22",
-      "times_seen": 1,
-      "last_notified": "2026-12-23",
-      "likelySeverity": "P2",
-      "severityReasoning": "public ordering flow"
-    },
     "1097-rsbuild.config.ts": {
+      "blocker": "Confirmed live this run (identical root cause to this ledger's existing 888-rsbuild.config.ts entry): `import config from '../rsbuild.config'` inside a Jest test throws `TypeError: The argument 'filename' must be a file URL object...` from inside @rsbuild/core's own module (import.meta.url handling that Jest's CJS/SWC transform doesn't support). A real behavioral test of the MF remote-enable switch isn't feasible without larger test-infra work (a dedicated transform/mock for @rsbuild/core), and a text/regex assertion against the raw file would be too weak to satisfy the mutation-proof gate meaningfully. Needs a human call on whether this is worth dedicated test-infra investment -- same open question as the 888 entry.",
       "classification": "unclear",
       "description": "Gap + stale-coverage-risk (same underlying issue, PR #1097): the connect/brands remote enable/disable switch in rsbuild.config.ts (REMOTE_CONNECT_BRANDS_URL set or not, DISABLE_DEX_REMOTE) has no test; it only shows up at build or deploy time.",
-      "blocker": "Confirmed live this run (identical root cause to this ledger's existing 888-rsbuild.config.ts entry): `import config from '../rsbuild.config'` inside a Jest test throws `TypeError: The argument 'filename' must be a file URL object...` from inside @rsbuild/core's own module (import.meta.url handling that Jest's CJS/SWC transform doesn't support). A real behavioral test of the MF remote-enable switch isn't feasible without larger test-infra work (a dedicated transform/mock for @rsbuild/core), and a text/regex assertion against the raw file would be too weak to satisfy the mutation-proof gate meaningfully. Needs a human call on whether this is worth dedicated test-infra investment -- same open question as the 888 entry.",
       "first_seen": "2026-10-05",
-      "last_seen": "2026-11-17",
-      "times_seen": 1,
       "last_notified": "2026-12-28",
-      "likelySeverity": "P3"
+      "last_seen": "2026-11-17",
+      "likelySeverity": "P3",
+      "times_seen": 1
     },
     "1140-src/pages/advertising/campaign-insights/contexts/data-source-context.tsx": {
+      "blocker": "Confirmed live this run: Armageddon's e2e seed endpoint (/__test_command__, config/routes.rb:1071) is gated on Rails.env.test?; this constellation runs development (armageddon-web proc status: 'waiting' on armageddon-search-indexes, not even up), so e2e/global-setup.ts's seed step would 404 before any spec could run, matching e2e/COVERAGE-GAPS.md's own documented blocker.",
       "classification": "e2e-out-of-scope",
       "description": "[Low] eng: default advertising to Post 8/1/26 tab BRAND-3888 (#1140) \u2014 the new Kevel default / Moloco fallback logic is fully unit-tested (data-source-context.test.tsx, use-campaign-data.test.ts), but no Playwright spec under e2e/tests/ checks which tab the Campaign Insights page opens on by default. Report's own text flags this as \"Optional follow-up only.\" (Note: the report's Summary line said \"0 with gaps\" while the body still listed this one gap \u2014 a self-contradiction in the report's own text, not something this run resolved.)",
-      "blocker": "Confirmed live this run: Armageddon's e2e seed endpoint (/__test_command__, config/routes.rb:1071) is gated on Rails.env.test?; this constellation runs development (armageddon-web proc status: 'waiting' on armageddon-search-indexes, not even up), so e2e/global-setup.ts's seed step would 404 before any spec could run, matching e2e/COVERAGE-GAPS.md's own documented blocker.",
       "first_seen": "2026-10-08",
-      "last_seen": "2026-12-22",
-      "times_seen": 3,
       "last_notified": "2026-12-22",
+      "last_seen": "2026-12-22",
       "likelySeverity": "P3",
+      "resolved": "2026-11-04 \u2014 obsolete: data-source-context.tsx deleted by brands-portal#1314 (Moloco/Kevel data-source provider removed)",
       "severityReasoning": "Only which Campaign Insights tab opens by default; unit tests cover the selection logic and users can switch tabs (cosmetic, workaround exists).",
-      "resolved": "2026-11-04 \u2014 obsolete: data-source-context.tsx deleted by brands-portal#1314 (Moloco/Kevel data-source provider removed)"
+      "times_seen": 3
     },
     "1145-rsbuild.config.ts": {
+      "blocker": "Same root cause as this ledger's existing 888-rsbuild.config.ts and 1097-rsbuild.config.ts entries, reconfirmed live this run: `import config from '../rsbuild.config'` inside a Jest test throws `TypeError: The argument 'filename' must be a file URL object...` from inside @rsbuild/core's own module (import.meta.url handling that Jest's SWC/CJS transform doesn't support). A real behavioral test of the proxy config isn't feasible without dedicated test-infra work (a transform/mock for @rsbuild/core), and env.brands-portal.yaml has no test harness either. Needs the same human call on test-infra investment as the 888/1097 entries.",
       "classification": "unclear",
       "description": "eng: route Link Desk Brand Ops calls through the dev server (#1145) \u2014 new /brand-ops-api and /api/v2/rest/brands_tool dev proxies in rsbuild.config.ts, and PUBLIC_BRAND_OPS_API_URL made relative in env.brands-portal.yaml. Config-only; nothing tests the proxy rules or env value, and a wrong pathRewrite/env value would break Link Desk auth/API calls locally without any test failing.",
-      "blocker": "Same root cause as this ledger's existing 888-rsbuild.config.ts and 1097-rsbuild.config.ts entries, reconfirmed live this run: `import config from '../rsbuild.config'` inside a Jest test throws `TypeError: The argument 'filename' must be a file URL object...` from inside @rsbuild/core's own module (import.meta.url handling that Jest's SWC/CJS transform doesn't support). A real behavioral test of the proxy config isn't feasible without dedicated test-infra work (a transform/mock for @rsbuild/core), and env.brands-portal.yaml has no test harness either. Needs the same human call on test-infra investment as the 888/1097 entries.",
       "first_seen": "2026-10-09",
-      "last_seen": "2026-12-24",
-      "times_seen": 1,
       "last_notified": "2026-12-24",
+      "last_seen": "2026-12-24",
       "likelySeverity": "P3",
-      "severityReasoning": "dev-only proxy config"
+      "severityReasoning": "dev-only proxy config",
+      "times_seen": 1
     },
     "1159-e2e/utils/db.ts": {
+      "blocker": "Confirmed live this run: armageddon-web proc status is 'waiting' (on armageddon-vape-seed/armageddon-dev-accounts-seed/armageddon-search-indexes), and e2e/global-setup.ts's seed step is RAILS_ENV=test-gated per e2e/COVERAGE-GAPS.md's own documented blocker, which this constellation (development mode) does not satisfy regardless of proc health. Downgraded from closeable per Step 2/3's rule: e2e-shaped gaps here are only closeable when the suite can actually execute in this environment.",
       "classification": "e2e-out-of-scope",
       "description": "[Low] eng: add brand purchase order E2E BRAND-3901 (#1159) \u2014 new seed states partiallyConfirmed, cancelled and draft were added to e2e/utils/db.ts, but no spec in e2e/tests/orders/purchase-orders.test.ts actually uses them, so those order states have no E2E check. Report's own Quality Bot flagged this in PR review but it wasn't implemented.",
-      "blocker": "Confirmed live this run: armageddon-web proc status is 'waiting' (on armageddon-vape-seed/armageddon-dev-accounts-seed/armageddon-search-indexes), and e2e/global-setup.ts's seed step is RAILS_ENV=test-gated per e2e/COVERAGE-GAPS.md's own documented blocker, which this constellation (development mode) does not satisfy regardless of proc health. Downgraded from closeable per Step 2/3's rule: e2e-shaped gaps here are only closeable when the suite can actually execute in this environment.",
       "first_seen": "2026-10-15",
+      "last_notified": "2026-12-30",
       "last_seen": "2026-12-22",
-      "times_seen": 3,
-      "last_notified": "2026-12-22",
       "likelySeverity": "P3",
-      "severityReasoning": "Missing E2E check on purchase-order status rendering for a single brand; unit tests (orders/utils.test.ts, use-orders-data.test.ts) already cover these states."
+      "severityReasoning": "Missing E2E check on purchase-order status rendering for a single brand; unit tests (orders/utils.test.ts, use-orders-data.test.ts) already cover these states.",
+      "times_seen": 3
     },
     "1219-src/pages/lsp-audit-log/create-modal/use-create-setting.ts-mid-flight-error-misattribution": {
       "classification": "needs-production-change",
-      "first_seen": "2026-10-21",
-      "last_seen": "2026-11-16",
-      "last_notified": "2026-12-18",
-      "times_seen": 2,
       "description": "lspErrorMessage is derived directly from lspError (isSearching ? lspSearchError : lspListError) without fencing by isLspListCurrent, the way lspOptions already is. Confirmed live: immediately after selectBrand(brandB) following a failed request for brandA (before brandB's own request resolves), lspErrorMessage reads \"Could not load retailers for Boulder Botanicals.\" (brandA's stale error, misattributed to the just-selected brandB) while lspsLoading is true. Fix: fence lspErrorMessage the same way lspOptions is (isLspListCurrent ? lspError ... : null during the in-flight window), or equivalent. Discovered during Quality Bot tending of PR #1219 (eng(lsp audit log): fill Connect test gap \u2014 error clearing and footnote boundary) \u2014 not implemented there since it requires a production-code change, out of scope for this test-only agent.",
+      "first_seen": "2026-10-21",
+      "last_notified": "2026-12-18",
+      "last_seen": "2026-11-16",
       "likelySeverity": "P3",
+      "resolved": "2026-12-24 \u2014 not a defect: does not reproduce on origin/main 4ea07f2e. A scratch test using the real generated Apollo hooks (brand A request fails, by network and by GraphQL error; brand B selected while its request is in flight) committed lspErrorMessage=null, lspsLoading=true. Apollo clears the error in the same commit as the new variables; the earlier 'confirmed live' evidence came from mocked hooks that hand-fed a stale error.",
       "severityReasoning": "backfilled: test-infra gap",
-      "resolved": "2026-12-24 \u2014 not a defect: does not reproduce on origin/main 4ea07f2e. A scratch test using the real generated Apollo hooks (brand A request fails, by network and by GraphQL error; brand B selected while its request is in flight) committed lspErrorMessage=null, lspsLoading=true. Apollo clears the error in the same commit as the new variables; the earlier 'confirmed live' evidence came from mocked hooks that hand-fed a stale error."
+      "times_seen": 2
     },
     "1243-src/pages/link-desk/product-connect/match-recommendation/utils.ts-prototype-key-lookup": {
+      "blocker": "Fixing this requires an own-property-only lookup (e.g. Object.prototype.hasOwnProperty.call(...) or a Map instead of a plain object) in src/pages/link-desk/product-connect/match-recommendation/utils.ts -- a production-code change, out of scope for this agent's test-file-only PRs.",
       "classification": "needs-production-change",
       "description": "matchConfidencePresentation looks up CONFIDENCE_LEVEL_PRESENTATION[confidenceLevel] via a plain object index. Confirmed live with disposable tests against unmodified production code: when advice.confidence_level is a string matching an inherited Object.prototype key name ('toString', 'constructor', '__proto__'), the lookup returns the inherited function/object instead of undefined, instead of safely falling through.",
-      "blocker": "Fixing this requires an own-property-only lookup (e.g. Object.prototype.hasOwnProperty.call(...) or a Map instead of a plain object) in src/pages/link-desk/product-connect/match-recommendation/utils.ts -- a production-code change, out of scope for this agent's test-file-only PRs.",
       "first_seen": "2026-10-26",
+      "last_notified": "2026-12-30",
       "last_seen": "2026-12-22",
-      "times_seen": 3,
-      "last_notified": "2026-12-22",
       "likelySeverity": "P3",
-      "severityReasoning": "Mis-rendered match-confidence label only if the backend sends a prototype-key string as confidence_level; single-brand Link Desk display issue, no revenue/compliance path."
+      "severityReasoning": "Mis-rendered match-confidence label only if the backend sends a prototype-key string as confidence_level; single-brand Link Desk display issue, no revenue/compliance path.",
+      "times_seen": 3
     },
     "1324-src/pages/catalog/hooks/use-products-data.test.ts": {
+      "blocker": "Test-only fix written (brands-portal#1333, asserts against the real generated LibraryProductSortByEnum.Subcategory) but CI Verify fails: PR checks and the production build generate types from Dutchie main, where LibraryProductSortByEnum has no subcategory member (added only on Dutchie develop via GetDutchie/Dutchie#24919, merged 2026-11-03). #1324 is queued in pending Release v1.134.0 (#1325); if it ships before Dutchie#24919 reaches production, sorting Subcategory sends a sort key the API rejects. Needs release ordering confirmed (or #1324 gated); reopen #1333 once Dutchie main has the member.",
       "classification": "needs-production-change",
       "description": "[Low] eng(catalog): make the Subcategory column sortable (#1324) - the new sort test asserts a raw 'subcategory' string against a mocked enum, so it cannot catch the backend rejecting the sort key.",
-      "blocker": "Test-only fix written (brands-portal#1333, asserts against the real generated LibraryProductSortByEnum.Subcategory) but CI Verify fails: PR checks and the production build generate types from Dutchie main, where LibraryProductSortByEnum has no subcategory member (added only on Dutchie develop via GetDutchie/Dutchie#24919, merged 2026-11-03). #1324 is queued in pending Release v1.134.0 (#1325); if it ships before Dutchie#24919 reaches production, sorting Subcategory sends a sort key the API rejects. Needs release ordering confirmed (or #1324 gated); reopen #1333 once Dutchie main has the member.",
       "first_seen": "2026-11-03",
-      "last_seen": "2026-12-22",
-      "times_seen": 2,
       "last_notified": "2026-12-22",
+      "last_seen": "2026-12-22",
       "likelySeverity": "P2",
+      "resolved": "2026-11-04 \u2014 blocker cleared (Dutchie main now has LibraryProductSortByEnum.subcategory); brands-portal#1333 reopened with main merged in, ship-show + CI green",
       "severityReasoning": "If released before the backend enum, the catalog grid query fails for every brand that sorts by Subcategory (multi-account scope); clearing the sort is a workaround, no revenue/compliance path.",
-      "resolved": "2026-11-04 \u2014 blocker cleared (Dutchie main now has LibraryProductSortByEnum.subcategory); brands-portal#1333 reopened with main merged in, ship-show + CI green"
-    },
-    "1391-rsbuild.config.ts": {
-      "classification": "unclear",
-      "description": "feat: show the active quick discount and edit it from a toolbar BRAND-4023 (#1391) \u2014 new dev-server proxy route for /api/v2/rest/brand_portal in rsbuild.config.ts. Dev config only; no test.",
-      "blocker": "Same root cause as 888/1097/1145 rsbuild.config.ts entries: importing rsbuild.config under Jest throws TypeError (@rsbuild/core import.meta.url handling). Needs a human call on test-infra investment.",
-      "first_seen": "2026-11-06",
-      "last_seen": "2026-11-16",
-      "times_seen": 1,
-      "last_notified": "2026-12-28",
-      "likelySeverity": "P3",
-      "severityReasoning": "dev-only proxy config; only breaks local dev calls"
+      "times_seen": 2
     },
     "1388-e2e/tests/settings/brands.test.ts": {
+      "blocker": "e2e suite cannot run here: armageddon /__test_command__/status returns 404 (Rails.env.test? gate), same as COVERAGE-GAPS.md.",
       "classification": "e2e-out-of-scope",
       "description": "Stale coverage risk: e2e 'can update a brand name and save' waits on any POST && ok response, so it may resolve on the new exact-id searchBrands query instead of the update mutation (edit page changed in #1388/#1432).",
-      "blocker": "e2e suite cannot run here: armageddon /__test_command__/status returns 404 (Rails.env.test? gate), same as COVERAGE-GAPS.md.",
       "first_seen": "2026-11-10",
+      "last_notified": "2026-12-30",
       "last_seen": "2026-12-22",
-      "times_seen": 2,
-      "last_notified": "2026-12-22",
       "likelySeverity": "P3",
-      "severityReasoning": "a flaky/ambiguous e2e wait, not a product defect; masks an update-mutation regression in one admin flow"
+      "severityReasoning": "a flaky/ambiguous e2e wait, not a product defect; masks an update-mutation regression in one admin flow",
+      "times_seen": 2
+    },
+    "1391-rsbuild.config.ts": {
+      "blocker": "Same root cause as 888/1097/1145 rsbuild.config.ts entries: importing rsbuild.config under Jest throws TypeError (@rsbuild/core import.meta.url handling). Needs a human call on test-infra investment.",
+      "classification": "unclear",
+      "description": "feat: show the active quick discount and edit it from a toolbar BRAND-4023 (#1391) \u2014 new dev-server proxy route for /api/v2/rest/brand_portal in rsbuild.config.ts. Dev config only; no test.",
+      "first_seen": "2026-11-06",
+      "last_notified": "2026-12-28",
+      "last_seen": "2026-11-16",
+      "likelySeverity": "P3",
+      "severityReasoning": "dev-only proxy config; only breaks local dev calls",
+      "times_seen": 1
     },
     "1398-src/pages/promotions/use-bfd-contact-default.ts": {
+      "blocker": "Real fix is removing the dead hook/flag plumbing in callers (production change).",
       "classification": "needs-production-change",
       "description": "Hook now ends in a hard-coded `return true`; the 'always enabled' test asserts that constant so it cannot fail behaviorally. Flag plumbing left in callers.",
-      "blocker": "Real fix is removing the dead hook/flag plumbing in callers (production change).",
       "first_seen": "2026-11-17",
-      "last_seen": "2026-11-17",
-      "times_seen": 1,
       "last_notified": "2026-12-28",
+      "last_seen": "2026-11-17",
       "likelySeverity": "P3",
-      "severityReasoning": "dead flag plumbing, no user-visible behavior"
+      "severityReasoning": "dead flag plumbing, no user-visible behavior",
+      "times_seen": 1
     },
     "1458-e2e/tests/promotions/campaign-details-export.test.ts": {
+      "blocker": "e2e suite cannot execute here: armageddon /__test_command__ seed gated on Rails.env.test?",
       "classification": "e2e-out-of-scope",
       "description": "Export button locators not in campaign-detail-page page object; new e2e tests lack [C\u2026]/[TODO] test-case ID",
-      "blocker": "e2e suite cannot execute here: armageddon /__test_command__ seed gated on Rails.env.test?",
       "first_seen": "2026-11-18",
+      "last_notified": "2026-12-30",
       "last_seen": "2026-12-22",
-      "times_seen": 2,
-      "last_notified": "2026-12-22",
       "likelySeverity": "P3",
-      "severityReasoning": "test-hygiene only; super-admin-only export"
+      "severityReasoning": "test-hygiene only; super-admin-only export",
+      "times_seen": 2
+    },
+    "847-src/pages/ad-exclusions/index.tsx": {
+      "blocker": "Same e2e-execution blocker as the #888 entry above \u2014 RAILS_ENV=test-gated seed endpoint 404s in this constellation's development mode.",
+      "classification": "e2e-out-of-scope",
+      "description": "New Ad Exclusions list page has solid unit coverage (index.test.tsx, use-ad-exclusions-data.test.ts, use-columns.test.tsx) but no e2e spec or page object.",
+      "first_seen": "2026-09-15",
+      "last_notified": "2026-12-28",
+      "last_seen": "2026-11-16",
+      "likelySeverity": "P3",
+      "severityReasoning": "backfilled: low-impact test-infra/e2e gap, no direct revenue path shown",
+      "times_seen": 2
+    },
+    "862-src/auth/use-assume-role-exit.ts": {
+      "blocker": "Same e2e-execution blocker as the #888/#847 entries below \u2014 confirmed again this run: armageddon-web proc status is 'failed' (statusReason: 'Skipped: dependency armageddon-search-indexes failed'), and e2e/global-setup.ts's seed step is RAILS_ENV=test-gated per e2e/COVERAGE-GAPS.md's own documented blocker, which this constellation (development mode) does not satisfy regardless of proc health.",
+      "classification": "e2e-out-of-scope",
+      "description": "Assume-role banner/exit flow has thorough unit coverage (397-line use-assume-role-exit.test.ts: token swap + apolloClient.clearStore(), fail-closed on missing/expired/unparseable expiresAt, re-entrant exit() guard, countdown/auto-exit timers), but the real token swap + window.location.href redirect has no Playwright spec; e2e/tests/settings/users.test.ts was not extended.",
+      "first_seen": "2026-09-16",
+      "last_notified": "2026-12-28",
+      "last_seen": "2026-11-16",
+      "likelySeverity": "P3",
+      "severityReasoning": "backfilled: low-impact test-infra/e2e gap, no direct revenue path shown",
+      "times_seen": 2
+    },
+    "863-src/pages/settings/users/index.tsx+use-columns.tsx-e2e": {
+      "blocker": "Same e2e-execution blocker as this ledger's other e2e-out-of-scope entries.",
+      "classification": "e2e-out-of-scope",
+      "description": "Stale coverage risk: src/pages/settings/users/index.tsx + use-columns.tsx changed in #863; e2e/tests/settings/users.test.ts last updated outside this report's lookback window. A new row-actions column and assume-role modal were added to the Users grid; the e2e spec still only covers list render and the create-user form. Kept as its own ledger entry, distinct from the 863-...-e2e gap entry above (same PR, but a stale-coverage-risk on an existing e2e spec is a different fix shape than a missing unit test, per this prompt's granularity rule that a stale entry never merges with a gap entry).",
+      "first_seen": "2026-09-18",
+      "last_notified": "2026-12-23",
+      "last_seen": "2026-09-18",
+      "likelySeverity": "P3",
+      "severityReasoning": "internal admin assume-role tool",
+      "times_seen": 1
+    },
+    "863-src/pages/settings/users/use-columns.tsx-e2e": {
+      "blocker": "Same e2e-execution blocker as this ledger's other e2e-out-of-scope entries \u2014 RAILS_ENV=test-gated seed endpoint 404s in this constellation's development mode, and the suite is documented red on every branch regardless (e2e/COVERAGE-GAPS.md).",
+      "classification": "e2e-out-of-scope",
+      "description": "New assume-role row action on an auth/permission path (#863); strong unit coverage added, but e2e/tests/settings/users.test.ts was not updated, so there is no end-to-end assertion that assuming a role actually works.",
+      "first_seen": "2026-09-18",
+      "last_notified": "2026-12-23",
+      "last_seen": "2026-09-18",
+      "likelySeverity": "P3",
+      "severityReasoning": "internal admin assume-role tool",
+      "times_seen": 1
+    },
+    "888-rsbuild.config.ts": {
+      "blocker": "rsbuild.config.ts cannot be imported under Jest at all \u2014 confirmed live: `import config from '../rsbuild.config'` inside a Jest test throws `TypeError: The argument 'filename' must be a file URL object...` from inside @rsbuild/core's own module, because its internals rely on import.meta.url handling that Jest's CJS transform doesn't support. A real behavioral test isn't feasible without larger test-infra work (e.g. a dedicated transform/mock for @rsbuild/core), and a text/regex-based assertion against the raw file would be too weak to satisfy the mutation-proof gate meaningfully. Needs a human call on whether this is worth dedicated test-infra investment.",
+      "classification": "unclear",
+      "description": "New /api/v2/rest/public proxy rule in rsbuild.config.ts is config-only and unverified by any test.",
+      "first_seen": "2026-09-15",
+      "last_notified": "2026-12-28",
+      "last_seen": "2026-11-17",
+      "likelySeverity": "P3",
+      "times_seen": 1
+    },
+    "888-src/pages/public-brand-menu/use-public-brand-menu-admission.ts": {
+      "blocker": "e2e/global-setup.ts seeds through Armageddon's /__test_command__, gated on RAILS_ENV=test; this constellation runs development, so global setup 404s before any spec can run (confirmed live again this run, matches e2e/COVERAGE-GAPS.md's own documented blocker). armageddon-web was also still in 'waiting' proc status at run time.",
+      "classification": "e2e-out-of-scope",
+      "description": "Capability-session write path (invite exchange \u2192 cookie \u2192 menu fetch) is unit-tested via index.test.tsx (confirmed: StrictMode dedup, no re-exchange on refetch, unauthorized/unavailable states all covered), but has no e2e spec exercising the real cross-origin credentials:'include' contract.",
+      "first_seen": "2026-09-15",
+      "last_notified": "2026-12-28",
+      "last_seen": "2026-11-16",
+      "likelySeverity": "P3",
+      "severityReasoning": "backfilled: low-impact test-infra/e2e gap, no direct revenue path shown",
+      "times_seen": 2
+    },
+    "907-src/constants/env.ts": {
+      "blocker": "src/constants/env.ts reads import.meta.env directly and is unconditionally jest.mock()'d in jest/jest.setup.ts (`jest.mock('../src/constants/env', () => require('./mocks/env'))`) specifically to dodge this: confirmed live that unmocking and requiring the real module under Jest throws `SyntaxError: Cannot use 'import.meta' outside a module` from inside @swc/jest's CommonJS transform (same root cause as this ledger's existing 888-rsbuild.config.ts entry). Testing the real requiredEnvVars validation path needs either a Jest/SWC transform capable of handling import.meta syntax, or refactoring env.ts to accept an injectable env source \u2014 both are production/test-infra changes out of scope for a test-file-only PR.",
+      "classification": "needs-production-change",
+      "description": "New PUBLIC_BRAND_OPS_API_URL plus the requiredEnvVars validation path (throws on any missing required var) has no env.test.ts anywhere in src/constants/, so a missing-var failure is unasserted.",
+      "first_seen": "2026-09-17",
+      "last_notified": "2026-12-28",
+      "last_seen": "2026-11-17",
+      "likelySeverity": "P3",
+      "times_seen": 1
+    },
+    "912-e2e/tests/": {
+      "blocker": "Confirmed live this run: armageddon-web proc status is 'waiting' (on armageddon-dev-accounts-seed, armageddon-search-indexes), and even once healthy, e2e/global-setup.ts's seed step is gated on RAILS_ENV=test per e2e/COVERAGE-GAPS.md's own documented blocker \u2014 this constellation runs development, so global setup would 404 before any new spec could run regardless of proc health.",
+      "classification": "e2e-out-of-scope",
+      "description": "The whole alpha public-menu ordering flow (cart \u2192 checkout \u2192 review, spanning #890/#912/#913/#916) shipped with unit tests only; no Playwright spec exists for this new user-facing purchase path.",
+      "first_seen": "2026-09-17",
+      "last_notified": "2026-12-23",
+      "last_seen": "2026-09-17",
+      "likelySeverity": "P2",
+      "severityReasoning": "public-menu purchase path, revenue-adjacent",
+      "times_seen": 1
+    },
+    "914-src/pages/public-brand-menu/public-order-context.tsx": {
+      "blocker": "Not a hard blocker \u2014 genuinely unclear on inspection, not deferred for lack of trying. public-order-context.tsx (413 lines) and public-wholesale-menu-route.test.tsx (302 lines) are both large, and #914's real diff (checked via `gh pr diff 914`) touches many adjacent files (App.test.tsx, a new public-order-confirmation-route.test.tsx, etc.) in ways that make it hard to state precisely, within this run's remaining budget, exactly which new submission/cart-state assertions the route test is missing versus which behavior is already covered elsewhere (e.g. the new confirmation-route test added in the same PR). Needs a human to read the #914 diff in full and decide what (if anything) belongs in public-wholesale-menu-route.test.tsx specifically, rather than a guess from this run.",
+      "classification": "unclear",
+      "description": "Stale coverage risk (from the report's continuation message): src/pages/public-brand-menu/public-order-context.tsx changed in #914 (+90 lines of submission/cart state) \u2014 test public-wholesale-menu-route.test.tsx not updated; the route consumes this provider and its expectations predate the new submission state shape.",
+      "first_seen": "2026-09-18",
+      "last_notified": "2026-12-23",
+      "last_seen": "2026-09-18",
+      "likelySeverity": "P2, bordering P3",
+      "severityReasoning": "cart state on public order flow",
+      "times_seen": 1
+    },
+    "914-src/pages/public-brand-menu/public-order-submission.ts": {
+      "blocker": "Same e2e-execution blocker as this ledger's existing #912/#888/#847/#862 entries \u2014 e2e/global-setup.ts's seed step is RAILS_ENV=test-gated per e2e/COVERAGE-GAPS.md's own documented blocker, which this constellation (development mode) does not satisfy. COVERAGE-GAPS.md additionally documents the Playwright suite as \"currently red on every branch\" because pnpm codegen fails against a drifted Armageddon schema, independent of the RAILS_ENV gate.",
+      "classification": "e2e-out-of-scope",
+      "description": "New GraphQL write path for a public, unauthenticated purchase-order submission flow (#914); unit coverage is thorough but mocks the mutation, and there is no Playwright spec anywhere under e2e/tests/ for the public brand menu.",
+      "first_seen": "2026-09-18",
+      "last_notified": "2026-12-23",
+      "last_seen": "2026-09-18",
+      "likelySeverity": "P2",
+      "severityReasoning": "public PO write path",
+      "times_seen": 1
+    },
+    "923-src/pages/orders/list/use-columns.tsx-e2e": {
+      "blocker": "Same e2e-execution blocker as this ledger's other e2e-out-of-scope entries.",
+      "classification": "e2e-out-of-scope",
+      "description": "Stale coverage risk: src/pages/orders/list/use-columns.tsx changed in #923; test e2e/tests/smoke/orders.test.ts not updated. The smoke spec asserts status/purchaseOrderNumber/sourceDposLspName column headers by data-field and has no entry for the new sourceChannel column, so the flag-gated Source column is invisible to e2e. (Distinct from the #923 unit-level gap on src/pages/orders/list/index.tsx closed this cycle by PR #934 \u2014 that PR closed the flag\u2192column unit-level plumbing gap; this entry is specifically about the e2e smoke spec.)",
+      "first_seen": "2026-09-18",
+      "last_notified": "2026-12-23",
+      "last_seen": "2026-09-18",
+      "likelySeverity": "P3",
+      "severityReasoning": "column display only",
+      "times_seen": 1
+    },
+    "924-e2e/tests/orders/": {
+      "blocker": "Confirmed live this run: armageddon-web proc status is 'failed' (statusReason: 'Skipped: dependency armageddon-search-indexes failed', which itself failed with exit status 1), and dutchie-api/brands-portal procs are failed too. Even with those healthy, e2e/global-setup.ts's seed step is gated on RAILS_ENV=test per e2e/COVERAGE-GAPS.md's own documented blocker, which this constellation (development mode) does not satisfy regardless of proc health.",
+      "classification": "e2e-out-of-scope",
+      "description": "feat(orders): make public menu POs read-only BRAND-3595 (#924) ships a new user-facing read-only order-detail flow with zero Playwright coverage; there is no e2e/tests/orders/ directory at all (existing suites: catalog, intelligence, promotions, settings, smoke). Unit coverage for this same PR was closed this cycle via PRs #940/#941/#942.",
+      "first_seen": "2026-09-21",
+      "last_notified": "2026-12-23",
+      "last_seen": "2026-09-21",
+      "likelySeverity": "P3",
+      "severityReasoning": "display-only read-only PO detail",
+      "times_seen": 1
+    },
+    "930-src/pages/catalog/product-details/product-form-helpers.ts": {
+      "blocker": "Confirmed live: grep of the whole src/ tree shows getWholesaleUomSingularLabel has zero remaining callers outside its own definition and test \u2014 the function is dead app code. The only way to close this gap is to delete the orphaned function (and its test), which is a production-code change, not something a test-file-only PR can do.",
+      "classification": "needs-production-change",
+      "description": "Stale coverage risk: src/pages/catalog/product-details/product-form-helpers.ts changed in #930; test product-form-helpers.test.ts not updated. getWholesaleUomSingularLabel lost its last app-code caller in #930 and is now kept alive only by its own test, which still asserts the superseded label format.",
+      "first_seen": "2026-09-18",
+      "last_notified": "2026-12-23",
+      "last_seen": "2026-09-18",
+      "likelySeverity": "P3",
+      "severityReasoning": "dead code, no runtime caller",
+      "times_seen": 1
+    },
+    "931-e2e/tests/": {
+      "blocker": "Confirmed live this run: armageddon-web proc status is 'waiting' (on armageddon-vape-seed/armageddon-dev-accounts-seed/armageddon-search-indexes, all still 'working' at run time), and e2e/global-setup.ts's seed step is gated on RAILS_ENV=test per e2e/COVERAGE-GAPS.md's own documented blocker, which this constellation (development mode) does not satisfy regardless of proc health.",
+      "classification": "e2e-out-of-scope",
+      "description": "Two new public-facing wholesale PO flows (public PO editor/Add-items modal from #931, Dutchie POS ordering guidance from #939) shipped with no Playwright spec; e2e/tests/ still only holds catalog, intelligence, promotions, settings, smoke \u2014 no public-menu e2e directory exists at all.",
+      "first_seen": "2026-09-22",
+      "last_notified": "2026-12-23",
+      "last_seen": "2026-09-22",
+      "likelySeverity": "P2",
+      "severityReasoning": "public ordering flow",
+      "times_seen": 1
     }
   },
   "generated_prs": [
     {
-      "repo": "GetDutchie/brands-portal",
-      "number": 1561,
-      "node_id": "PR_kwDOOW0iBc8AAAABULykJA",
       "base": "main",
       "created_head_sha": "11775460262fa1810e1dc3bc09d899a61140910f",
-      "run_id": "connect-gf-20261204T153718Z",
       "gap_keys": [
         "1532-src/pages/settings/users/new/index.tsx"
       ],
+      "node_id": "PR_kwDOOW0iBc8AAAABULykJA",
+      "number": 1561,
+      "pr_merged_at": "2026-12-04 15:5xZ",
       "pr_state": "merged",
-      "pr_merged_at": "2026-12-04 15:5xZ"
+      "repo": "GetDutchie/brands-portal",
+      "run_id": "connect-gf-20261204T153718Z"
     },
     {
-      "repo": "GetDutchie/brands-portal",
-      "number": 1562,
-      "node_id": "PR_kwDOOW0iBc8AAAABULyoSw",
       "base": "main",
       "created_head_sha": "089c0647f9cf1dfe87196a4cac041a96b5162ac2",
-      "run_id": "connect-gf-20261204T153718Z",
       "gap_keys": [
         "1521-src/pages/orders/detail/use-order-submit.test.ts"
       ],
+      "node_id": "PR_kwDOOW0iBc8AAAABULyoSw",
+      "number": 1562,
+      "pr_merged_at": "2026-12-04 15:5xZ",
       "pr_state": "merged",
-      "pr_merged_at": "2026-12-04 15:5xZ"
+      "repo": "GetDutchie/brands-portal",
+      "run_id": "connect-gf-20261204T153718Z"
     },
     {
-      "repo": "GetDutchie/brands-portal",
-      "number": 1563,
-      "node_id": "PR_kwDOOW0iBc8AAAABULyq3g",
       "base": "main",
       "created_head_sha": "cce18b484fb25b17a03e01a895a85b3e20b964f4",
-      "run_id": "connect-gf-20261204T153718Z",
       "gap_keys": [
         "1552-src/pages/settings/brands/edit/use-vertical-only-relationships.test.tsx"
       ],
+      "node_id": "PR_kwDOOW0iBc8AAAABULyq3g",
+      "number": 1563,
+      "pr_merged_at": "2026-12-04 15:5xZ",
       "pr_state": "merged",
-      "pr_merged_at": "2026-12-04 15:5xZ"
+      "repo": "GetDutchie/brands-portal",
+      "run_id": "connect-gf-20261204T153718Z"
     },
     {
-      "repo": "GetDutchie/brands-portal",
-      "number": 1564,
-      "node_id": "PR_kwDOOW0iBc8AAAABULytiw",
       "base": "main",
       "created_head_sha": "dd99c60d4bd083086873200a4963be51e8232321",
-      "run_id": "connect-gf-20261204T153718Z",
       "gap_keys": [
         "1531-src/nexus/nexus-alpha-shell.tsx"
       ],
+      "node_id": "PR_kwDOOW0iBc8AAAABULytiw",
+      "number": 1564,
+      "pr_merged_at": "2026-12-04 15:5xZ",
       "pr_state": "merged",
-      "pr_merged_at": "2026-12-04 15:5xZ"
+      "repo": "GetDutchie/brands-portal",
+      "run_id": "connect-gf-20261204T153718Z"
     },
     {
-      "repo": "GetDutchie/brands-portal",
-      "number": 1575,
-      "node_id": "PR_kwDOOW0iBc8AAAABU3BMAQ",
       "base": "main",
       "created_head_sha": "2a20c5e4779e8e28f036fc4af36faa67d84cc756",
-      "run_id": "connect-gf-20261207T153630Z",
       "gap_keys": [
         "1573-src/pages/promotions/simple-wizard/sandbox-preview.ts"
       ],
-      "pr_state": "merged",
       "merge_intent": {
-        "head": "2a20c5e4779e8e28f036fc4af36faa67d84cc756",
-        "at": "2026-12-07 16:00Z"
+        "at": "2026-12-07 16:00Z",
+        "head": "2a20c5e4779e8e28f036fc4af36faa67d84cc756"
       },
-      "pr_merged_at": "2026-12-07 16:0xZ"
+      "node_id": "PR_kwDOOW0iBc8AAAABU3BMAQ",
+      "number": 1575,
+      "pr_merged_at": "2026-12-07 16:0xZ",
+      "pr_state": "merged",
+      "repo": "GetDutchie/brands-portal",
+      "run_id": "connect-gf-20261207T153630Z"
     },
     {
-      "repo": "GetDutchie/brands-portal",
-      "number": 1576,
-      "node_id": "PR_kwDOOW0iBc8AAAABU3BRPw",
       "base": "main",
       "created_head_sha": "ead4eb0bd970b464b689970fcaa9dc0d5b52d3c3",
-      "run_id": "connect-gf-20261207T153630Z",
       "gap_keys": [
         "1573-src/pages/promotions/simple-wizard/configuration/use-qualifying-catalog.ts"
       ],
-      "pr_state": "merged",
       "merge_intent": {
-        "head": "ead4eb0bd970b464b689970fcaa9dc0d5b52d3c3",
-        "at": "2026-12-07 16:00Z"
+        "at": "2026-12-07 16:00Z",
+        "head": "ead4eb0bd970b464b689970fcaa9dc0d5b52d3c3"
       },
-      "pr_merged_at": "2026-12-07 16:0xZ"
+      "node_id": "PR_kwDOOW0iBc8AAAABU3BRPw",
+      "number": 1576,
+      "pr_merged_at": "2026-12-07 16:0xZ",
+      "pr_state": "merged",
+      "repo": "GetDutchie/brands-portal",
+      "run_id": "connect-gf-20261207T153630Z"
     },
     {
-      "repo": "GetDutchie/brands-portal",
-      "number": 1577,
-      "node_id": "PR_kwDOOW0iBc8AAAABU3BVpQ",
       "base": "main",
       "created_head_sha": "729af7fe72bd9c01cecf0b594d1c29004b1e287f",
-      "run_id": "connect-gf-20261207T153630Z",
       "gap_keys": [
         "1573-src/pages/promotions/simple-wizard/index.tsx"
       ],
-      "pr_state": "merged",
       "merge_intent": {
-        "head": "729af7fe72bd9c01cecf0b594d1c29004b1e287f",
-        "at": "2026-12-07 16:00Z"
+        "at": "2026-12-07 16:00Z",
+        "head": "729af7fe72bd9c01cecf0b594d1c29004b1e287f"
       },
-      "pr_merged_at": "2026-12-07 16:0xZ"
+      "node_id": "PR_kwDOOW0iBc8AAAABU3BVpQ",
+      "number": 1577,
+      "pr_merged_at": "2026-12-07 16:0xZ",
+      "pr_state": "merged",
+      "repo": "GetDutchie/brands-portal",
+      "run_id": "connect-gf-20261207T153630Z"
     },
     {
-      "repo": "GetDutchie/brands-portal",
-      "number": 1578,
-      "node_id": "PR_kwDOOW0iBc8AAAABU3Badg",
       "base": "main",
       "created_head_sha": "01f5c8adf3e62b496bc679a35e751ca42ed82949",
-      "run_id": "connect-gf-20261207T153630Z",
       "gap_keys": [
         "1560-src/pages/promotions/simple-wizard/configuration/index.tsx"
       ],
-      "pr_state": "merged",
       "merge_intent": {
-        "head": "01f5c8adf3e62b496bc679a35e751ca42ed82949",
-        "at": "2026-12-07 16:00Z"
+        "at": "2026-12-07 16:00Z",
+        "head": "01f5c8adf3e62b496bc679a35e751ca42ed82949"
       },
-      "pr_merged_at": "2026-12-07 16:0xZ"
+      "node_id": "PR_kwDOOW0iBc8AAAABU3Badg",
+      "number": 1578,
+      "pr_merged_at": "2026-12-07 16:0xZ",
+      "pr_state": "merged",
+      "repo": "GetDutchie/brands-portal",
+      "run_id": "connect-gf-20261207T153630Z"
     },
     {
-      "repo": "GetDutchie/brands-portal",
-      "number": 1579,
-      "node_id": "PR_kwDOOW0iBc8AAAABU3BhHQ",
       "base": "main",
       "created_head_sha": "e641b4647b0cbe0025166010ce1e15a92a11a82f",
-      "run_id": "connect-gf-20261207T153630Z",
       "gap_keys": [
         "1568-src/pages/promotions/simple-wizard/configuration/flat-filter-modal.tsx"
       ],
-      "pr_state": "merged",
       "merge_intent": {
-        "head": "e641b4647b0cbe0025166010ce1e15a92a11a82f",
-        "at": "2026-12-07 16:00Z"
+        "at": "2026-12-07 16:00Z",
+        "head": "e641b4647b0cbe0025166010ce1e15a92a11a82f"
       },
-      "pr_merged_at": "2026-12-07 16:0xZ"
+      "node_id": "PR_kwDOOW0iBc8AAAABU3BhHQ",
+      "number": 1579,
+      "pr_merged_at": "2026-12-07 16:0xZ",
+      "pr_state": "merged",
+      "repo": "GetDutchie/brands-portal",
+      "run_id": "connect-gf-20261207T153630Z"
     },
     {
-      "repo": "GetDutchie/brands-portal",
-      "number": 1580,
-      "node_id": "PR_kwDOOW0iBc8AAAABU3BmHA",
       "base": "main",
       "created_head_sha": "8dc753c2e65276ed138e384e3b2ac61c7664f36e",
-      "run_id": "connect-gf-20261207T153630Z",
       "gap_keys": [
         "1561-src/pages/settings/users/new/index.tsx"
       ],
+      "node_id": "PR_kwDOOW0iBc8AAAABU3BmHA",
+      "number": 1580,
+      "pr_merged_at": "2026-12-07 16:0xZ",
       "pr_state": "merged",
-      "pr_merged_at": "2026-12-07 16:0xZ"
+      "repo": "GetDutchie/brands-portal",
+      "run_id": "connect-gf-20261207T153630Z"
     },
     {
-      "repo": "GetDutchie/brands-portal",
-      "number": 1581,
-      "node_id": "PR_kwDOOW0iBc8AAAABU3BqeA",
       "base": "main",
       "created_head_sha": "4010f6c6b7729f41f03ae8a77e1293b3248965f2",
-      "run_id": "connect-gf-20261207T153630Z",
       "gap_keys": [
         "1529-src/pages/promotions/simple-wizard/configuration/qualifying-products-card.tsx",
         "1568-src/pages/promotions/simple-wizard/configuration/qualifying-products-card.tsx"
       ],
-      "pr_state": "merged",
       "merge_intent": {
-        "head": "4010f6c6b7729f41f03ae8a77e1293b3248965f2",
-        "at": "2026-12-07 16:00Z"
+        "at": "2026-12-07 16:00Z",
+        "head": "4010f6c6b7729f41f03ae8a77e1293b3248965f2"
       },
-      "pr_merged_at": "2026-12-07 16:0xZ"
+      "node_id": "PR_kwDOOW0iBc8AAAABU3BqeA",
+      "number": 1581,
+      "pr_merged_at": "2026-12-07 16:0xZ",
+      "pr_state": "merged",
+      "repo": "GetDutchie/brands-portal",
+      "run_id": "connect-gf-20261207T153630Z"
     },
     {
-      "kind": "test",
-      "repo": "GetDutchie/brands-portal",
-      "number": 1588,
-      "node_id": "PR_kwDOOW0iBc8AAAABVLdtkA",
       "base": "main",
       "created_head_sha": "8f5ef1099ccca65bc3e4afbe03edbbb541813443",
-      "run_id": "connect-gf-20261208T153414Z",
       "gap_keys": [
         "1582-src/pages/orders/create/index.tsx"
       ],
-      "pr_state": "merged",
+      "kind": "test",
+      "node_id": "PR_kwDOOW0iBc8AAAABVLdtkA",
+      "number": 1588,
+      "pr_merge_sha": "afa1816b3429bc9944bdc29db6f71a938a158163",
       "pr_merged_at": "2026-12-08T16:23:33Z",
-      "pr_merge_sha": "afa1816b3429bc9944bdc29db6f71a938a158163"
+      "pr_state": "merged",
+      "repo": "GetDutchie/brands-portal",
+      "run_id": "connect-gf-20261208T153414Z"
     },
     {
-      "kind": "test",
-      "repo": "GetDutchie/brands-portal",
-      "number": 1589,
-      "node_id": "PR_kwDOOW0iBc8AAAABVLdzMQ",
       "base": "main",
       "created_head_sha": "3a6ece8bbb234a6d19277020083944c60779de15",
-      "run_id": "connect-gf-20261208T153414Z",
       "gap_keys": [
         "1582-src/pages/orders/detail/public-order-details-card.tsx"
       ],
-      "pr_state": "merged",
+      "kind": "test",
+      "node_id": "PR_kwDOOW0iBc8AAAABVLdzMQ",
+      "number": 1589,
+      "pr_merge_sha": "7700fb4240e757dc55046fad58da45bfac5036b1",
       "pr_merged_at": "2026-12-08T16:24:02Z",
-      "pr_merge_sha": "7700fb4240e757dc55046fad58da45bfac5036b1"
+      "pr_state": "merged",
+      "repo": "GetDutchie/brands-portal",
+      "run_id": "connect-gf-20261208T153414Z"
     },
     {
-      "kind": "test",
-      "repo": "GetDutchie/brands-portal",
-      "number": 1590,
-      "node_id": "PR_kwDOOW0iBc8AAAABVLd3yQ",
       "base": "main",
       "created_head_sha": "596b0e09a568cf2c3bdf0e6ccf6e6ef6e590ff16",
-      "run_id": "connect-gf-20261208T153414Z",
       "gap_keys": [
         "1570-src/pages/transfer.tsx"
       ],
-      "pr_state": "merged",
+      "kind": "test",
+      "node_id": "PR_kwDOOW0iBc8AAAABVLd3yQ",
+      "number": 1590,
+      "pr_merge_sha": "89886633dcf08d0e2964e47da263ad10d8b883fd",
       "pr_merged_at": "2026-12-08T16:24:24Z",
-      "pr_merge_sha": "89886633dcf08d0e2964e47da263ad10d8b883fd"
+      "pr_state": "merged",
+      "repo": "GetDutchie/brands-portal",
+      "run_id": "connect-gf-20261208T153414Z"
     },
     {
-      "kind": "test",
-      "repo": "GetDutchie/brands-portal",
-      "number": 1591,
-      "node_id": "PR_kwDOOW0iBc8AAAABVLd7vQ",
       "base": "main",
       "created_head_sha": "c8bed5467ba6c779f463f9e1da079df7ccf257b2",
-      "run_id": "connect-gf-20261208T153414Z",
       "gap_keys": [
         "1578-configuration/index.tsx"
       ],
-      "pr_state": "merged",
+      "kind": "test",
+      "node_id": "PR_kwDOOW0iBc8AAAABVLd7vQ",
+      "number": 1591,
+      "pr_merge_sha": "8907fa8114c8c45ca526ea2bb079422a545a61f7",
       "pr_merged_at": "2026-12-08T16:24:48Z",
-      "pr_merge_sha": "8907fa8114c8c45ca526ea2bb079422a545a61f7"
+      "pr_state": "merged",
+      "repo": "GetDutchie/brands-portal",
+      "run_id": "connect-gf-20261208T153414Z"
     },
     {
-      "kind": "test",
-      "repo": "GetDutchie/brands-portal",
-      "number": 1592,
-      "node_id": "PR_kwDOOW0iBc8AAAABVLeAtQ",
       "base": "main",
       "created_head_sha": "14d4bfb70d0098befbeea799dba19c084234d8b7",
-      "run_id": "connect-gf-20261208T153414Z",
       "gap_keys": [
         "1577-simple-wizard/index.tsx"
       ],
-      "pr_state": "merged",
+      "kind": "test",
+      "node_id": "PR_kwDOOW0iBc8AAAABVLeAtQ",
+      "number": 1592,
+      "pr_merge_sha": "48a35ce20b69a2103148e1916eb4379b0869450b",
       "pr_merged_at": "2026-12-08T16:25:13Z",
-      "pr_merge_sha": "48a35ce20b69a2103148e1916eb4379b0869450b"
+      "pr_state": "merged",
+      "repo": "GetDutchie/brands-portal",
+      "run_id": "connect-gf-20261208T153414Z"
     },
     {
-      "kind": "test",
-      "repo": "GetDutchie/brands-portal",
-      "number": 1593,
-      "node_id": "PR_kwDOOW0iBc8AAAABVLeE3Q",
       "base": "main",
       "created_head_sha": "3a7d431a06ee9cb7b1813f17815498a6fbb582f3",
-      "run_id": "connect-gf-20261208T153414Z",
       "gap_keys": [
         "1581-qualifying-products-card.tsx"
       ],
-      "pr_state": "merged",
+      "kind": "test",
+      "node_id": "PR_kwDOOW0iBc8AAAABVLeE3Q",
+      "number": 1593,
+      "pr_merge_sha": "adedafb3d29502be30e626fcea81c8d695b620be",
       "pr_merged_at": "2026-12-08T16:25:37Z",
-      "pr_merge_sha": "adedafb3d29502be30e626fcea81c8d695b620be"
+      "pr_state": "merged",
+      "repo": "GetDutchie/brands-portal",
+      "run_id": "connect-gf-20261208T153414Z"
     },
     {
-      "kind": "test",
-      "repo": "GetDutchie/brands-portal",
-      "number": 1594,
-      "node_id": "PR_kwDOOW0iBc8AAAABVLeKFQ",
       "base": "main",
       "created_head_sha": "8f892d337ed5c49f44106f64eee7eae0eef3457e",
-      "run_id": "connect-gf-20261208T153414Z",
       "gap_keys": [
         "1547-use-columns.tsx"
       ],
-      "pr_state": "merged",
+      "kind": "test",
+      "node_id": "PR_kwDOOW0iBc8AAAABVLeKFQ",
+      "number": 1594,
+      "pr_merge_sha": "02e73ff97b2491dceac3b65b21b8a6cd58a77a44",
       "pr_merged_at": "2026-12-08T16:26:01Z",
-      "pr_merge_sha": "02e73ff97b2491dceac3b65b21b8a6cd58a77a44"
+      "pr_state": "merged",
+      "repo": "GetDutchie/brands-portal",
+      "run_id": "connect-gf-20261208T153414Z"
     },
     {
-      "kind": "test",
-      "repo": "GetDutchie/brands-portal",
-      "number": 1600,
-      "node_id": "PR_kwDOOW0iBc8AAAABVy7TzQ",
       "base": "main",
       "created_head_sha": "49eb6a12ac2c85a5802379d5f960e9075586329c",
-      "run_id": "connect-gf-20261210T153346Z",
       "gap_keys": [
         "1585-src/pages/orders/detail/order-details-card.tsx"
       ],
-      "pr_state": "merged",
+      "kind": "test",
+      "node_id": "PR_kwDOOW0iBc8AAAABVy7TzQ",
+      "number": 1600,
+      "pr_merge_sha": "d174153a9f73cf46c05ad09c872d648dc67c9d02",
       "pr_merged_at": "2026-12-10 15:45Z",
-      "pr_merge_sha": "d174153a9f73cf46c05ad09c872d648dc67c9d02"
+      "pr_state": "merged",
+      "repo": "GetDutchie/brands-portal",
+      "run_id": "connect-gf-20261210T153346Z"
     },
     {
-      "kind": "test",
-      "repo": "GetDutchie/brands-portal",
-      "number": 1616,
-      "node_id": "PR_kwDOOW0iBc8AAAABWzMzaA",
       "base": "main",
       "created_head_sha": "635f26613d2fa118d8df5846234408ca31f726a2",
-      "run_id": "connect-gf-20261214T153659Z",
       "gap_keys": [
         "1584/1602/1605 report 1796987443.836659"
       ],
-      "pr_state": "merged",
+      "kind": "test",
+      "node_id": "PR_kwDOOW0iBc8AAAABWzMzaA",
+      "number": 1616,
       "pr_merge_sha": "c5a190f5621fe4728ac6e658868ab2d0c1fd475f",
-      "pr_merged_at": "2026-12-14T17:39:59Z"
+      "pr_merged_at": "2026-12-14T17:39:59Z",
+      "pr_state": "merged",
+      "repo": "GetDutchie/brands-portal",
+      "run_id": "connect-gf-20261214T153659Z"
     },
     {
-      "kind": "test",
-      "repo": "GetDutchie/brands-portal",
-      "number": 1617,
-      "node_id": "PR_kwDOOW0iBc8AAAABWzNTOA",
       "base": "main",
       "created_head_sha": "d31f377f867279e4cd9d7bdf24c760199ab97485",
-      "run_id": "connect-gf-20261214T153659Z",
       "gap_keys": [
         "1584/1602/1605 report 1796987443.836659"
       ],
-      "pr_state": "merged",
+      "kind": "test",
+      "node_id": "PR_kwDOOW0iBc8AAAABWzNTOA",
+      "number": 1617,
       "pr_merge_sha": "679872eae514fc26aacfbf2a9a1677eb1b0a9095",
-      "pr_merged_at": "2026-12-14T17:40:21Z"
+      "pr_merged_at": "2026-12-14T17:40:21Z",
+      "pr_state": "merged",
+      "repo": "GetDutchie/brands-portal",
+      "run_id": "connect-gf-20261214T153659Z"
     },
     {
-      "kind": "test",
-      "repo": "GetDutchie/brands-portal",
-      "number": 1618,
-      "node_id": "PR_kwDOOW0iBc8AAAABWzq54g",
       "base": "main",
       "created_head_sha": "8662bfe625dc30b35408e7082e338e894d3a7a7f",
-      "run_id": "connect-gf-20261214T153659Z",
       "gap_keys": [
         "1584/1602/1605 report 1796987443.836659"
       ],
-      "pr_state": "merged",
+      "kind": "test",
+      "node_id": "PR_kwDOOW0iBc8AAAABWzq54g",
+      "number": 1618,
       "pr_merge_sha": "c1ece6c010c8efd87c1556d0d67311cba3660c10",
-      "pr_merged_at": "2026-12-14T17:40:44Z"
+      "pr_merged_at": "2026-12-14T17:40:44Z",
+      "pr_state": "merged",
+      "repo": "GetDutchie/brands-portal",
+      "run_id": "connect-gf-20261214T153659Z"
     },
     {
-      "kind": "test",
-      "repo": "GetDutchie/brands-portal",
-      "number": 1619,
-      "node_id": "PR_kwDOOW0iBc8AAAABWzrV4g",
       "base": "main",
       "created_head_sha": "b7718ba7314dd0814d76d06ede61c50725ea7496",
-      "run_id": "connect-gf-20261214T153659Z",
       "gap_keys": [
         "1584/1602/1605 report 1796987443.836659"
       ],
-      "pr_state": "merged",
+      "kind": "test",
+      "node_id": "PR_kwDOOW0iBc8AAAABWzrV4g",
+      "number": 1619,
       "pr_merge_sha": "a115daf7f16f5f242737a14b40336686b2ee449c",
-      "pr_merged_at": "2026-12-14T17:41:11Z"
+      "pr_merged_at": "2026-12-14T17:41:11Z",
+      "pr_state": "merged",
+      "repo": "GetDutchie/brands-portal",
+      "run_id": "connect-gf-20261214T153659Z"
     },
     {
-      "kind": "test",
-      "repo": "GetDutchie/brands-portal",
-      "number": 1620,
-      "node_id": "PR_kwDOOW0iBc8AAAABWz8x4A",
       "base": "main",
       "created_head_sha": "886ded985dfcd13f8156d7ebf87834d280fb8606",
-      "run_id": "connect-gf-20261214T153659Z",
       "gap_keys": [
         "1584/1602/1605 report 1796987443.836659"
       ],
-      "pr_state": "merged",
+      "kind": "test",
+      "node_id": "PR_kwDOOW0iBc8AAAABWz8x4A",
+      "number": 1620,
       "pr_merge_sha": "3a69045f562c5e2f2806c779d51dd9a1644b122d",
-      "pr_merged_at": "2026-12-14T17:41:33Z"
+      "pr_merged_at": "2026-12-14T17:41:33Z",
+      "pr_state": "merged",
+      "repo": "GetDutchie/brands-portal",
+      "run_id": "connect-gf-20261214T153659Z"
     },
     {
-      "kind": "test",
-      "repo": "GetDutchie/brands-portal",
-      "number": 1621,
-      "node_id": "PR_kwDOOW0iBc8AAAABW0Klcw",
       "base": "main",
       "created_head_sha": "d6abd518b31b292974d70bad13d4023f0175d297",
-      "run_id": "connect-gf-20261214T153659Z",
       "gap_keys": [
         "1584/1602/1605 report 1796987443.836659"
       ],
-      "pr_state": "merged",
+      "kind": "test",
       "merge_intent": {
-        "head": "d6abd518b31b292974d70bad13d4023f0175d297",
-        "at": "2026-12-25 15:34Z"
+        "at": "2026-12-25 15:34Z",
+        "head": "d6abd518b31b292974d70bad13d4023f0175d297"
       },
+      "node_id": "PR_kwDOOW0iBc8AAAABW0Klcw",
+      "number": 1621,
+      "pr_merge_sha": "01fc2a023ccaf2d92dc50430b1f2b3e578a04ee4",
       "pr_merged_at": "2026-12-25 15:34Z",
-      "pr_merge_sha": "01fc2a023ccaf2d92dc50430b1f2b3e578a04ee4"
+      "pr_state": "merged",
+      "repo": "GetDutchie/brands-portal",
+      "run_id": "connect-gf-20261214T153659Z"
     },
     {
-      "kind": "test",
-      "repo": "GetDutchie/brands-portal",
-      "number": 1622,
-      "node_id": "PR_kwDOOW0iBc8AAAABW0gBZQ",
       "base": "main",
       "created_head_sha": "26ea89f4b6a88cead824287f2910056086781f52",
-      "run_id": "connect-gf-20261214T153659Z",
       "gap_keys": [
         "1584/1602/1605 report 1796987443.836659"
       ],
-      "pr_state": "merged",
+      "kind": "test",
+      "node_id": "PR_kwDOOW0iBc8AAAABW0gBZQ",
+      "number": 1622,
       "pr_merge_sha": "d5af6844e94a7fc7e5271974a773ebda847ebf5d",
-      "pr_merged_at": "2026-12-14T17:43:31Z"
+      "pr_merged_at": "2026-12-14T17:43:31Z",
+      "pr_state": "merged",
+      "repo": "GetDutchie/brands-portal",
+      "run_id": "connect-gf-20261214T153659Z"
     },
     {
-      "kind": "test",
-      "repo": "GetDutchie/brands-portal",
-      "number": 1623,
-      "node_id": "PR_kwDOOW0iBc8AAAABW00olA",
       "base": "main",
       "created_head_sha": "2b7a30b183bae5f4550a9af3804eef5ab0302c1c",
-      "run_id": "connect-gf-20261214T153659Z",
       "gap_keys": [
         "1584/1602/1605 report 1796987443.836659"
       ],
-      "pr_state": "merged",
+      "kind": "test",
+      "node_id": "PR_kwDOOW0iBc8AAAABW00olA",
+      "number": 1623,
       "pr_merge_sha": "8e9a2b1865904ae83163debaf24e6a2a46321688",
-      "pr_merged_at": "2026-12-14T18:03:54Z"
+      "pr_merged_at": "2026-12-14T18:03:54Z",
+      "pr_state": "merged",
+      "repo": "GetDutchie/brands-portal",
+      "run_id": "connect-gf-20261214T153659Z"
     },
     {
-      "kind": "test",
-      "repo": "GetDutchie/brands-portal",
-      "number": 1630,
-      "node_id": "PR_kwDOOW0iBc8AAAABXcoxZw",
       "base": "main",
       "created_head_sha": "b618fa36faf000a25bacd111e5c302e42991e264",
-      "run_id": "connect-gf-20261216T153530Z",
       "gap_keys": [
         "1626-configuration-card.tsx",
         "1626-stale"
       ],
-      "pr_state": "merged",
+      "kind": "test",
+      "node_id": "PR_kwDOOW0iBc8AAAABXcoxZw",
+      "number": 1630,
+      "pr_merge_sha": "1364d0343b03f868b3735c7141cc53c680e4c1f8",
       "pr_merged_at": "2026-12-16T16:22:53Z",
-      "pr_merge_sha": "1364d0343b03f868b3735c7141cc53c680e4c1f8"
+      "pr_state": "merged",
+      "repo": "GetDutchie/brands-portal",
+      "run_id": "connect-gf-20261216T153530Z"
     },
     {
-      "kind": "test",
-      "repo": "GetDutchie/brands-portal",
-      "number": 1631,
-      "node_id": "PR_kwDOOW0iBc8AAAABXco3xA",
       "base": "main",
       "created_head_sha": "1ff572d36d88c901aee814ae13c54b51860cb5ce",
-      "run_id": "connect-gf-20261216T153530Z",
       "gap_keys": [
         "1629-use-vertical-only-relationships.ts"
       ],
-      "pr_state": "merged",
+      "kind": "test",
+      "node_id": "PR_kwDOOW0iBc8AAAABXco3xA",
+      "number": 1631,
+      "pr_merge_sha": "7e95b25ac0a03b1a345ae48d51c6f64426ce5335",
       "pr_merged_at": "2026-12-16T16:01:48Z",
-      "pr_merge_sha": "7e95b25ac0a03b1a345ae48d51c6f64426ce5335"
+      "pr_state": "merged",
+      "repo": "GetDutchie/brands-portal",
+      "run_id": "connect-gf-20261216T153530Z"
     },
     {
-      "kind": "test",
-      "repo": "GetDutchie/brands-portal",
-      "number": 1632,
-      "node_id": "PR_kwDOOW0iBc8AAAABXco9KQ",
       "base": "main",
       "created_head_sha": "6fab9eae9b2dc301354aafcac22192460bdf39a1",
-      "run_id": "connect-gf-20261216T153530Z",
       "gap_keys": [
         "1625-insights/index.tsx"
       ],
-      "pr_state": "merged",
+      "kind": "test",
+      "node_id": "PR_kwDOOW0iBc8AAAABXco9KQ",
+      "number": 1632,
+      "pr_merge_sha": "ec20a027fec42235d601d4ab2d0b3dbe85dd1859",
       "pr_merged_at": "2026-12-16T16:11:50Z",
-      "pr_merge_sha": "ec20a027fec42235d601d4ab2d0b3dbe85dd1859"
+      "pr_state": "merged",
+      "repo": "GetDutchie/brands-portal",
+      "run_id": "connect-gf-20261216T153530Z"
     },
     {
-      "kind": "test",
-      "repo": "GetDutchie/brands-portal",
-      "number": 1633,
-      "node_id": "PR_kwDOOW0iBc8AAAABXcpCfA",
       "base": "main",
       "created_head_sha": "4ba1f10b1c629ce611c57fc3d5b5606a9faf1738",
-      "run_id": "connect-gf-20261216T153530Z",
       "gap_keys": [
         "1625-orders/list/index.tsx-stale"
       ],
-      "pr_state": "merged",
+      "kind": "test",
+      "node_id": "PR_kwDOOW0iBc8AAAABXcpCfA",
+      "number": 1633,
+      "pr_merge_sha": "adc1b12b20495b205252b85f0f41ca425f63f122",
       "pr_merged_at": "2026-12-16T16:11:56Z",
-      "pr_merge_sha": "adc1b12b20495b205252b85f0f41ca425f63f122"
+      "pr_state": "merged",
+      "repo": "GetDutchie/brands-portal",
+      "run_id": "connect-gf-20261216T153530Z"
     },
     {
-      "kind": "test",
-      "repo": "GetDutchie/brands-portal",
-      "number": 1640,
-      "node_id": "PR_kwDOOW0iBc8AAAABYvVTGA",
       "base": "main",
       "created_head_sha": "1031d3abded2d41acd4bc3c34dc8d965d10955a0",
-      "run_id": "connect-gf-20261221T1532Z",
       "gap_keys": [
         "1637-use-select-entire-region.ts"
       ],
+      "kind": "test",
+      "node_id": "PR_kwDOOW0iBc8AAAABYvVTGA",
+      "number": 1640,
+      "pr_blocker": "manual merge required: approver dutchie-reviewer-agent[bot] not in Part 5 trusted list (CLEAN, all checks green 2026-12-28)",
       "pr_state": "open",
-      "pr_blocker": "manual merge required: approver dutchie-reviewer-agent[bot] not in Part 5 trusted list (CLEAN, all checks green 2026-12-28)"
+      "repo": "GetDutchie/brands-portal",
+      "run_id": "connect-gf-20261221T1532Z"
     },
     {
-      "kind": "test",
-      "repo": "GetDutchie/brands-portal",
-      "number": 1641,
-      "node_id": "PR_kwDOOW0iBc8AAAABYvVWTg",
       "base": "main",
       "created_head_sha": "523fe098e5007b47f5a615ec5b2df247dc145074",
-      "run_id": "connect-gf-20261221T1532Z",
       "gap_keys": [
         "1637-use-not-carried-retailer-preview.ts"
       ],
+      "kind": "test",
+      "node_id": "PR_kwDOOW0iBc8AAAABYvVWTg",
+      "number": 1641,
+      "pr_blocker": "manual merge required: approver dutchie-reviewer-agent[bot] not in Part 5 trusted list (CLEAN, all checks green 2026-12-28)",
       "pr_state": "open",
-      "pr_blocker": "manual merge required: approver dutchie-reviewer-agent[bot] not in Part 5 trusted list (CLEAN, all checks green 2026-12-28)"
+      "repo": "GetDutchie/brands-portal",
+      "run_id": "connect-gf-20261221T1532Z"
     },
     {
-      "kind": "test",
-      "repo": "GetDutchie/brands-portal",
-      "number": 1650,
-      "node_id": "PR_kwDOOW0iBc8AAAABZHCmtA",
       "base": "main",
       "created_head_sha": "b40a52d2779ac2525fb4b4d137a819823c2f8faf",
-      "run_id": "connect-gf-20261222T153617Z",
       "gap_keys": [
         "1606-use-brand-naming-rules.ts"
       ],
+      "kind": "test",
+      "node_id": "PR_kwDOOW0iBc8AAAABZHCmtA",
+      "number": 1650,
+      "pr_blocker": "manual merge required: approver dutchie-reviewer-agent[bot] not in Part 5 trusted list (CLEAN, all checks green 2026-12-28)",
       "pr_state": "open",
-      "pr_blocker": "manual merge required: approver dutchie-reviewer-agent[bot] not in Part 5 trusted list (CLEAN, all checks green 2026-12-28)"
+      "repo": "GetDutchie/brands-portal",
+      "run_id": "connect-gf-20261222T153617Z"
     },
     {
-      "kind": "test",
-      "repo": "GetDutchie/brands-portal",
-      "number": 1651,
-      "node_id": "PR_kwDOOW0iBc8AAAABZHCsHw",
       "base": "main",
       "created_head_sha": "2bb7459becf92f6a297cfb0bb39bcaa87c9ebac2",
-      "run_id": "connect-gf-20261222T153617Z",
       "gap_keys": [
         "1606-engine/blocks.ts"
       ],
+      "kind": "test",
+      "node_id": "PR_kwDOOW0iBc8AAAABZHCsHw",
+      "number": 1651,
+      "pr_blocker": "manual merge required: approver dutchie-reviewer-agent[bot] not in Part 5 trusted list (CLEAN, all checks green 2026-12-28)",
       "pr_state": "open",
-      "pr_blocker": "manual merge required: approver dutchie-reviewer-agent[bot] not in Part 5 trusted list (CLEAN, all checks green 2026-12-28)"
+      "repo": "GetDutchie/brands-portal",
+      "run_id": "connect-gf-20261222T153617Z"
     },
     {
-      "kind": "test",
-      "repo": "GetDutchie/brands-portal",
-      "number": 1652,
-      "node_id": "PR_kwDOOW0iBc8AAAABZHCxPA",
       "base": "main",
       "created_head_sha": "a82a56298445d24b4b31f9a7186469f80ebdffee",
-      "run_id": "connect-gf-20261222T153617Z",
       "gap_keys": [
         "1606-engine/render-name.ts"
       ],
+      "kind": "test",
+      "node_id": "PR_kwDOOW0iBc8AAAABZHCxPA",
+      "number": 1652,
+      "pr_blocker": "manual merge required: approver dutchie-reviewer-agent[bot] not in Part 5 trusted list (CLEAN, all checks green 2026-12-28)",
       "pr_state": "open",
-      "pr_blocker": "manual merge required: approver dutchie-reviewer-agent[bot] not in Part 5 trusted list (CLEAN, all checks green 2026-12-28)"
+      "repo": "GetDutchie/brands-portal",
+      "run_id": "connect-gf-20261222T153617Z"
     },
     {
-      "kind": "test",
-      "repo": "GetDutchie/brands-portal",
-      "number": 1653,
-      "node_id": "PR_kwDOOW0iBc8AAAABZHC3SA",
       "base": "main",
       "created_head_sha": "3410ec0036fdcbcfa2bcf7c8346cbf390212c321",
-      "run_id": "connect-gf-20261222T153617Z",
       "gap_keys": [
         "1606-category-rule-editor.tsx"
       ],
+      "kind": "test",
+      "node_id": "PR_kwDOOW0iBc8AAAABZHC3SA",
+      "number": 1653,
+      "pr_blocker": "manual merge required: approver dutchie-reviewer-agent[bot] not in Part 5 trusted list (CLEAN, all checks green 2026-12-28)",
       "pr_state": "open",
-      "pr_blocker": "manual merge required: approver dutchie-reviewer-agent[bot] not in Part 5 trusted list (CLEAN, all checks green 2026-12-28)"
+      "repo": "GetDutchie/brands-portal",
+      "run_id": "connect-gf-20261222T153617Z"
     },
     {
-      "kind": "test",
-      "repo": "GetDutchie/brands-portal",
-      "number": 1655,
-      "node_id": "PR_kwDOOW0iBc8AAAABZf7e4Q",
       "base": "main",
       "created_head_sha": "4ec8ac5b7612bc21fe25e1cee4fe8a39c718ae04",
-      "run_id": "connect-gf-20261223T153601Z",
       "gap_keys": [
         "1649-src/pages/link-desk/product-connect/utils.ts"
       ],
+      "kind": "test",
+      "node_id": "PR_kwDOOW0iBc8AAAABZf7e4Q",
+      "number": 1655,
+      "pr_blocker": "manual merge required: approver dutchie-reviewer-agent[bot] not in Part 5 trusted list (CLEAN, all checks green 2026-12-28)",
       "pr_state": "open",
-      "pr_blocker": "manual merge required: approver dutchie-reviewer-agent[bot] not in Part 5 trusted list (CLEAN, all checks green 2026-12-28)"
+      "repo": "GetDutchie/brands-portal",
+      "run_id": "connect-gf-20261223T153601Z"
     }
-  ]
+  ],
+  "last_processed_ts": "1798196790.000000",
+  "schema_version": 1
 }
