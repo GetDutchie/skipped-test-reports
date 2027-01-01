@@ -3437,11 +3437,14 @@
       "gap_keys": [
         "6102-apps/nexus/src/api/marketing/campaigns.ts"
       ],
-      "pr_state": "pending_automerge",
+      "pr_state": "queued",
       "merge_intent": {
         "head": "562d2c0c18c8b5febf680c99938bf0e2ff1ad473",
         "at": "2027-01-01 15:14Z"
-      }
+      },
+      "enqueue_attempts": 1,
+      "last_added_event_id": "ATMQE_lADOR_PUbs8AAAABuvQ8JM8AAAAJp7uo5w",
+      "last_enqueued_at": "2027-01-01 15:14Z"
     },
     {
       "kind": "test",
@@ -3474,11 +3477,14 @@
       "gap_keys": [
         "6131-apps/nexus/src/cart/cart-store.ts"
       ],
-      "pr_state": "pending_automerge",
+      "pr_state": "queued",
       "merge_intent": {
         "head": "f0438e823951a558a36fbd0a20fd0eda7dbd0ae4",
         "at": "2027-01-01 15:14Z"
-      }
+      },
+      "enqueue_attempts": 1,
+      "last_added_event_id": "ATMQE_lADOR_PUbs8AAAABuvUbc88AAAAJp7uypA",
+      "last_enqueued_at": "2027-01-01 15:14Z"
     },
     {
       "kind": "test",
