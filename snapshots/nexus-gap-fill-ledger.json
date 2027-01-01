@@ -3384,6 +3384,19 @@
         "6232-apps/nexus/src/_migrated/back-office/products-configure/use-config-lookup-write-access.ts"
       ],
       "pr_state": "open"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/dutchie-nexus",
+      "number": 6243,
+      "node_id": "PR_kwDOR_PUbs8AAAABcGihOg",
+      "base": "develop",
+      "created_head_sha": "029ac0c6d0232a59af3b433d27cc5913b27e4504",
+      "run_id": "nexus-gf-20270101T143950Z",
+      "gap_keys": [
+        "6102-apps/nexus/src/api/marketing/campaigns.ts"
+      ],
+      "pr_state": "open"
     }
   ]
 }
