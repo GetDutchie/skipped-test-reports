@@ -3221,11 +3221,11 @@
       "gap_keys": [
         "5942-apps/nexus/src/pages/customers/segments/rules/segment-discount-picker.tsx"
       ],
-      "pr_state": "pending_automerge",
-      "enqueue_attempts": 1,
+      "pr_state": "queued",
+      "enqueue_attempts": 2,
       "last_checked": "2026-12-31",
-      "last_added_event_id": "ATMQE_lADOR_PUbs8AAAABuc7EKM8AAAAJombBxA",
-      "last_enqueued_at": "2026-12-31 15:26Z",
+      "last_added_event_id": "ATMQE_lADOR_PUbs8AAAABuc7EKM8AAAAJp7JrWA",
+      "last_enqueued_at": "2027-01-01 15:05Z",
       "merge_intent": {
         "head": "1eb6d239997b02a421164a8c77e4c35c6f8d9eda",
         "at": "2027-01-01 15:05Z"
@@ -3315,13 +3315,13 @@
       "kind": "test",
       "node_id": "PR_kwDOR_PUbs8AAAABb3wdUw",
       "number": 6174,
-      "pr_state": "pending_automerge",
+      "pr_state": "queued",
       "repo": "GetDutchie/dutchie-nexus",
       "run_id": "nexus-gf-20261231T144037",
-      "enqueue_attempts": 1,
+      "enqueue_attempts": 2,
       "last_checked": "2026-12-31",
-      "last_added_event_id": "ATMQE_lADOR_PUbs8AAAABudaQic8AAAAJomlm9g",
-      "last_enqueued_at": "2026-12-31 15:28Z",
+      "last_added_event_id": "ATMQE_lADOR_PUbs8AAAABudaQic8AAAAJp7J2mQ",
+      "last_enqueued_at": "2027-01-01 15:05Z",
       "merge_intent": {
         "head": "61317fae87755fc68740330d82eda355599728c1",
         "at": "2027-01-01 15:05Z"
@@ -3336,13 +3336,13 @@
       "kind": "test",
       "node_id": "PR_kwDOR_PUbs8AAAABb3yMbg",
       "number": 6175,
-      "pr_state": "pending_automerge",
+      "pr_state": "queued",
       "repo": "GetDutchie/dutchie-nexus",
       "run_id": "nexus-gf-20261231T144037",
-      "enqueue_attempts": 1,
+      "enqueue_attempts": 2,
       "last_checked": "2026-12-31",
-      "last_added_event_id": "ATMQE_lADOR_PUbs8AAAABudcTus8AAAAJomly3g",
-      "last_enqueued_at": "2026-12-31 15:28Z",
+      "last_added_event_id": "ATMQE_lADOR_PUbs8AAAABudcTus8AAAAJp7KBZQ",
+      "last_enqueued_at": "2027-01-01 15:05Z",
       "merge_intent": {
         "head": "dd2d6666e79ab520f53b16cb545534651af7ee2d",
         "at": "2027-01-01 15:05Z"
@@ -3359,11 +3359,14 @@
       "gap_keys": [
         "6131-apps/nexus/src/pages/connect/order-guide/components/restock-brands.tsx"
       ],
-      "pr_state": "pending_automerge",
+      "pr_state": "queued",
       "merge_intent": {
         "head": "6412603b39c33d66bfa5af31f58950b55c424f8a",
         "at": "2027-01-01 15:05Z"
-      }
+      },
+      "enqueue_attempts": 1,
+      "last_added_event_id": "ATMQE_lADOR_PUbs8AAAABuvIdQ88AAAAJp7KMDQ",
+      "last_enqueued_at": "2027-01-01 15:05Z"
     },
     {
       "kind": "test",
@@ -3389,11 +3392,14 @@
       "gap_keys": [
         "6213-apps/nexus/src/pages/connect/order-guide/components/market-movers.tsx"
       ],
-      "pr_state": "pending_automerge",
+      "pr_state": "queued",
       "merge_intent": {
         "head": "ce70f506fbe890627e82323d1bc7e385b686d379",
         "at": "2027-01-01 15:05Z"
-      }
+      },
+      "enqueue_attempts": 1,
+      "last_added_event_id": "ATMQE_lADOR_PUbs8AAAABuvOCv88AAAAJp7KXNA",
+      "last_enqueued_at": "2027-01-01 15:05Z"
     },
     {
       "kind": "test",
@@ -3406,11 +3412,14 @@
       "gap_keys": [
         "6232-apps/nexus/src/_migrated/back-office/products-configure/use-config-lookup-write-access.ts"
       ],
-      "pr_state": "pending_automerge",
+      "pr_state": "queued",
       "merge_intent": {
         "head": "2e7df0c7e100b831b828956674594cf5da92ddf7",
         "at": "2027-01-01 15:05Z"
-      }
+      },
+      "enqueue_attempts": 1,
+      "last_added_event_id": "ATMQE_lADOR_PUbs8AAAABuvP4Bs8AAAAJp7Khig",
+      "last_enqueued_at": "2027-01-01 15:05Z"
     },
     {
       "kind": "test",
@@ -3436,11 +3445,14 @@
       "gap_keys": [
         "6126-apps/nexus/src/pages/marketing/calendar/page.test.tsx"
       ],
-      "pr_state": "pending_automerge",
+      "pr_state": "queued",
       "merge_intent": {
         "head": "82df74895bf458aeb914ca964aea9bea94f1528a",
         "at": "2027-01-01 15:05Z"
-      }
+      },
+      "enqueue_attempts": 1,
+      "last_added_event_id": "ATMQE_lADOR_PUbs8AAAABuvSjSM8AAAAJp7Ksag",
+      "last_enqueued_at": "2027-01-01 15:05Z"
     },
     {
       "kind": "test",
