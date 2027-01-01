@@ -3229,7 +3229,8 @@
       "merge_intent": {
         "head": "1eb6d239997b02a421164a8c77e4c35c6f8d9eda",
         "at": "2027-01-01 15:05Z"
-      }
+      },
+      "queue_group_sha": "c2abfc03d10627ae7b205cb2712302b250394bff"
     },
     {
       "base": "develop",
@@ -3325,7 +3326,8 @@
       "merge_intent": {
         "head": "61317fae87755fc68740330d82eda355599728c1",
         "at": "2027-01-01 15:05Z"
-      }
+      },
+      "queue_group_sha": "c62897b01579cbb29f1276cf1d4a012010321237"
     },
     {
       "base": "develop",
@@ -3346,7 +3348,8 @@
       "merge_intent": {
         "head": "dd2d6666e79ab520f53b16cb545534651af7ee2d",
         "at": "2027-01-01 15:05Z"
-      }
+      },
+      "queue_group_sha": "6a8d4f8bde098571808941b58eaf1b61f8b2b038"
     },
     {
       "kind": "test",
@@ -3366,7 +3369,8 @@
       },
       "enqueue_attempts": 1,
       "last_added_event_id": "ATMQE_lADOR_PUbs8AAAABuvIdQ88AAAAJp7KMDQ",
-      "last_enqueued_at": "2027-01-01 15:05Z"
+      "last_enqueued_at": "2027-01-01 15:05Z",
+      "queue_group_sha": "89ff64ab38eff0e76140dc542f715fe751416cda"
     },
     {
       "kind": "test",
@@ -3399,7 +3403,8 @@
       },
       "enqueue_attempts": 1,
       "last_added_event_id": "ATMQE_lADOR_PUbs8AAAABuvOCv88AAAAJp7KXNA",
-      "last_enqueued_at": "2027-01-01 15:05Z"
+      "last_enqueued_at": "2027-01-01 15:05Z",
+      "queue_group_sha": "236d191ce005ec4bc77b55cf530f5770707d20b3"
     },
     {
       "kind": "test",
@@ -3427,12 +3432,16 @@
       "number": 6243,
       "node_id": "PR_kwDOR_PUbs8AAAABcGihOg",
       "base": "develop",
-      "created_head_sha": "029ac0c6d0232a59af3b433d27cc5913b27e4504",
+      "created_head_sha": "562d2c0c18c8b5febf680c99938bf0e2ff1ad473",
       "run_id": "nexus-gf-20270101T143950Z",
       "gap_keys": [
         "6102-apps/nexus/src/api/marketing/campaigns.ts"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "562d2c0c18c8b5febf680c99938bf0e2ff1ad473",
+        "at": "2027-01-01 15:14Z"
+      }
     },
     {
       "kind": "test",
@@ -3465,7 +3474,11 @@
       "gap_keys": [
         "6131-apps/nexus/src/cart/cart-store.ts"
       ],
-      "pr_state": "open"
+      "pr_state": "pending_automerge",
+      "merge_intent": {
+        "head": "f0438e823951a558a36fbd0a20fd0eda7dbd0ae4",
+        "at": "2027-01-01 15:14Z"
+      }
     },
     {
       "kind": "test",
