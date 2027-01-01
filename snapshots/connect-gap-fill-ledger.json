@@ -13,21 +13,21 @@
     "1140-src/pages/advertising/campaign-insights/contexts/data-source-context.tsx": {
       "blocker": "Confirmed live this run: Armageddon's e2e seed endpoint (/__test_command__, config/routes.rb:1071) is gated on Rails.env.test?; this constellation runs development (armageddon-web proc status: 'waiting' on armageddon-search-indexes, not even up), so e2e/global-setup.ts's seed step would 404 before any spec could run, matching e2e/COVERAGE-GAPS.md's own documented blocker.",
       "classification": "e2e-out-of-scope",
-      "description": "[Low] eng: default advertising to Post 8/1/26 tab BRAND-3888 (#1140) — the new Kevel default / Moloco fallback logic is fully unit-tested (data-source-context.test.tsx, use-campaign-data.test.ts), but no Playwright spec under e2e/tests/ checks which tab the Campaign Insights page opens on by default. Report's own text flags this as \"Optional follow-up only.\" (Note: the report's Summary line said \"0 with gaps\" while the body still listed this one gap — a self-contradiction in the report's own text, not something this run resolved.)",
+      "description": "[Low] eng: default advertising to Post 8/1/26 tab BRAND-3888 (#1140) \u2014 the new Kevel default / Moloco fallback logic is fully unit-tested (data-source-context.test.tsx, use-campaign-data.test.ts), but no Playwright spec under e2e/tests/ checks which tab the Campaign Insights page opens on by default. Report's own text flags this as \"Optional follow-up only.\" (Note: the report's Summary line said \"0 with gaps\" while the body still listed this one gap \u2014 a self-contradiction in the report's own text, not something this run resolved.)",
       "first_seen": "2026-10-08",
       "last_notified": "2026-12-22",
       "last_seen": "2026-12-22",
       "likelySeverity": "P3",
-      "resolved": "2026-11-04 — obsolete: data-source-context.tsx deleted by brands-portal#1314 (Moloco/Kevel data-source provider removed)",
+      "resolved": "2026-11-04 \u2014 obsolete: data-source-context.tsx deleted by brands-portal#1314 (Moloco/Kevel data-source provider removed)",
       "severityReasoning": "Only which Campaign Insights tab opens by default; unit tests cover the selection logic and users can switch tabs (cosmetic, workaround exists).",
       "times_seen": 3
     },
     "1145-rsbuild.config.ts": {
       "blocker": "Same root cause as this ledger's existing 888-rsbuild.config.ts and 1097-rsbuild.config.ts entries, reconfirmed live this run: `import config from '../rsbuild.config'` inside a Jest test throws `TypeError: The argument 'filename' must be a file URL object...` from inside @rsbuild/core's own module (import.meta.url handling that Jest's SWC/CJS transform doesn't support). A real behavioral test of the proxy config isn't feasible without dedicated test-infra work (a transform/mock for @rsbuild/core), and env.brands-portal.yaml has no test harness either. Needs the same human call on test-infra investment as the 888/1097 entries.",
       "classification": "unclear",
-      "description": "eng: route Link Desk Brand Ops calls through the dev server (#1145) — new /brand-ops-api and /api/v2/rest/brands_tool dev proxies in rsbuild.config.ts, and PUBLIC_BRAND_OPS_API_URL made relative in env.brands-portal.yaml. Config-only; nothing tests the proxy rules or env value, and a wrong pathRewrite/env value would break Link Desk auth/API calls locally without any test failing.",
+      "description": "eng: route Link Desk Brand Ops calls through the dev server (#1145) \u2014 new /brand-ops-api and /api/v2/rest/brands_tool dev proxies in rsbuild.config.ts, and PUBLIC_BRAND_OPS_API_URL made relative in env.brands-portal.yaml. Config-only; nothing tests the proxy rules or env value, and a wrong pathRewrite/env value would break Link Desk auth/API calls locally without any test failing.",
       "first_seen": "2026-10-09",
-      "last_notified": "2026-12-24",
+      "last_notified": "2027-01-01",
       "last_seen": "2026-12-24",
       "likelySeverity": "P3",
       "severityReasoning": "dev-only proxy config",
@@ -36,7 +36,7 @@
     "1159-e2e/utils/db.ts": {
       "blocker": "Confirmed live this run: armageddon-web proc status is 'waiting' (on armageddon-vape-seed/armageddon-dev-accounts-seed/armageddon-search-indexes), and e2e/global-setup.ts's seed step is RAILS_ENV=test-gated per e2e/COVERAGE-GAPS.md's own documented blocker, which this constellation (development mode) does not satisfy regardless of proc health. Downgraded from closeable per Step 2/3's rule: e2e-shaped gaps here are only closeable when the suite can actually execute in this environment.",
       "classification": "e2e-out-of-scope",
-      "description": "[Low] eng: add brand purchase order E2E BRAND-3901 (#1159) — new seed states partiallyConfirmed, cancelled and draft were added to e2e/utils/db.ts, but no spec in e2e/tests/orders/purchase-orders.test.ts actually uses them, so those order states have no E2E check. Report's own Quality Bot flagged this in PR review but it wasn't implemented.",
+      "description": "[Low] eng: add brand purchase order E2E BRAND-3901 (#1159) \u2014 new seed states partiallyConfirmed, cancelled and draft were added to e2e/utils/db.ts, but no spec in e2e/tests/orders/purchase-orders.test.ts actually uses them, so those order states have no E2E check. Report's own Quality Bot flagged this in PR review but it wasn't implemented.",
       "first_seen": "2026-10-15",
       "last_notified": "2026-12-30",
       "last_seen": "2026-12-22",
@@ -46,12 +46,12 @@
     },
     "1219-src/pages/lsp-audit-log/create-modal/use-create-setting.ts-mid-flight-error-misattribution": {
       "classification": "needs-production-change",
-      "description": "lspErrorMessage is derived directly from lspError (isSearching ? lspSearchError : lspListError) without fencing by isLspListCurrent, the way lspOptions already is. Confirmed live: immediately after selectBrand(brandB) following a failed request for brandA (before brandB's own request resolves), lspErrorMessage reads \"Could not load retailers for Boulder Botanicals.\" (brandA's stale error, misattributed to the just-selected brandB) while lspsLoading is true. Fix: fence lspErrorMessage the same way lspOptions is (isLspListCurrent ? lspError ... : null during the in-flight window), or equivalent. Discovered during Quality Bot tending of PR #1219 (eng(lsp audit log): fill Connect test gap — error clearing and footnote boundary) — not implemented there since it requires a production-code change, out of scope for this test-only agent.",
+      "description": "lspErrorMessage is derived directly from lspError (isSearching ? lspSearchError : lspListError) without fencing by isLspListCurrent, the way lspOptions already is. Confirmed live: immediately after selectBrand(brandB) following a failed request for brandA (before brandB's own request resolves), lspErrorMessage reads \"Could not load retailers for Boulder Botanicals.\" (brandA's stale error, misattributed to the just-selected brandB) while lspsLoading is true. Fix: fence lspErrorMessage the same way lspOptions is (isLspListCurrent ? lspError ... : null during the in-flight window), or equivalent. Discovered during Quality Bot tending of PR #1219 (eng(lsp audit log): fill Connect test gap \u2014 error clearing and footnote boundary) \u2014 not implemented there since it requires a production-code change, out of scope for this test-only agent.",
       "first_seen": "2026-10-21",
       "last_notified": "2026-12-18",
       "last_seen": "2026-11-16",
       "likelySeverity": "P3",
-      "resolved": "2026-12-24 — not a defect: does not reproduce on origin/main 4ea07f2e. A scratch test using the real generated Apollo hooks (brand A request fails, by network and by GraphQL error; brand B selected while its request is in flight) committed lspErrorMessage=null, lspsLoading=true. Apollo clears the error in the same commit as the new variables; the earlier 'confirmed live' evidence came from mocked hooks that hand-fed a stale error.",
+      "resolved": "2026-12-24 \u2014 not a defect: does not reproduce on origin/main 4ea07f2e. A scratch test using the real generated Apollo hooks (brand A request fails, by network and by GraphQL error; brand B selected while its request is in flight) committed lspErrorMessage=null, lspsLoading=true. Apollo clears the error in the same commit as the new variables; the earlier 'confirmed live' evidence came from mocked hooks that hand-fed a stale error.",
       "severityReasoning": "backfilled: test-infra gap",
       "times_seen": 2
     },
@@ -74,7 +74,7 @@
       "last_notified": "2026-12-22",
       "last_seen": "2026-12-22",
       "likelySeverity": "P2",
-      "resolved": "2026-11-04 — blocker cleared (Dutchie main now has LibraryProductSortByEnum.subcategory); brands-portal#1333 reopened with main merged in, ship-show + CI green",
+      "resolved": "2026-11-04 \u2014 blocker cleared (Dutchie main now has LibraryProductSortByEnum.subcategory); brands-portal#1333 reopened with main merged in, ship-show + CI green",
       "severityReasoning": "If released before the backend enum, the catalog grid query fails for every brand that sorts by Subcategory (multi-account scope); clearing the sort is a workaround, no revenue/compliance path.",
       "times_seen": 2
     },
@@ -92,7 +92,7 @@
     "1391-rsbuild.config.ts": {
       "blocker": "Same root cause as 888/1097/1145 rsbuild.config.ts entries: importing rsbuild.config under Jest throws TypeError (@rsbuild/core import.meta.url handling). Needs a human call on test-infra investment.",
       "classification": "unclear",
-      "description": "feat: show the active quick discount and edit it from a toolbar BRAND-4023 (#1391) — new dev-server proxy route for /api/v2/rest/brand_portal in rsbuild.config.ts. Dev config only; no test.",
+      "description": "feat: show the active quick discount and edit it from a toolbar BRAND-4023 (#1391) \u2014 new dev-server proxy route for /api/v2/rest/brand_portal in rsbuild.config.ts. Dev config only; no test.",
       "first_seen": "2026-11-06",
       "last_notified": "2026-12-28",
       "last_seen": "2026-11-16",
@@ -114,7 +114,7 @@
     "1458-e2e/tests/promotions/campaign-details-export.test.ts": {
       "blocker": "e2e suite cannot execute here: armageddon /__test_command__ seed gated on Rails.env.test?",
       "classification": "e2e-out-of-scope",
-      "description": "Export button locators not in campaign-detail-page page object; new e2e tests lack [C…]/[TODO] test-case ID",
+      "description": "Export button locators not in campaign-detail-page page object; new e2e tests lack [C\u2026]/[TODO] test-case ID",
       "first_seen": "2026-11-18",
       "last_notified": "2026-12-30",
       "last_seen": "2026-12-22",
@@ -123,7 +123,7 @@
       "times_seen": 2
     },
     "847-src/pages/ad-exclusions/index.tsx": {
-      "blocker": "Same e2e-execution blocker as the #888 entry above — RAILS_ENV=test-gated seed endpoint 404s in this constellation's development mode.",
+      "blocker": "Same e2e-execution blocker as the #888 entry above \u2014 RAILS_ENV=test-gated seed endpoint 404s in this constellation's development mode.",
       "classification": "e2e-out-of-scope",
       "description": "New Ad Exclusions list page has solid unit coverage (index.test.tsx, use-ad-exclusions-data.test.ts, use-columns.test.tsx) but no e2e spec or page object.",
       "first_seen": "2026-09-15",
@@ -134,7 +134,7 @@
       "times_seen": 2
     },
     "862-src/auth/use-assume-role-exit.ts": {
-      "blocker": "Same e2e-execution blocker as the #888/#847 entries below — confirmed again this run: armageddon-web proc status is 'failed' (statusReason: 'Skipped: dependency armageddon-search-indexes failed'), and e2e/global-setup.ts's seed step is RAILS_ENV=test-gated per e2e/COVERAGE-GAPS.md's own documented blocker, which this constellation (development mode) does not satisfy regardless of proc health.",
+      "blocker": "Same e2e-execution blocker as the #888/#847 entries below \u2014 confirmed again this run: armageddon-web proc status is 'failed' (statusReason: 'Skipped: dependency armageddon-search-indexes failed'), and e2e/global-setup.ts's seed step is RAILS_ENV=test-gated per e2e/COVERAGE-GAPS.md's own documented blocker, which this constellation (development mode) does not satisfy regardless of proc health.",
       "classification": "e2e-out-of-scope",
       "description": "Assume-role banner/exit flow has thorough unit coverage (397-line use-assume-role-exit.test.ts: token swap + apolloClient.clearStore(), fail-closed on missing/expired/unparseable expiresAt, re-entrant exit() guard, countdown/auto-exit timers), but the real token swap + window.location.href redirect has no Playwright spec; e2e/tests/settings/users.test.ts was not extended.",
       "first_seen": "2026-09-16",
@@ -156,7 +156,7 @@
       "times_seen": 1
     },
     "863-src/pages/settings/users/use-columns.tsx-e2e": {
-      "blocker": "Same e2e-execution blocker as this ledger's other e2e-out-of-scope entries — RAILS_ENV=test-gated seed endpoint 404s in this constellation's development mode, and the suite is documented red on every branch regardless (e2e/COVERAGE-GAPS.md).",
+      "blocker": "Same e2e-execution blocker as this ledger's other e2e-out-of-scope entries \u2014 RAILS_ENV=test-gated seed endpoint 404s in this constellation's development mode, and the suite is documented red on every branch regardless (e2e/COVERAGE-GAPS.md).",
       "classification": "e2e-out-of-scope",
       "description": "New assume-role row action on an auth/permission path (#863); strong unit coverage added, but e2e/tests/settings/users.test.ts was not updated, so there is no end-to-end assertion that assuming a role actually works.",
       "first_seen": "2026-09-18",
@@ -167,7 +167,7 @@
       "times_seen": 1
     },
     "888-rsbuild.config.ts": {
-      "blocker": "rsbuild.config.ts cannot be imported under Jest at all — confirmed live: `import config from '../rsbuild.config'` inside a Jest test throws `TypeError: The argument 'filename' must be a file URL object...` from inside @rsbuild/core's own module, because its internals rely on import.meta.url handling that Jest's CJS transform doesn't support. A real behavioral test isn't feasible without larger test-infra work (e.g. a dedicated transform/mock for @rsbuild/core), and a text/regex-based assertion against the raw file would be too weak to satisfy the mutation-proof gate meaningfully. Needs a human call on whether this is worth dedicated test-infra investment.",
+      "blocker": "rsbuild.config.ts cannot be imported under Jest at all \u2014 confirmed live: `import config from '../rsbuild.config'` inside a Jest test throws `TypeError: The argument 'filename' must be a file URL object...` from inside @rsbuild/core's own module, because its internals rely on import.meta.url handling that Jest's CJS transform doesn't support. A real behavioral test isn't feasible without larger test-infra work (e.g. a dedicated transform/mock for @rsbuild/core), and a text/regex-based assertion against the raw file would be too weak to satisfy the mutation-proof gate meaningfully. Needs a human call on whether this is worth dedicated test-infra investment.",
       "classification": "unclear",
       "description": "New /api/v2/rest/public proxy rule in rsbuild.config.ts is config-only and unverified by any test.",
       "first_seen": "2026-09-15",
@@ -179,7 +179,7 @@
     "888-src/pages/public-brand-menu/use-public-brand-menu-admission.ts": {
       "blocker": "e2e/global-setup.ts seeds through Armageddon's /__test_command__, gated on RAILS_ENV=test; this constellation runs development, so global setup 404s before any spec can run (confirmed live again this run, matches e2e/COVERAGE-GAPS.md's own documented blocker). armageddon-web was also still in 'waiting' proc status at run time.",
       "classification": "e2e-out-of-scope",
-      "description": "Capability-session write path (invite exchange → cookie → menu fetch) is unit-tested via index.test.tsx (confirmed: StrictMode dedup, no re-exchange on refetch, unauthorized/unavailable states all covered), but has no e2e spec exercising the real cross-origin credentials:'include' contract.",
+      "description": "Capability-session write path (invite exchange \u2192 cookie \u2192 menu fetch) is unit-tested via index.test.tsx (confirmed: StrictMode dedup, no re-exchange on refetch, unauthorized/unavailable states all covered), but has no e2e spec exercising the real cross-origin credentials:'include' contract.",
       "first_seen": "2026-09-15",
       "last_notified": "2026-12-28",
       "last_seen": "2026-11-16",
@@ -188,7 +188,7 @@
       "times_seen": 2
     },
     "907-src/constants/env.ts": {
-      "blocker": "src/constants/env.ts reads import.meta.env directly and is unconditionally jest.mock()'d in jest/jest.setup.ts (`jest.mock('../src/constants/env', () => require('./mocks/env'))`) specifically to dodge this: confirmed live that unmocking and requiring the real module under Jest throws `SyntaxError: Cannot use 'import.meta' outside a module` from inside @swc/jest's CommonJS transform (same root cause as this ledger's existing 888-rsbuild.config.ts entry). Testing the real requiredEnvVars validation path needs either a Jest/SWC transform capable of handling import.meta syntax, or refactoring env.ts to accept an injectable env source — both are production/test-infra changes out of scope for a test-file-only PR.",
+      "blocker": "src/constants/env.ts reads import.meta.env directly and is unconditionally jest.mock()'d in jest/jest.setup.ts (`jest.mock('../src/constants/env', () => require('./mocks/env'))`) specifically to dodge this: confirmed live that unmocking and requiring the real module under Jest throws `SyntaxError: Cannot use 'import.meta' outside a module` from inside @swc/jest's CommonJS transform (same root cause as this ledger's existing 888-rsbuild.config.ts entry). Testing the real requiredEnvVars validation path needs either a Jest/SWC transform capable of handling import.meta syntax, or refactoring env.ts to accept an injectable env source \u2014 both are production/test-infra changes out of scope for a test-file-only PR.",
       "classification": "needs-production-change",
       "description": "New PUBLIC_BRAND_OPS_API_URL plus the requiredEnvVars validation path (throws on any missing required var) has no env.test.ts anywhere in src/constants/, so a missing-var failure is unasserted.",
       "first_seen": "2026-09-17",
@@ -198,9 +198,9 @@
       "times_seen": 1
     },
     "912-e2e/tests/": {
-      "blocker": "Confirmed live this run: armageddon-web proc status is 'waiting' (on armageddon-dev-accounts-seed, armageddon-search-indexes), and even once healthy, e2e/global-setup.ts's seed step is gated on RAILS_ENV=test per e2e/COVERAGE-GAPS.md's own documented blocker — this constellation runs development, so global setup would 404 before any new spec could run regardless of proc health.",
+      "blocker": "Confirmed live this run: armageddon-web proc status is 'waiting' (on armageddon-dev-accounts-seed, armageddon-search-indexes), and even once healthy, e2e/global-setup.ts's seed step is gated on RAILS_ENV=test per e2e/COVERAGE-GAPS.md's own documented blocker \u2014 this constellation runs development, so global setup would 404 before any new spec could run regardless of proc health.",
       "classification": "e2e-out-of-scope",
-      "description": "The whole alpha public-menu ordering flow (cart → checkout → review, spanning #890/#912/#913/#916) shipped with unit tests only; no Playwright spec exists for this new user-facing purchase path.",
+      "description": "The whole alpha public-menu ordering flow (cart \u2192 checkout \u2192 review, spanning #890/#912/#913/#916) shipped with unit tests only; no Playwright spec exists for this new user-facing purchase path.",
       "first_seen": "2026-09-17",
       "last_notified": "2026-12-31",
       "last_seen": "2026-09-17",
@@ -209,9 +209,9 @@
       "times_seen": 1
     },
     "914-src/pages/public-brand-menu/public-order-context.tsx": {
-      "blocker": "Not a hard blocker — genuinely unclear on inspection, not deferred for lack of trying. public-order-context.tsx (413 lines) and public-wholesale-menu-route.test.tsx (302 lines) are both large, and #914's real diff (checked via `gh pr diff 914`) touches many adjacent files (App.test.tsx, a new public-order-confirmation-route.test.tsx, etc.) in ways that make it hard to state precisely, within this run's remaining budget, exactly which new submission/cart-state assertions the route test is missing versus which behavior is already covered elsewhere (e.g. the new confirmation-route test added in the same PR). Needs a human to read the #914 diff in full and decide what (if anything) belongs in public-wholesale-menu-route.test.tsx specifically, rather than a guess from this run.",
+      "blocker": "Not a hard blocker \u2014 genuinely unclear on inspection, not deferred for lack of trying. public-order-context.tsx (413 lines) and public-wholesale-menu-route.test.tsx (302 lines) are both large, and #914's real diff (checked via `gh pr diff 914`) touches many adjacent files (App.test.tsx, a new public-order-confirmation-route.test.tsx, etc.) in ways that make it hard to state precisely, within this run's remaining budget, exactly which new submission/cart-state assertions the route test is missing versus which behavior is already covered elsewhere (e.g. the new confirmation-route test added in the same PR). Needs a human to read the #914 diff in full and decide what (if anything) belongs in public-wholesale-menu-route.test.tsx specifically, rather than a guess from this run.",
       "classification": "unclear",
-      "description": "Stale coverage risk (from the report's continuation message): src/pages/public-brand-menu/public-order-context.tsx changed in #914 (+90 lines of submission/cart state) — test public-wholesale-menu-route.test.tsx not updated; the route consumes this provider and its expectations predate the new submission state shape.",
+      "description": "Stale coverage risk (from the report's continuation message): src/pages/public-brand-menu/public-order-context.tsx changed in #914 (+90 lines of submission/cart state) \u2014 test public-wholesale-menu-route.test.tsx not updated; the route consumes this provider and its expectations predate the new submission state shape.",
       "first_seen": "2026-09-18",
       "last_notified": "2026-12-31",
       "last_seen": "2026-09-18",
@@ -220,7 +220,7 @@
       "times_seen": 1
     },
     "914-src/pages/public-brand-menu/public-order-submission.ts": {
-      "blocker": "Same e2e-execution blocker as this ledger's existing #912/#888/#847/#862 entries — e2e/global-setup.ts's seed step is RAILS_ENV=test-gated per e2e/COVERAGE-GAPS.md's own documented blocker, which this constellation (development mode) does not satisfy. COVERAGE-GAPS.md additionally documents the Playwright suite as \"currently red on every branch\" because pnpm codegen fails against a drifted Armageddon schema, independent of the RAILS_ENV gate.",
+      "blocker": "Same e2e-execution blocker as this ledger's existing #912/#888/#847/#862 entries \u2014 e2e/global-setup.ts's seed step is RAILS_ENV=test-gated per e2e/COVERAGE-GAPS.md's own documented blocker, which this constellation (development mode) does not satisfy. COVERAGE-GAPS.md additionally documents the Playwright suite as \"currently red on every branch\" because pnpm codegen fails against a drifted Armageddon schema, independent of the RAILS_ENV gate.",
       "classification": "e2e-out-of-scope",
       "description": "New GraphQL write path for a public, unauthenticated purchase-order submission flow (#914); unit coverage is thorough but mocks the mutation, and there is no Playwright spec anywhere under e2e/tests/ for the public brand menu.",
       "first_seen": "2026-09-18",
@@ -233,7 +233,7 @@
     "923-src/pages/orders/list/use-columns.tsx-e2e": {
       "blocker": "Same e2e-execution blocker as this ledger's other e2e-out-of-scope entries.",
       "classification": "e2e-out-of-scope",
-      "description": "Stale coverage risk: src/pages/orders/list/use-columns.tsx changed in #923; test e2e/tests/smoke/orders.test.ts not updated. The smoke spec asserts status/purchaseOrderNumber/sourceDposLspName column headers by data-field and has no entry for the new sourceChannel column, so the flag-gated Source column is invisible to e2e. (Distinct from the #923 unit-level gap on src/pages/orders/list/index.tsx closed this cycle by PR #934 — that PR closed the flag→column unit-level plumbing gap; this entry is specifically about the e2e smoke spec.)",
+      "description": "Stale coverage risk: src/pages/orders/list/use-columns.tsx changed in #923; test e2e/tests/smoke/orders.test.ts not updated. The smoke spec asserts status/purchaseOrderNumber/sourceDposLspName column headers by data-field and has no entry for the new sourceChannel column, so the flag-gated Source column is invisible to e2e. (Distinct from the #923 unit-level gap on src/pages/orders/list/index.tsx closed this cycle by PR #934 \u2014 that PR closed the flag\u2192column unit-level plumbing gap; this entry is specifically about the e2e smoke spec.)",
       "first_seen": "2026-09-18",
       "last_notified": "2026-12-31",
       "last_seen": "2026-09-18",
@@ -253,7 +253,7 @@
       "times_seen": 1
     },
     "930-src/pages/catalog/product-details/product-form-helpers.ts": {
-      "blocker": "Confirmed live: grep of the whole src/ tree shows getWholesaleUomSingularLabel has zero remaining callers outside its own definition and test — the function is dead app code. The only way to close this gap is to delete the orphaned function (and its test), which is a production-code change, not something a test-file-only PR can do.",
+      "blocker": "Confirmed live: grep of the whole src/ tree shows getWholesaleUomSingularLabel has zero remaining callers outside its own definition and test \u2014 the function is dead app code. The only way to close this gap is to delete the orphaned function (and its test), which is a production-code change, not something a test-file-only PR can do.",
       "classification": "needs-production-change",
       "description": "Stale coverage risk: src/pages/catalog/product-details/product-form-helpers.ts changed in #930; test product-form-helpers.test.ts not updated. getWholesaleUomSingularLabel lost its last app-code caller in #930 and is now kept alive only by its own test, which still asserts the superseded label format.",
       "first_seen": "2026-09-18",
@@ -266,7 +266,7 @@
     "931-e2e/tests/": {
       "blocker": "Confirmed live this run: armageddon-web proc status is 'waiting' (on armageddon-vape-seed/armageddon-dev-accounts-seed/armageddon-search-indexes, all still 'working' at run time), and e2e/global-setup.ts's seed step is gated on RAILS_ENV=test per e2e/COVERAGE-GAPS.md's own documented blocker, which this constellation (development mode) does not satisfy regardless of proc health.",
       "classification": "e2e-out-of-scope",
-      "description": "Two new public-facing wholesale PO flows (public PO editor/Add-items modal from #931, Dutchie POS ordering guidance from #939) shipped with no Playwright spec; e2e/tests/ still only holds catalog, intelligence, promotions, settings, smoke — no public-menu e2e directory exists at all.",
+      "description": "Two new public-facing wholesale PO flows (public PO editor/Add-items modal from #931, Dutchie POS ordering guidance from #939) shipped with no Playwright spec; e2e/tests/ still only holds catalog, intelligence, promotions, settings, smoke \u2014 no public-menu e2e directory exists at all.",
       "first_seen": "2026-09-22",
       "last_notified": "2026-12-31",
       "last_seen": "2026-09-22",
@@ -758,7 +758,7 @@
       "kind": "test",
       "node_id": "PR_kwDOOW0iBc8AAAABYvVTGA",
       "number": 1640,
-      "pr_blocker": "manual merge required: approver dutchie-reviewer-agent[bot] not in Part 5 trusted list (CLEAN, all checks green 2026-12-28)",
+      "pr_blocker": "manual merge required: approver dutchie-reviewer-agent[bot] not in Part 5 trusted list (CLEAN, all checks green, labelled stale 2027-01-01)",
       "pr_state": "open",
       "repo": "GetDutchie/brands-portal",
       "run_id": "connect-gf-20261221T1532Z"
@@ -772,7 +772,7 @@
       "kind": "test",
       "node_id": "PR_kwDOOW0iBc8AAAABYvVWTg",
       "number": 1641,
-      "pr_blocker": "manual merge required: approver dutchie-reviewer-agent[bot] not in Part 5 trusted list (CLEAN, all checks green 2026-12-28)",
+      "pr_blocker": "manual merge required: approver dutchie-reviewer-agent[bot] not in Part 5 trusted list (CLEAN, all checks green, labelled stale 2027-01-01)",
       "pr_state": "open",
       "repo": "GetDutchie/brands-portal",
       "run_id": "connect-gf-20261221T1532Z"
