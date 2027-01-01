@@ -3332,6 +3332,19 @@
       "pr_blocker": "queued on develop (merge_group base 03836c6397 currently failing e2e-mocked + test shard 15)",
       "enqueue_attempts": 1,
       "last_checked": "2026-12-31"
+    },
+    {
+      "kind": "test",
+      "repo": "GetDutchie/dutchie-nexus",
+      "number": 6239,
+      "node_id": "PR_kwDOR_PUbs8AAAABcGboGw",
+      "base": "develop",
+      "created_head_sha": "6412603b39c33d66bfa5af31f58950b55c424f8a",
+      "run_id": "nexus-gf-20270101T143950Z",
+      "gap_keys": [
+        "6131-apps/nexus/src/pages/connect/order-guide/components/restock-brands.tsx"
+      ],
+      "pr_state": "open"
     }
   ]
 }
